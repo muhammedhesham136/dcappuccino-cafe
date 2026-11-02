@@ -173,6 +173,7 @@ section{padding:110px 0}
 .item h3{font-size:1.35rem}
 [dir=rtl] .item h3{font-size:1.15rem}
 .item p{color:var(--muted);font-size:.93rem;margin-top:2px}
+.item .price{margin-inline-start:auto;flex:none;font:700 1rem var(--sans);padding-top:4px;white-space:nowrap}
 .item .fav{display:inline-block;margin-inline-start:8px;font:700 .7rem var(--sans);background:var(--pink);border:1.5px solid var(--ink);border-radius:999px;padding:2px 9px;vertical-align:middle}
 .menu-note{margin-top:24px;font-size:.85rem;color:var(--muted)}
 @media(max-width:900px){.menu-layout{grid-template-columns:1fr}.menu-photo{position:relative;top:0;aspect-ratio:4/3}}
@@ -548,8 +549,31 @@ const MENU = {
     {en:["Mango Smoothie","Fresh mango, blended thick"],ar:["سموذي مانجا","مانجا فريش مخفوقة تقيلة"]},
     {en:["Iced Latte","Cold, smooth, simple"],ar:["آيس لاتيه","ساقع وناعم وبسيط"]}]}
 };
-let lang="en", cat="breakfast";
+let lang="en", cat="breakfast", CUR={en:"EGP",ar:"جنيه"};
 const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* The menu is editable from /admin. Try the saved menu first, then the bundled menu.json,
+   and keep the embedded MENU above as a last resort (e.g. when opened from a folder). */
+async function loadMenu(){
+  for(const url of ["api/menu","menu.json"]){
+    try{
+      const r=await fetch(url,{cache:"no-store"}); if(!r.ok)continue;
+      const d=await r.json(); if(!d||!Array.isArray(d.categories))continue;
+      for(const k of Object.keys(MENU))delete MENU[k];
+      T.en.cats={};T.ar.cats={};
+      for(const c of d.categories){
+        const items=c.items.filter(i=>!i.hidden);
+        if(!items.length)continue;
+        MENU[c.key]={img:c.img,items:items.map(i=>({en:[i.en.name,i.en.desc||""],ar:[i.ar.name,i.ar.desc||""],fav:i.fav,price:i.price}))};
+        T.en.cats[c.key]=c.name.en;T.ar.cats[c.key]=c.name.ar;
+      }
+      if(d.currency)CUR=d.currency;
+      cat=Object.keys(MENU)[0]||cat;
+      return;
+    }catch(e){/* try the next source */}
+  }
+}
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function applyLang(){
@@ -567,7 +591,7 @@ function renderTabs(){
 function renderMenu(animate){
   const t=T[lang], c=MENU[cat], el=$("#items"), img=$("#menuImg");
   const draw=()=>{
-    el.innerHTML=c.items.map(i=>`<div class="item"><span class="dot"></span><div><h3>${i[lang][0]}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${i[lang][1]}</p></div></div>`).join("");
+    el.innerHTML=c.items.map(i=>`<div class="item"><span class="dot"></span><div><h3>${esc(i[lang][0])}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${esc(i[lang][1])}</p></div>${i.price!=null?`<span class="price">${esc(i.price)} ${esc(CUR[lang])}</span>`:""}</div>`).join("");
     if(!img.src.endsWith(c.img)){img.style.visibility="";img.src=c.img;}
     img.alt=t.cats[cat]; $("#menuLabel").textContent=t.cats[cat];
     el.classList.remove("fade"); img.classList.remove("swap");
@@ -605,6 +629,7 @@ function lift(){
 if(still)lift(); else{addEventListener("load",lift); setTimeout(lift,3200);}
 
 applyLang();
+loadMenu().then(()=>{renderTabs();renderMenu(false);});
 </script>
 </body>
 </html>

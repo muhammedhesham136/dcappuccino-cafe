@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "currency": {
+    "en": "EGP",
+    "ar": "جنيه"
+  },
+  "categories": [
+    {
+      "key": "breakfast",
+      "name": {
+        "en": "Breakfast",
+        "ar": "الفطار"
+      },
+      "img": "images/breakfast.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "en": {
+            "name": "Oriental Breakfast",
+            "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
+          },
+          "ar": {
+            "name": "فطار شرقي",
+            "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i2",
+          "en": {
+            "name": "Breakfast",
+            "desc": "Omelette, feta cheese, potatoes, toast and tea"
+          },
+          "ar": {
+            "name": "فطار",
+            "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i3",
+          "en": {
+            "name": "Classic Omelette",
+            "desc": "Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"
+          },
+          "ar": {
+            "name": "أومليت كلاسيك",
+            "desc": "أومليت بيبروني، بطاطس سبايسي، توست، سلطة وكوكتيل صوص"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i4",
+          "en": {
+            "name": "Club Sandwich",
+            "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
+          },
+          "ar": {
+            "name": "كلوب ساندوتش",
+            "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "pasta",
+      "name": {
+        "en": "Pasta",
+        "ar": "باستا"
+      },
+      "img": "images/pasta.jpg",
+      "items": [
+        {
+          "id": "i5",
+          "en": {
+            "name": "Alfredo Pasta",
+            "desc": "Creamy white sauce with chicken"
+          },
+          "ar": {
+            "name": "باستا ألفريدو",
+            "desc": "صوص أبيض كريمي بالفراخ"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i6",
+          "en": {
+            "name": "Negresco Pasta",
+            "desc": "Baked, golden and cheesy"
+          },
+          "ar": {
+            "name": "باستا نجرسكو",
+            "desc": "في الفرن، دهبية ومليانة جبنة"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i7",
+          "en": {
+            "name": "Shrimp Noodles",
+            "desc": "Wok-tossed noodles with shrimp and vegetables"
+          },
+          "ar": {
+            "name": "نودلز جمبري",
+            "desc": "نودلز مقلبة مع جمبري وخضار"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i8",
+          "en": {
+            "name": "Quattro Formaggi",
+            "desc": "Four cheeses, one very happy bowl"
+          },
+          "ar": {
+            "name": "كواترو فورماجي",
+            "desc": "أربع أنواع جبنة في طبق واحد"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i9",
+          "en": {
+            "name": "Seafood Pasta",
+            "desc": "Shrimp, calamari and creamy sauce"
+          },
+          "ar": {
+            "name": "باستا سي فود",
+            "desc": "جمبري، كاليماري وصوص كريمي"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "mains",
+      "name": {
+        "en": "Mains",
+        "ar": "أطباق رئيسية"
+      },
+      "img": "images/grill.jpg",
+      "items": [
+        {
+          "id": "i10",
+          "en": {
+            "name": "Mix Grill",
+            "desc": "Kofta, tawook and grilled chicken with rice and fries"
+          },
+          "ar": {
+            "name": "ميكس جريل",
+            "desc": "كفتة، طاووق وفراخ مشوية مع أرز وبطاطس"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i11",
+          "en": {
+            "name": "Beef Stroganoff",
+            "desc": "Tender beef in a creamy mushroom sauce"
+          },
+          "ar": {
+            "name": "بيف ستروجانوف",
+            "desc": "لحم طري في صوص مشروم كريمي"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i12",
+          "en": {
+            "name": "Mushroom Piccata",
+            "desc": "Chicken, mushroom and lemon-butter sauce"
+          },
+          "ar": {
+            "name": "مشروم بيكاتا",
+            "desc": "فراخ، مشروم وصوص ليمون بالزبدة"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i13",
+          "en": {
+            "name": "Cordon Bleu",
+            "desc": "Crispy chicken stuffed with turkey and cheese"
+          },
+          "ar": {
+            "name": "كوردن بلو",
+            "desc": "فراخ مقرمشة محشية تركي وجبنة"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i14",
+          "en": {
+            "name": "Shish Tawook Fattah",
+            "desc": "Rice, crispy bread, garlic sauce and tawook"
+          },
+          "ar": {
+            "name": "فتة شيش طاووق",
+            "desc": "أرز، عيش محمص، صوص ثوم وطاووق"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "salads",
+      "name": {
+        "en": "Salads",
+        "ar": "سلطات"
+      },
+      "img": "images/salad.jpg",
+      "items": [
+        {
+          "id": "i15",
+          "en": {
+            "name": "Hawaii Salad",
+            "desc": "Apple, grilled chicken, sweet corn and coloured peppers"
+          },
+          "ar": {
+            "name": "سلطة هاواي",
+            "desc": "تفاح، فراخ مشوية، ذرة وفلفل ألوان"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i16",
+          "en": {
+            "name": "Chicken Caesar Salad",
+            "desc": "Grilled chicken, turkey, caesar sauce and iceberg"
+          },
+          "ar": {
+            "name": "سلطة سيزر بالفراخ",
+            "desc": "فراخ مشوية، تركي، صوص سيزر وخس آيسبرج"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i17",
+          "en": {
+            "name": "D. Cappuccino Salad",
+            "desc": "Pasta, chicken, turkey, roast beef, corn and pesto"
+          },
+          "ar": {
+            "name": "سلطة دي كابتشينو",
+            "desc": "باستا، فراخ، تركي، روستو، ذرة وبيستو"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i18",
+          "en": {
+            "name": "Greek Salad",
+            "desc": "Cucumber, tomatoes, olives, peppers and olive oil"
+          },
+          "ar": {
+            "name": "سلطة يوناني",
+            "desc": "خيار، طماطم، زيتون، فلفل وزيت زيتون"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i19",
+          "en": {
+            "name": "Rocca Salad",
+            "desc": "Arugula and mushrooms"
+          },
+          "ar": {
+            "name": "سلطة جرجير",
+            "desc": "جرجير ومشروم"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "desserts",
+      "name": {
+        "en": "Desserts",
+        "ar": "حلويات"
+      },
+      "img": "images/brownie.jpg",
+      "items": [
+        {
+          "id": "i20",
+          "en": {
+            "name": "Cheese Madness",
+            "desc": "Caramel, chocolate or raspberry"
+          },
+          "ar": {
+            "name": "تشيز مادنس",
+            "desc": "كراميل، شوكولاتة أو توت"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i21",
+          "en": {
+            "name": "Dark Molten Cake",
+            "desc": "Warm chocolate heart"
+          },
+          "ar": {
+            "name": "دارك مولتن كيك",
+            "desc": "قلب شوكولاتة سخن"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i22",
+          "en": {
+            "name": "Waffle",
+            "desc": "Crisp, warm, with your favourite topping"
+          },
+          "ar": {
+            "name": "وافل",
+            "desc": "مقرمش وسخن بالصوص اللي تحبه"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i23",
+          "en": {
+            "name": "Coffee Toffee Ice Cream",
+            "desc": "Two of our favourite things"
+          },
+          "ar": {
+            "name": "آيس كريم كوفي توفي",
+            "desc": "اتنين من أحلى الحاجات"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "coffee",
+      "name": {
+        "en": "Coffee",
+        "ar": "قهوة"
+      },
+      "img": "images/latte.jpg",
+      "items": [
+        {
+          "id": "i24",
+          "en": {
+            "name": "Cappuccino",
+            "desc": "The one we're named after"
+          },
+          "ar": {
+            "name": "كابتشينو",
+            "desc": "اللي اتسمينا على اسمه"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i25",
+          "en": {
+            "name": "Lotus Coffee",
+            "desc": "Espresso, milk and Lotus biscuit"
+          },
+          "ar": {
+            "name": "لوتس كوفي",
+            "desc": "إسبريسو، لبن وبسكوت لوتس"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i26",
+          "en": {
+            "name": "Nutella Turkish Coffee",
+            "desc": "A sweet twist on a classic"
+          },
+          "ar": {
+            "name": "قهوة تركي بالنوتيلا",
+            "desc": "لمسة حلوة على الكلاسيك"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i27",
+          "en": {
+            "name": "Cortado",
+            "desc": "Espresso cut with warm milk"
+          },
+          "ar": {
+            "name": "كورتادو",
+            "desc": "إسبريسو مع لبن سخن"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i28",
+          "en": {
+            "name": "Sahleb with Fruits",
+            "desc": "Warm, creamy, winter in a cup"
+          },
+          "ar": {
+            "name": "سحلب بالفواكه",
+            "desc": "سخن وكريمي، الشتا في كوباية"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "cold",
+      "name": {
+        "en": "Shakes & cold",
+        "ar": "ميلك شيك وساقع"
+      },
+      "img": "images/drink.jpg",
+      "items": [
+        {
+          "id": "i29",
+          "en": {
+            "name": "Lotus Milkshake",
+            "desc": "Thick, sweet, crunchy"
+          },
+          "ar": {
+            "name": "ميلك شيك لوتس",
+            "desc": "تقيل وحلو ومقرمش"
+          },
+          "price": null,
+          "fav": true,
+          "hidden": false
+        },
+        {
+          "id": "i30",
+          "en": {
+            "name": "Caramel Frappuccino",
+            "desc": "Iced, blended, topped with cream"
+          },
+          "ar": {
+            "name": "فرابتشينو كراميل",
+            "desc": "ساقع ومخفوق بالكريمة"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i31",
+          "en": {
+            "name": "Pink Drink",
+            "desc": "A house cocktail that looks as good as it tastes"
+          },
+          "ar": {
+            "name": "بينك درينك",
+            "desc": "كوكتيل البيت، شكله زي طعمه"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i32",
+          "en": {
+            "name": "Mango Smoothie",
+            "desc": "Fresh mango, blended thick"
+          },
+          "ar": {
+            "name": "سموذي مانجا",
+            "desc": "مانجا فريش مخفوقة تقيلة"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i33",
+          "en": {
+            "name": "Iced Latte",
+            "desc": "Cold, smooth, simple"
+          },
+          "ar": {
+            "name": "آيس لاتيه",
+            "desc": "ساقع وناعم وبسيط"
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "images": [
+    "images/breakfast.jpg",
+    "images/brownie.jpg",
+    "images/drink.jpg",
+    "images/grill.jpg",
+    "images/hero.jpg",
+    "images/interior.jpg",
+    "images/latte.jpg",
+    "images/madness.jpg",
+    "images/pasta.jpg",
+    "images/salad.jpg"
+  ]
+}
