@@ -144,7 +144,7 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 const I = {
   ar:{loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
-    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"لا يمكن حفظ التغييرات إلا بعد رفع الموقع على Cloudflare Pages.",
+    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ لا يعمل هنا: يحتاج استضافة تدعم PHP (أو Cloudflare Pages).",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
     nameAr:"الاسم بالعربي",nameEn:"الاسم بالإنجليزي",descAr:"الوصف بالعربي",descEn:"الوصف بالإنجليزي",price:"السعر",fav:"مفضل ♥",hidden:"مخفي",
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
@@ -152,7 +152,7 @@ const I = {
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
   en:{loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
-    wrong:"Wrong password",neterr:"Could not reach the server",notready:"The admin panel only works once the site is deployed on Cloudflare Pages, so changes can\u2019t be saved here yet.",
+    wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving doesn\u2019t work here: it needs hosting with PHP (or Cloudflare Pages).",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
     nameAr:"Arabic name",nameEn:"English name",descAr:"Arabic description",descEn:"English description",price:"Price",fav:"Favourite ♥",hidden:"Hidden",
     up:"Up",down:"Down",del:"Delete",count:"items",catName:"Category name",catImg:"Category photo",delCat:"Delete category",
@@ -200,19 +200,24 @@ async function api(path, opts = {}){
   return {ok:res.ok, status:res.status, body};
 }
 async function loadMenu(){
+  /* Cloudflare Pages keeps the saved menu behind ../api/menu; PHP hosting and GitHub Pages use ../menu.json */
   let r = await api("../api/menu");
-  if(r.status===404) r = await api("../menu.json"); /* static hosting (GitHub Pages): read the bundled menu */
+  if(!(r.ok && r.body && Array.isArray(r.body.categories))) r = await api("../menu.json?t="+Date.now());
   if(!r.ok || !r.body || !Array.isArray(r.body.categories)) throw new Error("menu");
   data = r.body; cur = 0; dirty = false; openSec.clear(); if(data.categories[0]) openSec.add(data.categories[0].key);
 }
-let noServer=false;
+/* PHP hosting saves through save.php; Cloudflare Pages through ../api/menu */
+async function saveMenu(){
+  let r = await api("save.php",{method:"POST",body:JSON.stringify(data)});
+  if(r.status===404||r.status===405||(r.ok&&!(r.body&&r.body.ok))){
+    r = await api("../api/menu",{method:"PUT",body:JSON.stringify(data)});
+    if(r.status===404||r.status===405) r.noServer = true;
+  }
+  return r;
+}
 async function start(){
-  try{
-    const me = await api("../api/login");
-    noServer = me.status === 404;
-    await loadMenu(); showApp();
-    if(noServer) toast(t("notready"));
-  }catch{ showLogin(); $("#loginErr").textContent = t("neterr"); }
+  try{ await loadMenu(); showApp(); }
+  catch{ showLogin(); $("#loginErr").textContent = t("neterr"); }
 }
 function showLogin(){$("#login").classList.remove("hide");$("#app").classList.add("hide");}
 function showApp(){$("#login").classList.add("hide");$("#app").classList.remove("hide");applyLang();}
@@ -233,8 +238,8 @@ $("#logout").onclick = async ()=>{
 $("#save").onclick = async ()=>{
   $("#save").disabled=true; $("#status").textContent=t("saving");
   try{
-    const r = await api("../api/menu",{method:"PUT",body:JSON.stringify(data)});
-    if(r.status===404||r.status===405){ dirty=true; setStatus(); toast(t("notready")); return; }
+    const r = await saveMenu();
+    if(r.noServer){ dirty=true; setStatus(); toast(t("notready")); return; }
     if(r.status===401){ dirty=true; setStatus(); showLogin(); return; }
     if(!r.ok){ dirty=true; setStatus(); toast((r.body&&r.body.error)||t("saveFail")); return; }
     dirty=false; setStatus(); toast(t("saved"));
