@@ -81,7 +81,7 @@ header.bar h1{font-size:1.1rem;margin-inline-end:auto}
     <span id="status"></span>
     <a class="btn sec sm" href="../" target="_blank" rel="noopener" data-i="viewSite">عرض الموقع</a>
     <button class="btn sec sm" id="langApp">English</button>
-    <button class="btn sec sm" id="logout" data-i="logout">خروج</button>
+    <button class="btn sec sm hide" id="logout" data-i="logout">خروج</button>
     <button class="btn" id="save" disabled data-i="save">حفظ التغييرات</button>
   </header>
   <div class="layout">
@@ -103,7 +103,7 @@ header.bar h1{font-size:1.1rem;margin-inline-end:auto}
 const I = {
   ar:{loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'عدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار. الصور تُستبدل بواسطة المصمم.',
-    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"لوحة التحكم تعمل فقط بعد رفع الموقع على Cloudflare Pages وإعداد كلمة المرور.",
+    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"لا يمكن حفظ التغييرات إلا بعد رفع الموقع على Cloudflare Pages.",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
     nameAr:"الاسم بالعربي",nameEn:"الاسم بالإنجليزي",descAr:"الوصف بالعربي",descEn:"الوصف بالإنجليزي",price:"السعر",fav:"مفضل ♥",hidden:"مخفي",
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
@@ -111,7 +111,7 @@ const I = {
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
   en:{loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Edit items and prices, then press "Save changes". Hidden items are not shown to visitors. Photos are replaced by the web designer.',
-    wrong:"Wrong password",neterr:"Could not reach the server",notready:"The admin panel only works once the site is deployed on Cloudflare Pages with a password set.",
+    wrong:"Wrong password",neterr:"Could not reach the server",notready:"The admin panel only works once the site is deployed on Cloudflare Pages, so changes can\u2019t be saved here yet.",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
     nameAr:"Arabic name",nameEn:"English name",descAr:"Arabic description",descEn:"English description",price:"Price",fav:"Favourite ♥",hidden:"Hidden",
     up:"Up",down:"Down",del:"Delete",count:"items",catName:"Category name",catImg:"Category photo",delCat:"Delete category",
@@ -159,15 +159,18 @@ async function api(path, opts = {}){
   return {ok:res.ok, status:res.status, body};
 }
 async function loadMenu(){
-  const r = await api("../api/menu");
+  let r = await api("../api/menu");
+  if(r.status===404) r = await api("../menu.json"); /* static hosting (GitHub Pages): read the bundled menu */
   if(!r.ok || !r.body || !Array.isArray(r.body.categories)) throw new Error("menu");
   data = r.body; cur = 0; dirty = false;
 }
+let noServer=false;
 async function start(){
   try{
     const me = await api("../api/login");
-    if(me.status === 404){ showLogin(); $("#loginErr").textContent = t("notready"); return; }
-    if(me.ok){ await loadMenu(); showApp(); } else showLogin();
+    noServer = me.status === 404;
+    await loadMenu(); showApp();
+    if(noServer) toast(t("notready"));
   }catch{ showLogin(); $("#loginErr").textContent = t("neterr"); }
 }
 function showLogin(){$("#login").classList.remove("hide");$("#app").classList.add("hide");}
@@ -190,6 +193,7 @@ $("#save").onclick = async ()=>{
   $("#save").disabled=true; $("#status").textContent=t("saving");
   try{
     const r = await api("../api/menu",{method:"PUT",body:JSON.stringify(data)});
+    if(r.status===404||r.status===405){ dirty=true; setStatus(); toast(t("notready")); return; }
     if(r.status===401){ dirty=true; setStatus(); showLogin(); return; }
     if(!r.ok){ dirty=true; setStatus(); toast((r.body&&r.body.error)||t("saveFail")); return; }
     dirty=false; setStatus(); toast(t("saved"));

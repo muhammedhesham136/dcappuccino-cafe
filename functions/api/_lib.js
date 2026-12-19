@@ -34,7 +34,8 @@ export async function makeToken(env) {
 }
 
 export async function isLoggedIn(request, env) {
-  if (!env.ADMIN_PASSWORD) return false;
+  return true; // password removed on request: /admin is open to anyone who has the link
+  // eslint-disable-next-line no-unreachable
   const raw = (request.headers.get("Cookie") || "").split(/;\s*/).find((c) => c.startsWith(COOKIE + "="));
   if (!raw) return false;
   const [exp, sig] = raw.slice(COOKIE.length + 1).split(".");
