@@ -8,7 +8,7 @@ DirectoryIndex index.html
 # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Do not serve the menu backup, notes or the Cloudflare-only folder
-<FilesMatch "^(menu\.backup\.json|menu\.json\.tmp|.*\.md|_headers)$">
+<FilesMatch "^(menu\.backup\.json|content\.backup\.json|[a-z]+\.json\.tmp|.*\.md|_headers)$">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>

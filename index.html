@@ -7,6 +7,7 @@
 <meta name="description" content="D.cappuccino Café, Nasr City. The official café for slowing down: smoke-free, music-free, family friendly, with a kids corner. Menu, hours and directions.">
 <meta name="theme-color" content="#f5ede0">
 <script>document.documentElement.classList.add("js")</script>
+<script src="texts.js"></script>
 <link rel="preload" as="image" href="images/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -293,7 +294,7 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
   <a href="#menu" data-i="nMenu">Menu</a>
   <a href="#gallery" data-i="nGal">Gallery</a>
   <a href="#visit" data-i="nVisit">Visit</a>
-  <a href="tel:+201110002911" class="btn" data-i="call">Call us</a>
+  <a href="tel:+201110002911" data-link="tel" class="btn" data-i="call">Call us</a>
 </nav>
 
 <main id="top">
@@ -308,14 +309,14 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
         <a href="#visit" class="btn alt" data-i="ctaFind">Find us</a>
       </div>
       <div class="proof rise d4">
-        <div><b>4.5★</b><span data-i="p1">Google rating</span></div><hr>
-        <div><b>3,790</b><span data-i="p2">reviews</span></div><hr>
-        <div><b>144K</b><span data-i="p3">Facebook family</span></div>
+        <div><b data-i="s1v">4.5★</b><span data-i="p1">Google rating</span></div><hr>
+        <div><b data-i="s2v">3,790</b><span data-i="p2">reviews</span></div><hr>
+        <div><b data-i="s3v">144K</b><span data-i="p3">Facebook family</span></div>
       </div>
     </div>
     <div class="hero-art rise d2">
       <svg class="doodle d-steam" viewBox="0 0 120 90" aria-hidden="true"><path style="--len:200" d="M30 85c-14-18 14-24 0-44S30 10 30 4M60 85c-14-18 14-24 0-44S60 10 60 4M90 85c-14-18 14-24 0-44S90 10 90 4"/></svg>
-      <div class="arch"><img src="images/hero.jpg" alt="Shrimp noodles at D.cappuccino" onerror="this.style.visibility='hidden'"></div>
+      <div class="arch"><img data-img="hero" src="images/hero.jpg" alt="Shrimp noodles at D.cappuccino" onerror="this.style.visibility='hidden'"></div>
       <div class="sticker s1"><svg viewBox="0 0 32 32" fill="none" stroke="#1c1512" stroke-width="2.2" stroke-linecap="round"><circle cx="16" cy="16" r="12"/><path d="M8 24 24 8M10 17h10v3H10z"/></svg><span><span data-i="st1">Smoke-free</span><small data-i="st1s">every table, every hour</small></span></div>
       <div class="sticker s2"><svg viewBox="0 0 32 32" fill="#d49633" stroke="#1c1512" stroke-width="2"><path d="m16 4 3.6 7.6 8.4 1-6.2 5.8 1.6 8.3L16 22.6l-7.4 4.1 1.6-8.3L4 12.6l8.4-1Z"/></svg><span>4.5 / 5<small data-i="st2s">3,790 Google reviews</small></span></div>
       <div class="sticker s3" data-i="st3">so<br>cozy!</div>
@@ -356,7 +357,7 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
     </div>
     <div class="plate-wrap rv">
       <svg class="plate-ring" viewBox="0 0 552 552" aria-hidden="true"><defs><path id="ring" d="M276 276m-250 0a250 250 0 1 1 500 0a250 250 0 1 1-500 0"/></defs><text><textPath href="#ring">· cheese madness · caramel · chocolate · raspberry · cheese madness · caramel · chocolate · raspberry </textPath></text></svg>
-      <div class="plate"><img style="object-position:38% 55%" src="images/madness.jpg" alt="D.cappuccino cheesecake" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+      <div class="plate"><img data-img="madness" style="object-position:38% 55%" src="images/madness.jpg" alt="D.cappuccino cheesecake" loading="lazy" onerror="this.style.visibility='hidden'"></div>
     </div>
   </div>
 </section>
@@ -386,12 +387,12 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
       <h2 class="rv"><span data-i="galT1">Straight from</span> <span class="mark" data-i="galT2">our kitchen</span></h2>
     </div>
     <div class="gallery" id="gal">
-      <figure class="tall rv"><img src="images/latte.jpg" alt="Latte art" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
-      <figure class="wide rv" style="--d:.08s"><img src="images/grill.jpg" alt="Mixed grill platter" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
-      <figure class="rv" style="--d:.16s"><img src="images/salad.jpg" alt="Hawaii salad with apple and chicken" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
-      <figure class="tall rv" style="--d:.24s"><img src="images/drink.jpg" alt="Fresh drink" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
-      <figure class="rv" style="--d:.1s"><img src="images/pasta.jpg" alt="Pesto fusilli with chicken" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
-      <figure class="wide rv" style="--d:.18s"><img src="images/banner.jpg" alt="D.cappuccino café: coffee, cake and the moments people celebrate here" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="tall rv"><img data-img="g1" src="images/latte.jpg" alt="Latte art" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="wide rv" style="--d:.08s"><img data-img="g2" src="images/grill.jpg" alt="Mixed grill platter" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="rv" style="--d:.16s"><img data-img="g3" src="images/salad.jpg" alt="Hawaii salad with apple and chicken" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="tall rv" style="--d:.24s"><img data-img="g4" src="images/drink.jpg" alt="Fresh drink" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="rv" style="--d:.1s"><img data-img="g5" src="images/pasta.jpg" alt="Pesto fusilli with chicken" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
+      <figure class="wide rv" style="--d:.18s"><img data-img="g6" src="images/banner.jpg" alt="D.cappuccino café: coffee, cake and the moments people celebrate here" loading="lazy" onerror="this.style.visibility='hidden'"></figure>
     </div>
   </div>
 </section>
@@ -407,7 +408,7 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
       <div class="quote rv" style="--d:.1s"><div class="qm" aria-hidden="true">“</div><blockquote data-i="q2">“Incredible place… the food is incredible!!”</blockquote><cite data-i="c2">Google review</cite></div>
       <div class="quote rv" style="--d:.2s"><div class="qm" aria-hidden="true">“</div><blockquote data-i="q3">“The food and drinks are delicious and with a reasonable price.”</blockquote><cite data-i="c3">Tripadvisor review</cite></div>
     </div>
-    <div class="score rv"><b>4.5</b><span data-i="scoreT">out of 5 from 3,790 Google reviews</span></div>
+    <div class="score rv"><b data-i="scoreV">4.5</b><span data-i="scoreT">out of 5 from 3,790 Google reviews</span></div>
   </div>
 </section>
 
@@ -422,12 +423,12 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
         <h3>D.cappuccino Café</h3>
         <div class="row"><b data-i="addr">Address</b><span data-i="addrV">51 Ahmed Kasem Gouda St, first street off Abbas El Akkad (Ibn El Haytham), Nasr City, Cairo</span></div>
         <div class="row"><b data-i="hours">Hours</b><span data-i="hoursV">Open daily, until 11:30 PM</span></div>
-        <div class="row"><b data-i="phone">Phone</b><a href="tel:+201110002911" dir="ltr">011 1000 2911</a></div>
+        <div class="row"><b data-i="phone">Phone</b><a href="tel:+201110002911" data-link="tel" dir="ltr" data-i="phoneV">011 1000 2911</a></div>
         <div class="row"><b data-i="also">Also</b><span data-i="alsoV">Dine-in · Takeaway · No-contact delivery</span></div>
         <div class="hero-cta">
-          <a class="btn" href="tel:+201110002911" data-i="call">Call us</a>
-          <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/201110002911" data-i="wa">WhatsApp</a>
-          <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/D.Cappuccino+Nasr+City" data-i="dir">Directions</a>
+          <a class="btn" href="tel:+201110002911" data-link="tel" data-i="call">Call us</a>
+          <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/201110002911" data-link="wa" data-i="wa">WhatsApp</a>
+          <a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/D.Cappuccino+Nasr+City" data-link="maps" data-i="dir">Directions</a>
         </div>
       </div>
       <div class="map rv" style="--d:.1s"><iframe title="Map to D.cappuccino" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=D.Cappuccino%20Cafe%2C%20Nasr%20City&output=embed"></iframe></div>
@@ -441,9 +442,9 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
     <div class="top">
       <a href="#top" class="logo"><span class="disc"><svg viewBox="0 0 42 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="2.6" d="M7 4H20A16 16 0 0 1 20 36H7A2.5 2.5 0 0 1 4.5 33.5V6.5A2.5 2.5 0 0 1 7 4Z"/><path stroke-width="2.6" d="M33.5 17H36a3 3 0 0 1 0 6H33.5"/><circle cx="19" cy="20" r="11.5" stroke-width="1.5"/><circle cx="19" cy="20" r="9" stroke-width="1.5"/><circle cx="19" cy="20" r="6" stroke-width="1.5"/><path stroke-width="1.2" d="M15 18a4.5 4.5 0 0 1 4-3"/></svg></span><span><b>D.cappuccino</b><small>الكافيه الرسمي للروقان</small></span></a>
       <div class="social">
-        <a class="ico" target="_blank" rel="noopener" href="https://www.facebook.com/D.Cappuccino.cafe/" aria-label="D.cappuccino on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21Z"/></svg></a>
-        <a class="ico" target="_blank" rel="noopener" href="https://www.instagram.com/d.cappuccinocafe/" aria-label="D.cappuccino on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 4.6c2.4 0 2.7 0 3.6.1 2.4.1 3.6 1.3 3.7 3.7.1.9.1 1.2.1 3.6s0 2.7-.1 3.6c-.1 2.4-1.3 3.6-3.7 3.7-.9.1-1.2.1-3.6.1s-2.7 0-3.6-.1c-2.4-.1-3.6-1.3-3.7-3.7-.1-.9-.1-1.2-.1-3.6s0-2.7.1-3.6c.1-2.4 1.3-3.6 3.7-3.7.9-.1 1.2-.1 3.6-.1ZM12 3c-2.4 0-2.8 0-3.7.1C5 3.2 3.2 5 3.1 8.3 3 9.2 3 9.6 3 12s0 2.8.1 3.7c.1 3.3 1.9 5.1 5.2 5.2.9.1 1.3.1 3.7.1s2.8 0 3.7-.1c3.3-.1 5.1-1.9 5.2-5.2.1-.9.1-1.3.1-3.7s0-2.8-.1-3.7C20.8 5 19 3.2 15.7 3.1 14.8 3 14.4 3 12 3Z"/></svg></a>
-        <a href="tel:+201110002911" dir="ltr">011 1000 2911</a>
+        <a class="ico" target="_blank" rel="noopener" href="https://www.facebook.com/D.Cappuccino.cafe/" data-link="facebook" aria-label="D.cappuccino on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21Z"/></svg></a>
+        <a class="ico" target="_blank" rel="noopener" href="https://www.instagram.com/d.cappuccinocafe/" data-link="instagram" aria-label="D.cappuccino on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 4.6c2.4 0 2.7 0 3.6.1 2.4.1 3.6 1.3 3.7 3.7.1.9.1 1.2.1 3.6s0 2.7-.1 3.6c-.1 2.4-1.3 3.6-3.7 3.7-.9.1-1.2.1-3.6.1s-2.7 0-3.6-.1c-2.4-.1-3.6-1.3-3.7-3.7-.1-.9-.1-1.2-.1-3.6s0-2.7.1-3.6c.1-2.4 1.3-3.6 3.7-3.7.9-.1 1.2-.1 3.6-.1ZM12 3c-2.4 0-2.8 0-3.7.1C5 3.2 3.2 5 3.1 8.3 3 9.2 3 9.6 3 12s0 2.8.1 3.7c.1 3.3 1.9 5.1 5.2 5.2.9.1 1.3.1 3.7.1s2.8 0 3.7-.1c3.3-.1 5.1-1.9 5.2-5.2.1-.9.1-1.3.1-3.7s0-2.8-.1-3.7C20.8 5 19 3.2 15.7 3.1 14.8 3 14.4 3 12 3Z"/></svg></a>
+        <a href="tel:+201110002911" data-link="tel" dir="ltr" data-i="phoneV">011 1000 2911</a>
       </div>
     </div>
     <div class="fine">
@@ -453,103 +454,35 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
   </div>
 </footer>
 
-<a class="fab" id="fab" target="_blank" rel="noopener" href="https://wa.me/201110002911" aria-label="WhatsApp D.cappuccino">
+<a class="fab" id="fab" target="_blank" rel="noopener" href="https://wa.me/201110002911" data-link="wa" aria-label="WhatsApp D.cappuccino">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
 </a>
 
 <script>
-const T = {
-  en:{nWhy:"Why us",nMenu:"Menu",nGal:"Gallery",nVisit:"Visit",ctaVisit:"Visit us",call:"Call us",
-    heroTag:"Nasr City · Abbas El Akkad",h1a:"The official café for",h1b:"slowing down",
-    lead:"No smoke, no loud music, just good coffee, generous plates and a corner for the kids. Pull up a chair and stay a while.",
-    ctaMenu:"See the menu",ctaFind:"Find us",p1:"Google rating",p2:"reviews",p3:"Facebook family",
-    st1:"Smoke-free",st1s:"every table, every hour",st2s:"3,790 Google reviews",st3:"so cozy!",
-    whyTag:"Why people stay",whyT1:"Made for",whyT2:"long, easy",whyT3:"afternoons",whyP:"The things guests mention again and again in their reviews.",
-    k1:"Smoke-free",k1p:"Fresh air at every table. Bring your parents, bring your little ones.",
-    k2:"Quiet, no music",k2p:"Hear your friends, finish your book, actually talk.",k2n:"\"quiet place\" · 99 reviews",
-    k3:"Kids corner",k3p:"A play area so parents can sip their coffee while it's still hot.",k3n:"\"kids area\" · 45 reviews",
-    k4:"Family friendly",k4p:"Respectful, relaxed and welcoming for every kind of gathering.",
-    mTag:"House signature",mT1:"Cheese",mT2:"Madness",mP:"Our over-the-top cheesecake, piled high and drenched in your favourite topping. The dessert regulars come back for.",
-    f1:"Caramel",f2:"Chocolate",f3:"Raspberry",
-    menuTag:"The menu",menuT1:"Something good,",menuT2:"all day",menuP:"From an oriental breakfast to a creamy pasta and a Lotus milkshake. Here are a few favourites.",
-    menuNote:"Dishes are from D.cappuccino's menu. Ask in store or call for today's prices.",
-    galTag:"Gallery",galT1:"Straight from",galT2:"our kitchen",
-    revTag:"Kind words",revT:"What our guests say",
-    q1:"“No smoking, super respectful for conservative people.”",q2:"“Incredible place… the food is incredible!!”",q3:"“The food and drinks are delicious and with a reasonable price.”",
-    c1:"Google review",c2:"Google review",c3:"Tripadvisor review",scoreT:"out of 5 from 3,790 Google reviews",
-    vTag:"Visit",vT1:"Your table is",vT2:"waiting",addr:"Address",addrV:"51 Ahmed Kasem Gouda St, first street off Abbas El Akkad (Ibn El Haytham), Nasr City, Cairo",
-    hours:"Hours",hoursV:"Open daily, until 11:30 PM",phone:"Phone",also:"Also",alsoV:"Dine-in · Takeaway · No-contact delivery",wa:"WhatsApp",dir:"Directions",
-    demo:"Design concept by Muhammed Hesham · not the official website",fav:"favourite",
-    cats:{breakfast:"Breakfast",pasta:"Pasta",mains:"Mains",salads:"Salads",desserts:"Desserts",coffee:"Coffee",cold:"Shakes & cold"}},
-  ar:{nWhy:"ليه إحنا",nMenu:"المنيو",nGal:"الصور",nVisit:"زورونا",ctaVisit:"زورونا",call:"اتصل بينا",
-    heroTag:"مدينة نصر · عباس العقاد",h1a:"الكافيه الرسمي",h1b:"للروقان",
-    lead:"مفيش سجاير ولا مزيكا عالية، بس قهوة حلوة وأطباق تشبّع وركن للأطفال. اقعد وخد راحتك.",
-    ctaMenu:"شوف المنيو",ctaFind:"مكاننا",p1:"تقييم جوجل",p2:"تقييم",p3:"متابع على فيسبوك",
-    st1:"ممنوع التدخين",st1s:"في كل وقت وكل ترابيزة",st2s:"٣٬٧٩٠ تقييم على جوجل",st3:"رايق!",
-    whyTag:"ليه الناس بتحب تقعد",whyT1:"معمول",whyT2:"للقعدة الحلوة",whyT3:"الطويلة",whyP:"الحاجات اللي الزوار بيكرروها في تقييماتهم.",
-    k1:"ممنوع التدخين",k1p:"هوا نضيف في كل ترابيزة. هات أهلك وهات ولادك.",
-    k2:"هادي ومن غير مزيكا",k2p:"اسمع صحابك، كمّل كتابك، واتكلموا براحتكم.",k2n:"«مكان هادي» · ٩٩ تقييم",
-    k3:"ركن أطفال",k3p:"مكان للعب عشان الأهل يشربوا قهوتهم وهي لسه سخنة.",k3n:"«منطقة أطفال» · ٤٥ تقييم",
-    k4:"مناسب للعائلات",k4p:"محترم ورايق ومرحب بكل أنواع اللمّة.",
-    mTag:"الأشهر عندنا",mT1:"تشيز",mT2:"مادنس",mP:"التشيز كيك المجنونة بتاعتنا، عالية ومغرقة بالصوص اللي تحبه. الحلو اللي الزباين بيرجعوا عشانه.",
-    f1:"كراميل",f2:"شوكولاتة",f3:"توت",
-    menuTag:"المنيو",menuT1:"حاجة حلوة",menuT2:"طول اليوم",menuP:"من الفطار الشرقي للباستا الكريمي وميلك شيك اللوتس. دي شوية من المفضلين.",
-    menuNote:"الأطباق من منيو دي كابتشينو. اسأل في المكان أو اتصل لأسعار النهارده.",
-    galTag:"الصور",galT1:"طالع",galT2:"من مطبخنا",
-    revTag:"كلام حلو",revT:"زوارنا بيقولوا إيه",
-    q1:"«ممنوع التدخين، ومحترم جداً للعائلات المحافظة.»",q2:"«مكان رائع… والأكل تحفة!!»",q3:"«الأكل والمشروبات لذيذة وبسعر معقول.»",
-    c1:"تقييم جوجل",c2:"تقييم جوجل",c3:"تقييم تريب أدفايزر",scoreT:"من ٥ من ٣٬٧٩٠ تقييم على جوجل",
-    vTag:"زورونا",vT1:"ترابيزتك",vT2:"مستنياك",addr:"العنوان",addrV:"٥١ ش أحمد قاسم جودة، أول شارع ابن الهيثم المتفرع من عباس العقاد، مدينة نصر، القاهرة",
-    hours:"المواعيد",hoursV:"يومياً لحد ١١:٣٠ مساءً",phone:"الهاتف",also:"كمان",alsoV:"أكل في المكان · تيك أواي · دليفري",wa:"واتساب",dir:"الاتجاهات",
-    demo:"تصميم تجريبي من محمد هشام · ليس الموقع الرسمي",fav:"مفضل",
-    cats:{breakfast:"الفطار",pasta:"باستا",mains:"أطباق رئيسية",salads:"سلطات",desserts:"حلويات",coffee:"قهوة",cold:"ميلك شيك وساقع"}}
-};
-/* dishes from D.cappuccino's published menu (elmenus); prices left off since they change */
-const MENU = {
-  breakfast:{img:"images/breakfast.jpg",items:[
-    {en:["Oriental Breakfast","Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"],ar:["فطار شرقي","فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"],fav:1},
-    {en:["Breakfast","Omelette, feta cheese, potatoes, toast and tea"],ar:["فطار","أومليت، جبنة فيتا، بطاطس، توست وشاي"]},
-    {en:["Classic Omelette","Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"],ar:["أومليت كلاسيك","أومليت بيبروني، بطاطس سبايسي، توست، سلطة وكوكتيل صوص"]},
-    {en:["Club Sandwich","Turkey, cheddar, pickles, mayo, fries and toast"],ar:["كلوب ساندوتش","تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"]}]},
-  pasta:{img:"images/pasta.jpg",items:[
-    {en:["Alfredo Pasta","Creamy white sauce with chicken"],ar:["باستا ألفريدو","صوص أبيض كريمي بالفراخ"],fav:1},
-    {en:["Negresco Pasta","Baked, golden and cheesy"],ar:["باستا نجرسكو","في الفرن، دهبية ومليانة جبنة"]},
-    {en:["Shrimp Noodles","Wok-tossed noodles with shrimp and vegetables"],ar:["نودلز جمبري","نودلز مقلبة مع جمبري وخضار"],fav:1},
-    {en:["Quattro Formaggi","Four cheeses, one very happy bowl"],ar:["كواترو فورماجي","أربع أنواع جبنة في طبق واحد"]},
-    {en:["Seafood Pasta","Shrimp, calamari and creamy sauce"],ar:["باستا سي فود","جمبري، كاليماري وصوص كريمي"]}]},
-  mains:{img:"images/grill.jpg",items:[
-    {en:["Mix Grill","Kofta, tawook and grilled chicken with rice and fries"],ar:["ميكس جريل","كفتة، طاووق وفراخ مشوية مع أرز وبطاطس"],fav:1},
-    {en:["Beef Stroganoff","Tender beef in a creamy mushroom sauce"],ar:["بيف ستروجانوف","لحم طري في صوص مشروم كريمي"]},
-    {en:["Mushroom Piccata","Chicken, mushroom and lemon-butter sauce"],ar:["مشروم بيكاتا","فراخ، مشروم وصوص ليمون بالزبدة"]},
-    {en:["Cordon Bleu","Crispy chicken stuffed with turkey and cheese"],ar:["كوردن بلو","فراخ مقرمشة محشية تركي وجبنة"]},
-    {en:["Shish Tawook Fattah","Rice, crispy bread, garlic sauce and tawook"],ar:["فتة شيش طاووق","أرز، عيش محمص، صوص ثوم وطاووق"]}]},
-  salads:{img:"images/salad.jpg",items:[
-    {en:["Hawaii Salad","Apple, grilled chicken, sweet corn and coloured peppers"],ar:["سلطة هاواي","تفاح، فراخ مشوية، ذرة وفلفل ألوان"],fav:1},
-    {en:["Chicken Caesar Salad","Grilled chicken, turkey, caesar sauce and iceberg"],ar:["سلطة سيزر بالفراخ","فراخ مشوية، تركي، صوص سيزر وخس آيسبرج"]},
-    {en:["D. Cappuccino Salad","Pasta, chicken, turkey, roast beef, corn and pesto"],ar:["سلطة دي كابتشينو","باستا، فراخ، تركي، روستو، ذرة وبيستو"]},
-    {en:["Greek Salad","Cucumber, tomatoes, olives, peppers and olive oil"],ar:["سلطة يوناني","خيار، طماطم، زيتون، فلفل وزيت زيتون"]},
-    {en:["Rocca Salad","Arugula and mushrooms"],ar:["سلطة جرجير","جرجير ومشروم"]}]},
-  desserts:{img:"images/brownie.jpg",items:[
-    {en:["Cheese Madness","Caramel, chocolate or raspberry"],ar:["تشيز مادنس","كراميل، شوكولاتة أو توت"],fav:1},
-    {en:["Dark Molten Cake","Warm chocolate heart"],ar:["دارك مولتن كيك","قلب شوكولاتة سخن"]},
-    {en:["Waffle","Crisp, warm, with your favourite topping"],ar:["وافل","مقرمش وسخن بالصوص اللي تحبه"]},
-    {en:["Coffee Toffee Ice Cream","Two of our favourite things"],ar:["آيس كريم كوفي توفي","اتنين من أحلى الحاجات"]}]},
-  coffee:{img:"images/latte.jpg",items:[
-    {en:["Cappuccino","The one we're named after"],ar:["كابتشينو","اللي اتسمينا على اسمه"],fav:1},
-    {en:["Lotus Coffee","Espresso, milk and Lotus biscuit"],ar:["لوتس كوفي","إسبريسو، لبن وبسكوت لوتس"]},
-    {en:["Nutella Turkish Coffee","A sweet twist on a classic"],ar:["قهوة تركي بالنوتيلا","لمسة حلوة على الكلاسيك"]},
-    {en:["Cortado","Espresso cut with warm milk"],ar:["كورتادو","إسبريسو مع لبن سخن"]},
-    {en:["Sahleb with Fruits","Warm, creamy, winter in a cup"],ar:["سحلب بالفواكه","سخن وكريمي، الشتا في كوباية"]}]},
-  cold:{img:"images/drink.jpg",items:[
-    {en:["Lotus Milkshake","Thick, sweet, crunchy"],ar:["ميلك شيك لوتس","تقيل وحلو ومقرمش"],fav:1},
-    {en:["Caramel Frappuccino","Iced, blended, topped with cream"],ar:["فرابتشينو كراميل","ساقع ومخفوق بالكريمة"]},
-    {en:["Pink Drink","A house cocktail that looks as good as it tastes"],ar:["بينك درينك","كوكتيل البيت، شكله زي طعمه"]},
-    {en:["Mango Smoothie","Fresh mango, blended thick"],ar:["سموذي مانجا","مانجا فريش مخفوقة تقيلة"]},
-    {en:["Iced Latte","Cold, smooth, simple"],ar:["آيس لاتيه","ساقع وناعم وبسيط"]}]}
-};
+const T = window.DEFAULT_TEXT;
 let lang="en", cat="breakfast", CUR={en:"EGP",ar:"جنيه"};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* Texts, photos and links edited in /admin ("Website" tab) are saved in content.json and override the defaults. */
+async function loadContent(){
+  try{
+    const r=await fetch("content.json",{cache:"no-store"}); if(!r.ok)return;
+    const d=await r.json(); if(!d||typeof d!=="object")return;
+    for(const l of ["en","ar"]){
+      const o=(d.text||{})[l]||{};
+      for(const k of Object.keys(o)) if(k!=="cats"&&typeof o[k]==="string"&&typeof T[l][k]==="string") T[l][k]=o[k];
+    }
+    const im=d.images||{};
+    for(const slot of Object.keys(im)) if(/^images\/[\w.\-\/]+$/.test(im[slot]))
+      document.querySelectorAll('img[data-img="'+slot+'"]').forEach(e=>{e.style.visibility="";e.src=im[slot];});
+    const ln=d.links||{};
+    const set=(sel,fn,v)=>{if(v)document.querySelectorAll(sel).forEach(a=>a.setAttribute("href",fn(v)));};
+    set('[data-link="tel"]',v=>"tel:"+v,ln.phone);
+    set('[data-link="wa"]',v=>"https://wa.me/"+v,ln.whatsapp);
+    for(const k of ["facebook","instagram","maps"]) if(/^https:\/\//.test(ln[k]||"")) set('[data-link="'+k+'"]',v=>v,ln[k]);
+  }catch(e){/* no content.json: keep defaults */}
+}
 
 /* The menu is editable from /admin. Try the saved menu first, then the bundled menu.json,
    and keep the embedded MENU above as a last resort (e.g. when opened from a folder). */
@@ -626,6 +559,7 @@ function lift(){
 if(still)lift(); else{addEventListener("load",lift); setTimeout(lift,3200);}
 
 applyLang();
+loadContent().then(applyLang);
 loadMenu().then(()=>{renderTabs();renderMenu(false);});
 </script>
 </body>

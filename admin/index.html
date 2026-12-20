@@ -104,6 +104,28 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
   .sec .ph{display:none}
 }
 @media(max-width:520px){.row{grid-template-columns:1fr}.more{grid-template-columns:1fr}}
+/* tabs */
+.tabs{display:flex;gap:4px;background:var(--bg);border:2px solid var(--ink);border-radius:999px;padding:3px}
+.tabs button{border:0;background:transparent;border-radius:999px;padding:6px 18px;font-weight:800;cursor:pointer;font-size:.95rem}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--card)}
+/* website tab */
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;padding-top:14px}
+.pc{border:1.5px solid var(--line);border-radius:14px;background:#fff;padding:10px;display:grid;gap:8px;align-content:start}
+.pc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1.5px solid var(--line);background:#efe6d6}
+.pc b{font-size:.92rem}
+.pc small{color:var(--muted);font-weight:600;font-size:.76rem;display:block}
+.pc .pcb{display:flex;gap:6px;flex-wrap:wrap}
+.pc.changed{border-color:var(--accent);box-shadow:0 0 0 2px #f3dcae}
+.pc select{padding:6px 8px;font-size:.82rem}
+.tx{display:grid;gap:4px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.tx:last-child{border-bottom:0}
+.tx .hint{font-size:.78rem;color:var(--muted);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tx .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tx textarea{min-height:60px}
+.tx input.edited,.tx textarea.edited,.lnk input.edited{border-color:var(--accent);background:#fff9ec}
+.lnk{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:12px}
+.sec .note{font-size:.84rem;color:var(--muted);padding-top:10px}
+@media(max-width:700px){.tx .two,.lnk{grid-template-columns:1fr}.tabs button{padding:6px 12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -125,24 +147,38 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
       <svg viewBox="0 0 42 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="2.6" d="M7 4H20A16 16 0 0 1 20 36H7A2.5 2.5 0 0 1 4.5 33.5V6.5A2.5 2.5 0 0 1 7 4Z"/><path stroke-width="2.6" d="M33.5 17H36a3 3 0 0 1 0 6H33.5"/><circle cx="19" cy="20" r="11.5" stroke-width="1.5"/><circle cx="19" cy="20" r="9" stroke-width="1.5"/><circle cx="19" cy="20" r="6" stroke-width="1.5"/></svg>
       <h1><span data-i="title">لوحة تحكم المنيو</span><small>D.cappuccino Café</small></h1>
     </div>
+    <nav class="tabs" role="tablist"><button id="tabMenu" role="tab" aria-selected="true" data-i="tabMenu">المنيو</button><button id="tabSite" role="tab" aria-selected="false" data-i="tabSite">الموقع</button></nav>
     <span id="status" role="status"></span>
     <a class="btn sec sm" href="../" target="_blank" rel="noopener" data-i="viewSite">عرض الموقع</a>
     <button class="btn sec sm" id="langApp">English</button>
     <button class="btn sec sm hide" id="logout" data-i="logout">خروج</button>
     <button class="btn gold" id="save" disabled data-i="save">حفظ التغييرات</button>
   </header>
+  <div id="panelMenu">
   <nav class="chips" id="chips" aria-label="Sections"></nav>
   <main class="wrap">
     <p class="help" data-i="help"></p>
     <div id="sections"></div>
     <button class="btn sec add-sec" id="addCat" data-i="addCat">+ قسم جديد</button>
   </main>
+  </div>
+  <div id="panelSite" class="hide">
+    <main class="wrap">
+      <p class="help" data-i="siteHelp"></p>
+      <div id="siteBox"></div>
+    </main>
+  </div>
 </section>
 <div class="toast" id="toast"><span></span></div>
 
+<script src="../texts.js"></script>
 <script>
 const I = {
-  ar:{loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
+  ar:{tabMenu:"المنيو",tabSite:"الموقع",siteHelp:"من هنا تعدّل صور الموقع ونصوصه وروابط التواصل. اترك الحقل كما هو ليبقى النص الأصلي. بعد التعديل اضغط \"حفظ التغييرات\".",
+    gPhotos:"صور الموقع",gContact:"أرقام وروابط التواصل",gHdr:"القائمة العلوية",gHero:"الواجهة الرئيسية",gWhy:"ليه الناس بتحب تقعد",gMad:"تشيز مادنس",gMenu:"قسم المنيو",gGal:"الصور",gRev:"آراء الزوار",gVisit:"زورونا",
+    upload:"رفع صورة جديدة",choose:"اختيار صورة موجودة",reset:"الصورة الأصلية",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر ملف صورة (JPG أو PNG أو WebP)",
+    pHero:"صورة الواجهة (الطبق الكبير)",pMad:"صورة تشيز مادنس",pG1:"المعرض 1 (طويلة)",pG2:"المعرض 2 (عريضة)",pG3:"المعرض 3",pG4:"المعرض 4 (طويلة)",pG5:"المعرض 5",pG6:"المعرض 6 (الشريط العريض)",
+    lPhone:"رقم الهاتف للاتصال",lWa:"رقم واتساب (بالأرقام فقط مع كود الدولة)",lFb:"رابط فيسبوك",lIg:"رابط إنستجرام",lMaps:"رابط الخريطة",fields:"حقل",changed:"معدّل",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
     wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ لا يعمل هنا: يحتاج استضافة تدعم PHP (أو Cloudflare Pages).",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
@@ -150,7 +186,11 @@ const I = {
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
     confirmDel:"حذف هذا الصنف؟",confirmDelCat:"حذف هذا القسم وكل أصنافه؟",newItem:"صنف جديد",newCat:"قسم جديد",noItems:"لا توجد أصناف في هذا القسم.",
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
-  en:{loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
+  en:{tabMenu:"Menu",tabSite:"Website",siteHelp:'Edit the website photos, texts and contact links here. Leave a field as it is to keep the original text. Press "Save changes" when you are done.',
+    gPhotos:"Website photos",gContact:"Phone numbers and links",gHdr:"Top menu",gHero:"Home / hero",gWhy:"Why people stay",gMad:"Cheese Madness",gMenu:"Menu section",gGal:"Gallery",gRev:"Reviews",gVisit:"Visit",
+    upload:"Upload new photo",choose:"Choose an existing photo",reset:"Original photo",uploading:"Uploading photo...",uploaded:"Photo uploaded",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image file (JPG, PNG or WebP)",
+    pHero:"Hero photo (big plate)",pMad:"Cheese Madness photo",pG1:"Gallery 1 (tall)",pG2:"Gallery 2 (wide)",pG3:"Gallery 3",pG4:"Gallery 4 (tall)",pG5:"Gallery 5",pG6:"Gallery 6 (wide banner)",
+    lPhone:"Phone number for calls",lWa:"WhatsApp number (digits only, with country code)",lFb:"Facebook link",lIg:"Instagram link",lMaps:"Map link",fields:"fields",changed:"edited",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
     wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving doesn\u2019t work here: it needs hosting with PHP (or Cloudflare Pages).",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
@@ -176,19 +216,21 @@ function h(tag, props = {}, ...kids){
   return e;
 }
 function toast(msg){const el=$("#toast");el.querySelector("span").textContent=msg;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),2200);}
+let dirtyS=false, site=null, lib=[];
 function setStatus(){
-  const s=$("#status");
-  s.className = dirty ? "dirty" : "";
-  s.textContent = dirty ? t("unsaved") : "";
-  $("#save").disabled = !dirty;
+  const s=$("#status"), d=dirty||dirtyS;
+  s.className = d ? "dirty" : "";
+  s.textContent = d ? t("unsaved") : "";
+  $("#save").disabled = !d;
 }
 function touch(){dirty=true;setStatus();}
+function touchSite(){dirtyS=true;setStatus();}
 
 function applyLang(){
   document.documentElement.lang=lang; document.documentElement.dir=lang==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
   $("#langApp").textContent=t("other"); $("#langLogin").textContent=t("other");
-  if(data) render(); setStatus();
+  if(data) render(); if(site) renderSite(); setStatus();
 }
 function toggleLang(){lang=lang==="ar"?"en":"ar";try{localStorage.setItem("dc_lang",lang)}catch{} applyLang();}
 $("#langApp").onclick=toggleLang; $("#langLogin").onclick=toggleLang;
@@ -216,11 +258,11 @@ async function saveMenu(){
   return r;
 }
 async function start(){
-  try{ await loadMenu(); showApp(); }
+  try{ await loadMenu(); await loadSite(); showApp(); }
   catch{ showLogin(); $("#loginErr").textContent = t("neterr"); }
 }
 function showLogin(){$("#login").classList.remove("hide");$("#app").classList.add("hide");}
-function showApp(){$("#login").classList.add("hide");$("#app").classList.remove("hide");applyLang();}
+function showApp(){$("#login").classList.add("hide");$("#app").classList.remove("hide");applyLang();let w="menu";try{w=localStorage.getItem("dc_tab")||"menu"}catch{} showTab(w==="site"?"site":"menu");}
 
 $("#loginForm").onsubmit = async e=>{
   e.preventDefault(); $("#loginErr").textContent="";
@@ -237,15 +279,15 @@ $("#logout").onclick = async ()=>{
 };
 $("#save").onclick = async ()=>{
   $("#save").disabled=true; $("#status").textContent=t("saving");
+  let failed=false;
+  const fail=r=>{failed=true; toast(r.noServer?t("notready"):((r.body&&r.body.error)||t("saveFail")));};
   try{
-    const r = await saveMenu();
-    if(r.noServer){ dirty=true; setStatus(); toast(t("notready")); return; }
-    if(r.status===401){ dirty=true; setStatus(); showLogin(); return; }
-    if(!r.ok){ dirty=true; setStatus(); toast((r.body&&r.body.error)||t("saveFail")); return; }
-    dirty=false; setStatus(); toast(t("saved"));
-  }catch{ dirty=true; setStatus(); toast(t("saveFail")); }
+    if(dirty){ const r=await saveMenu(); if(r.ok&&!r.noServer) dirty=false; else fail(r); }
+    if(dirtyS){ const r=await saveSite(); if(r.ok&&!r.noServer) dirtyS=false; else fail(r); }
+  }catch{ failed=true; toast(t("saveFail")); }
+  setStatus(); if(!failed) toast(t("saved"));
 };
-addEventListener("beforeunload", e=>{ if(dirty){ e.preventDefault(); e.returnValue=""; } });
+addEventListener("beforeunload", e=>{ if(dirty||dirtyS){ e.preventDefault(); e.returnValue=""; } });
 
 /* ---------- editor ---------- */
 const nm = o => o.name[lang==="ar"?"ar":"en"] || o.name.en || o.name.ar;
@@ -288,7 +330,7 @@ function section(c,ci){
   d.append(sum);
 
   // section settings: names, photo, delete
-  const imgs=[...new Set([...(data.images||[]),...data.categories.map(x=>x.img)])].sort();
+  const imgs=[...new Set([...(data.images||[]),...lib,...data.categories.map(x=>x.img)])].sort();
   const preview=h("img",{src:"../"+c.img,alt:""});
   const sel=h("select",{onchange:e=>{c.img=e.target.value;preview.src="../"+c.img;sum.querySelector(".ph").src="../"+c.img;touch();}},
     imgs.map(p=>h("option",{value:p,selected:p===c.img},p.replace("images/",""))));
@@ -368,6 +410,139 @@ $("#addCat").onclick=()=>{
   openSec.add(key); touch(); render();
   const d=document.getElementById("sec-"+key); if(d) d.scrollIntoView({behavior:"smooth",block:"start"});
 };
+
+
+/* ---------- Website tab: photos, texts, links ---------- */
+const DEF = window.DEFAULT_TEXT || {en:{},ar:{}};
+const SLOTS=[["hero","pHero","images/hero.jpg"],["madness","pMad","images/madness.jpg"],["g1","pG1","images/latte.jpg"],["g2","pG2","images/grill.jpg"],["g3","pG3","images/salad.jpg"],["g4","pG4","images/drink.jpg"],["g5","pG5","images/pasta.jpg"],["g6","pG6","images/banner.jpg"]];
+const GROUPS=[
+  ["gHdr",["nWhy","nMenu","nGal","nVisit","ctaVisit","call"]],
+  ["gHero",["heroTag","h1a","h1b","lead","ctaMenu","ctaFind","s1v","p1","s2v","p2","s3v","p3","st1","st1s","st2s","st3"]],
+  ["gWhy",["whyTag","whyT1","whyT2","whyT3","whyP","k1","k1p","k2","k2p","k2n","k3","k3p","k3n","k4","k4p"]],
+  ["gMad",["mTag","mT1","mT2","mP","f1","f2","f3"]],
+  ["gMenu",["menuTag","menuT1","menuT2","menuP","menuNote","fav"]],
+  ["gGal",["galTag","galT1","galT2"]],
+  ["gRev",["revTag","revT","q1","q2","q3","c1","c2","c3","scoreV","scoreT"]],
+  ["gVisit",["vTag","vT1","vT2","addr","addrV","hours","hoursV","phone","phoneV","also","alsoV","wa","dir","demo"]]
+];
+const LINKS=[["phone","lPhone","+201110002911"],["whatsapp","lWa","201110002911"],["facebook","lFb","https://www.facebook.com/D.Cappuccino.cafe/"],["instagram","lIg","https://www.instagram.com/d.cappuccinocafe/"],["maps","lMaps","https://www.google.com/maps/search/D.Cappuccino+Nasr+City"]];
+const openSite=new Set(["gPhotos"]);
+
+async function loadSite(){
+  let d=null;
+  try{ const r=await api("../content.json?t="+Date.now()); if(r.ok&&r.body&&typeof r.body==="object") d=r.body; }catch{}
+  d=d||{};
+  site={text:{en:Object.assign({},(d.text||{}).en),ar:Object.assign({},(d.text||{}).ar)},images:Object.assign({},d.images),links:Object.assign({},d.links)};
+  dirtyS=false;
+  try{ const r=await api("upload.php"); if(r.ok&&r.body&&Array.isArray(r.body.images)) lib=r.body.images; }catch{}
+  if(!lib.length) lib=(data&&data.images)||[];
+}
+async function saveSite(){
+  return api("save-content.php",{method:"POST",body:JSON.stringify(site)}).then(r=>{ if(r.status===404||r.status===405) r.noServer=true; return r; });
+}
+async function uploadPhoto(file){
+  const fd=new FormData(); fd.append("file",file);
+  const res=await fetch("upload.php",{method:"POST",body:fd,credentials:"same-origin"});
+  let body=null; try{ body=await res.json(); }catch{}
+  return {ok:res.ok,status:res.status,body,noServer:res.status===404||res.status===405};
+}
+
+function siteSection(id,title,sub,body){
+  const d=h("details",{class:"sec",id:"site-"+id},
+    h("summary",{},h("span",{class:"chev",innerHTML:chevron}),h("span",{class:"ttl"},title,sub?h("small",{},sub):null)),
+    h("div",{class:"sec-body"},body));
+  d.querySelector(".chev").innerHTML=chevron;
+  if(openSite.has(id)) d.open=true;
+  d.addEventListener("toggle",()=>{d.open?openSite.add(id):openSite.delete(id);});
+  return d;
+}
+
+function photoCard(slot,labelKey,def){
+  const cur=site.images[slot]||def;
+  const img=h("img",{src:"../"+cur,alt:"",onerror:function(){this.style.visibility="hidden";}});
+  const card=h("div",{class:"pc"+(site.images[slot]?" changed":"")});
+  const file=h("input",{type:"file",accept:"image/jpeg,image/png,image/webp",class:"hide"});
+  file.onchange=async()=>{
+    const f=file.files[0]; file.value=""; if(!f) return;
+    if(!/^image\/(jpeg|png|webp)$/.test(f.type)) return toast(t("notImg"));
+    if(f.size>6*1024*1024) return toast(t("bigFile"));
+    toast(t("uploading"));
+    try{
+      const r=await uploadPhoto(f);
+      if(r.noServer) return toast(t("notready"));
+      if(!r.ok||!r.body||!r.body.path) return toast((r.body&&r.body.error)||t("uploadFail"));
+      if(!lib.includes(r.body.path)) lib.push(r.body.path);
+      site.images[slot]=r.body.path; touchSite(); toast(t("uploaded")); renderSite();
+    }catch{ toast(t("uploadFail")); }
+  };
+  const opts=[...new Set([def,...lib,cur])].sort();
+  const sel=h("select",{"aria-label":t("choose"),onchange:e=>{
+    if(e.target.value===def) delete site.images[slot]; else site.images[slot]=e.target.value;
+    touchSite(); renderSite();}},
+    opts.map(p=>h("option",{value:p,selected:p===cur},p.replace(/^images\//,""))));
+  card.append(img,h("b",{},t(labelKey)),
+    h("div",{class:"pcb"},
+      h("button",{class:"btn gold sm",type:"button",onclick:()=>file.click()},"⬆ "+t("upload")),
+      site.images[slot]?h("button",{class:"btn sec sm",type:"button",onclick:()=>{delete site.images[slot];touchSite();renderSite();}},"↺ "+t("reset")):null),
+    sel,file);
+  return card;
+}
+
+function textField(key){
+  const dflt={en:DEF.en[key]||"",ar:DEF.ar[key]||""};
+  const long=Math.max(dflt.en.length,dflt.ar.length)>70;
+  const mk=l=>{
+    const cur=(site.text[l][key]!==undefined)?site.text[l][key]:dflt[l];
+    const el=h(long?"textarea":"input",{dir:l==="ar"?"rtl":"ltr",lang:l,"aria-label":key+" "+l.toUpperCase()},long?cur:null);
+    if(!long) el.value=cur;
+    el.classList.toggle("edited",cur!==dflt[l]);
+    el.oninput=()=>{
+      const v=el.value;
+      if(v===dflt[l]) delete site.text[l][key]; else site.text[l][key]=v;
+      el.classList.toggle("edited",v!==dflt[l]); touchSite();
+    };
+    return el;
+  };
+  const hint=(dflt.en||dflt.ar);
+  return h("div",{class:"tx"},h("div",{class:"hint",title:hint},hint.length>60?hint.slice(0,58)+"…":hint),
+    h("div",{class:"two"},mk("ar"),mk("en")));
+}
+
+function linkFields(){
+  return h("div",{class:"lnk"},...LINKS.map(([k,lk,ph])=>{
+    const el=h("input",{dir:"ltr",placeholder:ph,"aria-label":t(lk)});
+    el.value=site.links[k]||"";
+    el.classList.toggle("edited",!!el.value);
+    el.oninput=()=>{const v=el.value.trim(); if(v) site.links[k]=v; else delete site.links[k]; el.classList.toggle("edited",!!v); touchSite();};
+    return h("label",{},t(lk),el);
+  }));
+}
+
+function renderSite(){
+  const box=$("#siteBox"); if(!box||!site) return;
+  const scroll=scrollY;
+  const nImg=Object.keys(site.images).length;
+  const photos=siteSection("gPhotos",t("gPhotos"),`${SLOTS.length} ${t("fields")}`+(nImg?` · ${nImg} ${t("changed")}`:""),
+    h("div",{class:"photo-grid"},...SLOTS.map(([id,lk,def])=>photoCard(id,lk,def))));
+  const groups=GROUPS.map(([gk,keys])=>{
+    const n=keys.reduce((a,k)=>a+(site.text.en[k]!==undefined)+(site.text.ar[k]!==undefined),0);
+    return siteSection(gk,t(gk),`${keys.length} ${t("fields")}`+(n?` · ${n} ${t("changed")}`:""),
+      h("div",{},...keys.filter(k=>typeof DEF.en[k]==="string").map(textField)));
+  });
+  const contact=siteSection("gContact",t("gContact"),null,linkFields());
+  box.replaceChildren(photos,...groups,contact);
+  scrollTo(0,scroll);
+}
+
+function showTab(which){
+  const site_=which==="site";
+  $("#panelMenu").classList.toggle("hide",site_); $("#panelSite").classList.toggle("hide",!site_);
+  $("#tabMenu").setAttribute("aria-selected",String(!site_)); $("#tabSite").setAttribute("aria-selected",String(site_));
+  try{localStorage.setItem("dc_tab",which)}catch{}
+  if(site_&&site) renderSite();
+  scrollTo(0,0);
+}
+$("#tabMenu").onclick=()=>showTab("menu"); $("#tabSite").onclick=()=>showTab("site");
 
 const fitBar=()=>document.documentElement.style.setProperty("--hh",document.querySelector("header.bar").offsetHeight+"px");
 addEventListener("resize",fitBar); new ResizeObserver(fitBar).observe(document.querySelector("header.bar"));
