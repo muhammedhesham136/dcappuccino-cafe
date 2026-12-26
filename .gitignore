@@ -1,6 +1,2 @@
 _source/
 menu.backup.json
-content.backup.json
-images/uploads/*
-!images/uploads/.htaccess
-!images/uploads/.gitkeep
