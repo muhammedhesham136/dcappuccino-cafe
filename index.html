@@ -111,11 +111,13 @@ footer .logo .disc{color:var(--cream-2)}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:60px}.hero-art{width:min(86%,420px)}.s1{inset-inline-start:-8%}.s2{inset-inline-end:-6%}}
 
 /* glass band: logo cups, like the frosted glass in the cafe */
-.ticker{background:#efe6d6 url(images/pattern.png) repeat-x 0 50%/327px 182px;height:182px;border-block:2px solid var(--ink);overflow:hidden;transform:rotate(-1.2deg);margin:20px -10px;animation:tick 40s linear infinite}
-[dir=rtl] .ticker{animation-name:tick-rtl}
-@keyframes tick{to{background-position-x:-327px}}
-@keyframes tick-rtl{to{background-position-x:327px}}
-@media(max-width:700px){.ticker{height:120px;background-size:216px 120px}@keyframes tick{to{background-position-x:-216px}}@keyframes tick-rtl{to{background-position-x:216px}}}
+.ticker{background:var(--ink);color:var(--butter-2);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:20px -10px}
+.ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.ticker span{font:700 italic 1.5rem var(--serif);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.ticker span::after{content:"☕";font-style:normal;font-size:1.1rem}
+[dir=rtl] .ticker-track{animation-name:tick-rtl}
+@keyframes tick{to{transform:translateX(-50%)}}
+@keyframes tick-rtl{to{transform:translateX(50%)}}
 
 section{padding:110px 0}
 .head{max-width:640px;margin-bottom:50px}
@@ -324,7 +326,7 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tk"></div></div>
 
 <section id="why">
   <div class="wrap">
@@ -461,6 +463,7 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
 const T = {
   en:{nWhy:"Why us",nMenu:"Menu",nGal:"Gallery",nVisit:"Visit",ctaVisit:"Visit us",call:"Call us",
     heroTag:"Nasr City · Abbas El Akkad",h1a:"The official café for",h1b:"slowing down",
+    ticker:["Cheese Madness","Lotus milkshake","Oriental breakfast","Smoke-free","Kids corner","Shrimp noodles","Iced latte"],
     lead:"No smoke, no loud music, just good coffee, generous plates and a corner for the kids. Pull up a chair and stay a while.",
     ctaMenu:"See the menu",ctaFind:"Find us",p1:"Google rating",p2:"reviews",p3:"Facebook family",
     st1:"Smoke-free",st1s:"every table, every hour",st2s:"3,790 Google reviews",st3:"so cozy!",
@@ -483,6 +486,7 @@ const T = {
     cats:{breakfast:"Breakfast",pasta:"Pasta",mains:"Mains",salads:"Salads",desserts:"Desserts",coffee:"Coffee",cold:"Shakes & cold"}},
   ar:{nWhy:"ليه إحنا",nMenu:"المنيو",nGal:"الصور",nVisit:"زورونا",ctaVisit:"زورونا",call:"اتصل بينا",
     heroTag:"مدينة نصر · عباس العقاد",h1a:"الكافيه الرسمي",h1b:"للروقان",
+    ticker:["تشيز مادنس","ميلك شيك لوتس","فطار شرقي","ممنوع التدخين","ركن أطفال","نودلز جمبري","آيس لاتيه"],
     lead:"مفيش سجاير ولا مزيكا عالية، بس قهوة حلوة وأطباق تشبّع وركن للأطفال. اقعد وخد راحتك.",
     ctaMenu:"شوف المنيو",ctaFind:"مكاننا",p1:"تقييم جوجل",p2:"تقييم",p3:"متابع على فيسبوك",
     st1:"ممنوع التدخين",st1s:"في كل وقت وكل ترابيزة",st2s:"٣٬٧٩٠ تقييم على جوجل",st3:"رايق!",
@@ -579,6 +583,7 @@ function applyLang(){
   document.documentElement.lang=lang; document.documentElement.dir=lang==="ar"?"rtl":"ltr";
   $("#langBtn").textContent=lang==="ar"?"English":"العربية";
   document.querySelectorAll("[data-i]").forEach(e=>{const v=t[e.dataset.i]; if(typeof v==="string")e.textContent=v;});
+  const w=t.ticker.map(x=>`<span>${x}</span>`).join(""); $("#tk").innerHTML=w+w+w+w;
   renderTabs(); renderMenu(false);
 }
 function renderTabs(){
