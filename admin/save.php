@@ -40,7 +40,7 @@ foreach ($cats as $c) {
     $keys[$c['key']] = true;
     $n = $c['name'];
     if (!is_array($n) || !isset($n['en'], $n['ar']) || !s($n['en'], 80) || !s($n['ar'], 80) || trim($n['en']) === '' || trim($n['ar']) === '') out(400, $bad);
-    if (!s($c['img'], 120) || !preg_match('/^images\/[\w.\-]+$/', $c['img'])) out(400, $bad);
+    if (!s($c['img'], 120) || !preg_match("/^images\/(uploads\/)?[\w.\-]+$/", $c["img"])) out(400, $bad);
     if (!is_array($c['items']) || count($c['items']) > 60) out(400, $bad);
     $items = array();
     foreach ($c['items'] as $i) {
@@ -72,7 +72,7 @@ if ($total > 300) out(400, $bad);
 $images = array();
 if (isset($in['images']) && is_array($in['images'])) {
     foreach ($in['images'] as $p) {
-        if (s($p, 120) && preg_match('/^images\/[\w.\-]+$/', $p)) $images[$p] = true;
+        if (s($p, 120) && preg_match('/^images\/(uploads\/)?[\w.\-]+$/', $p)) $images[$p] = true;
     }
 }
 $images = array_slice(array_keys($images), 0, 100);

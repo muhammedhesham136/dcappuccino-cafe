@@ -32,3 +32,10 @@ If Save says "menu.json is not writable": in File Manager right-click `menu.json
 - To restore the previous menu: rename `menu.backup.json` to `menu.json`.
 - Photos are still added by the web designer: upload to `images/` and add the path to the `images` list in `menu.json`.
 - Ask the host which PHP version the plan runs. `save.php` works on PHP 5.4 and newer.
+
+## Category photos
+Open **Menu tab -> a category -> Section settings** and press **Upload new photo** (JPG, PNG or WebP, up to 6 MB; big photos are shrunk to 2000px). The photo is set for that category right away and shows next to its products on the site after you press **Save changes**. Uploaded photos are kept in `images/uploads/` and can be reused by any category from the "choose an existing photo" list.
+If an upload fails with "not writable", give the `images/uploads` folder permission `755` (or `775`) in File Manager.
+
+## Updating the site later: do not overwrite your saved data
+Your live menu edits are stored **on the host** in `menu.json` and your uploaded photos in `images/uploads/`. When you upload a newer version of the site files, **skip `menu.json` and the `images/uploads` folder** (or download them first as a backup), otherwise the copy from this repo replaces your saved changes. The host also keeps the previous menu as `menu.backup.json`.

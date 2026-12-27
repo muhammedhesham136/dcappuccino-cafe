@@ -142,7 +142,7 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 
 <script>
 const I = {
-  ar:{loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
+  ar:{upload:"رفع صورة جديدة",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة وتعيينها للقسم",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر صورة (JPG أو PNG أو WebP)",or:"أو اختر صورة موجودة",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
     wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ لا يعمل هنا: يحتاج استضافة تدعم PHP (أو Cloudflare Pages).",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
@@ -150,7 +150,7 @@ const I = {
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
     confirmDel:"حذف هذا الصنف؟",confirmDelCat:"حذف هذا القسم وكل أصنافه؟",newItem:"صنف جديد",newCat:"قسم جديد",noItems:"لا توجد أصناف في هذا القسم.",
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
-  en:{loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
+  en:{upload:"Upload new photo",uploading:"Uploading photo...",uploaded:"Photo uploaded and set for this category",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image (JPG, PNG or WebP)",or:"or choose an existing photo",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
     wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving doesn\u2019t work here: it needs hosting with PHP (or Cloudflare Pages).",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
@@ -160,7 +160,8 @@ const I = {
     leave:"You have unsaved changes. Leave anyway?",egp:"EGP",other:"العربية"}
 };
 let lang = (()=>{try{return localStorage.getItem("dc_lang")||"ar"}catch{return "ar"}})();
-let data = null, cur = 0, dirty = false;
+let data = null, cur = 0, dirty = false, lib = [];
+const settingsOpen = new Set();
 const $ = s => document.querySelector(s);
 const t = k => I[lang][k];
 
@@ -216,7 +217,11 @@ async function saveMenu(){
   return r;
 }
 async function start(){
-  try{ await loadMenu(); showApp(); }
+  try{
+    await loadMenu();
+    try{ const r=await api("upload.php"); if(r.ok&&r.body&&Array.isArray(r.body.images)) lib=r.body.images; }catch{}
+    showApp();
+  }
   catch{ showLogin(); $("#loginErr").textContent = t("neterr"); }
 }
 function showLogin(){$("#login").classList.remove("hide");$("#app").classList.add("hide");}
@@ -288,26 +293,51 @@ function section(c,ci){
   d.append(sum);
 
   // section settings: names, photo, delete
-  const imgs=[...new Set([...(data.images||[]),...data.categories.map(x=>x.img)])].sort();
+  const imgs=[...new Set([...(data.images||[]),...lib,...data.categories.map(x=>x.img)])].sort();
   const preview=h("img",{src:"../"+c.img,alt:""});
   const sel=h("select",{onchange:e=>{c.img=e.target.value;preview.src="../"+c.img;sum.querySelector(".ph").src="../"+c.img;touch();}},
     imgs.map(p=>h("option",{value:p,selected:p===c.img},p.replace("images/",""))));
+  const file=h("input",{type:"file",accept:"image/jpeg,image/png,image/webp",class:"hide"});
+  file.onchange=async()=>{
+    const f=file.files[0]; file.value=""; if(!f) return;
+    if(!/^image\/(jpeg|png|webp)$/.test(f.type)) return toast(t("notImg"));
+    if(f.size>6*1024*1024) return toast(t("bigFile"));
+    toast(t("uploading"));
+    try{
+      const r=await uploadPhoto(f);
+      if(r.noServer) return toast(t("notready"));
+      if(!r.ok||!r.body||!r.body.path) return toast((r.body&&r.body.error)||t("uploadFail"));
+      if(!lib.includes(r.body.path)) lib.push(r.body.path);
+      c.img=r.body.path; settingsOpen.add(c.key); openSec.add(c.key); touch(); render(); toast(t("uploaded"));
+    }catch{ toast(t("uploadFail")); }
+  };
   const settings=h("details",{class:"settings"},
     h("summary",{},"⚙ "+t("settings")),
     h("div",{class:"settings-grid"},
       h("div",{style:"display:grid;gap:10px"},
         h("label",{},t("catName")+" (AR)",h("input",{value:c.name.ar,dir:"rtl",oninput:e=>{c.name.ar=e.target.value;touch();},onchange:()=>{renderChips();if(lang==="ar")section_refresh(c,d);}})),
         h("label",{},t("catName")+" (EN)",h("input",{value:c.name.en,dir:"ltr",oninput:e=>{c.name.en=e.target.value;touch();},onchange:()=>{renderChips();if(lang==="en")section_refresh(c,d);}}))),
-      h("label",{},t("catImg"),sel),
+      h("div",{style:"display:grid;gap:8px"},
+        h("b",{style:"font-size:.85rem"},t("catImg")),
+        h("button",{class:"btn gold sm",type:"button",onclick:()=>file.click()},"⬆ "+t("upload")),
+        h("label",{},t("or"),sel),file),
       preview),
     h("div",{class:"settings-foot"},
       h("button",{class:"btn danger sm",type:"button",onclick:()=>{
         if(data.categories.length<2||!confirm(t("confirmDelCat")))return;
         data.categories.splice(ci,1);touch();render();}},t("delCat"))));
 
+  if(settingsOpen.has(c.key)) settings.open=true;
+  settings.addEventListener("toggle",()=>{settings.open?settingsOpen.add(c.key):settingsOpen.delete(c.key);});
   const body=h("div",{class:"sec-body"},settings,itemsBox(c));
   d.append(body);
   return d;
+}
+async function uploadPhoto(file){
+  const fd=new FormData(); fd.append("file",file);
+  const res=await fetch("upload.php",{method:"POST",body:fd,credentials:"same-origin"});
+  let body=null; try{ body=await res.json(); }catch{}
+  return {ok:res.ok,status:res.status,body,noServer:res.status===404||res.status===405};
 }
 function section_refresh(c,d){ d.querySelector(".ttl").firstChild.textContent=nm(c); }
 
