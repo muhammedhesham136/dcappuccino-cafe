@@ -69,6 +69,16 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 .settings>summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--cocoa);padding:6px 0}
 .settings-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:end;padding:10px 0 4px}
 .settings-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1.5px solid var(--line)}
+.subs{border-top:1.5px dashed var(--line);margin-top:10px;padding-top:10px}
+.subs>b{font-size:.9rem;color:var(--cocoa)}
+.subs-hint{margin:4px 0 8px;font-size:.8rem;color:var(--muted)}
+.sub{display:grid;grid-template-columns:1fr 1fr 150px auto;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:8px;margin-bottom:6px}
+.sub img{width:44px;height:44px;object-fit:cover;border-radius:8px;border:1.5px solid var(--line)}
+.sub .ph-row{display:flex;gap:6px;align-items:center}
+.sub select{max-width:100px}
+.sub .acts{display:flex;gap:4px}
+.more .sub-pick{grid-column:1/-1}
+@media(max-width:760px){.sub{grid-template-columns:1fr 1fr}}
 .settings-foot{display:flex;justify-content:flex-end;padding-top:8px}
 
 /* item rows */
@@ -142,7 +152,7 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 
 <script>
 const I = {
-  ar:{upload:"رفع صورة جديدة",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة وتعيينها للقسم",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر صورة (JPG أو PNG أو WebP)",or:"أو اختر صورة موجودة",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
+  ar:{upload:"رفع صورة جديدة",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة وتعيينها للقسم",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر صورة (JPG أو PNG أو WebP)",or:"أو اختر صورة موجودة",subs:"الأقسام الفرعية",subBad:"كل قسم فرعي يحتاج اسمًا بالعربي والإنجليزي",subHint:"مثال: باستا ← جمبري، جبنة. لكل قسم فرعي صورة اختيارية؛ بدونها تظهر صورة القسم.",addSub:"+ قسم فرعي",subName:"اسم القسم الفرعي",subNone:"بدون (صورة القسم)",itemSub:"القسم الفرعي",noSub:"— بدون —",confirmDelSub:"حذف هذا القسم الفرعي؟ ستبقى أصنافه في القسم بدون قسم فرعي.",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
     wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ لا يعمل هنا: يحتاج استضافة تدعم PHP (أو Cloudflare Pages).",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
@@ -150,7 +160,7 @@ const I = {
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
     confirmDel:"حذف هذا الصنف؟",confirmDelCat:"حذف هذا القسم وكل أصنافه؟",newItem:"صنف جديد",newCat:"قسم جديد",noItems:"لا توجد أصناف في هذا القسم.",
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
-  en:{upload:"Upload new photo",uploading:"Uploading photo...",uploaded:"Photo uploaded and set for this category",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image (JPG, PNG or WebP)",or:"or choose an existing photo",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
+  en:{upload:"Upload new photo",uploading:"Uploading photo...",uploaded:"Photo uploaded and set for this category",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image (JPG, PNG or WebP)",or:"or choose an existing photo",subs:"Subsections",subBad:"Every subsection needs an Arabic and an English name",subHint:"Example: Pasta \u2192 Shrimp, Cheese. Each subsection can have its own photo; without one the section photo is shown.",addSub:"+ Subsection",subName:"Subsection name",subNone:"none (section photo)",itemSub:"Subsection",noSub:"\u2014 none \u2014",confirmDelSub:"Delete this subsection? Its items stay in the section with no subsection.",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
     wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving doesn\u2019t work here: it needs hosting with PHP (or Cloudflare Pages).",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
@@ -241,6 +251,8 @@ $("#logout").onclick = async ()=>{
   dirty=false; await api("../api/logout",{method:"POST"}); data=null; showLogin();
 };
 $("#save").onclick = async ()=>{
+  const bad=data.categories.find(c=>(c.subs||[]).some(sb=>!sb.name.en.trim()||!sb.name.ar.trim()));
+  if(bad){ openSec.add(bad.key); settingsOpen.add(bad.key); render(); return toast(t("subBad")); }
   $("#save").disabled=true; $("#status").textContent=t("saving");
   try{
     const r = await saveMenu();
@@ -322,6 +334,7 @@ function section(c,ci){
         h("button",{class:"btn gold sm",type:"button",onclick:()=>file.click()},"⬆ "+t("upload")),
         h("label",{},t("or"),sel),file),
       preview),
+    subsEditor(c),
     h("div",{class:"settings-foot"},
       h("button",{class:"btn danger sm",type:"button",onclick:()=>{
         if(data.categories.length<2||!confirm(t("confirmDelCat")))return;
@@ -332,6 +345,56 @@ function section(c,ci){
   const body=h("div",{class:"sec-body"},settings,itemsBox(c));
   d.append(body);
   return d;
+}
+function relabel(c,sb){
+  document.querySelectorAll("#sec-"+c.key+" .sub-pick option").forEach(o=>{if(o.value===sb.key)o.textContent=nm(sb)||"?";});
+}
+function subsEditor(c){
+  if(!c.subs) c.subs=[];
+  const keep=()=>{settingsOpen.add(c.key);openSec.add(c.key);};
+  const allImgs=()=>[...new Set([...(data.images||[]),...lib,...data.categories.map(x=>x.img),...data.categories.flatMap(x=>(x.subs||[]).map(s=>s.img).filter(Boolean))])].sort();
+  const rows=c.subs.map((sb,si)=>{
+    const prev=h("img",{src:sb.img?"../"+sb.img:"../"+c.img,alt:""});
+    const sel=h("select",{onchange:e=>{sb.img=e.target.value;prev.src="../"+(sb.img||c.img);touch();}},
+      h("option",{value:"",selected:!sb.img},t("subNone")),
+      allImgs().map(p=>h("option",{value:p,selected:p===sb.img},p.replace("images/",""))));
+    const file=h("input",{type:"file",accept:"image/jpeg,image/png,image/webp",class:"hide"});
+    file.onchange=async()=>{
+      const f=file.files[0]; file.value=""; if(!f) return;
+      if(!/^image\/(jpeg|png|webp)$/.test(f.type)) return toast(t("notImg"));
+      if(f.size>6*1024*1024) return toast(t("bigFile"));
+      toast(t("uploading"));
+      try{
+        const r=await uploadPhoto(f);
+        if(r.noServer) return toast(t("notready"));
+        if(!r.ok||!r.body||!r.body.path) return toast((r.body&&r.body.error)||t("uploadFail"));
+        if(!lib.includes(r.body.path)) lib.push(r.body.path);
+        sb.img=r.body.path; keep(); touch(); render(); toast(t("uploaded"));
+      }catch{ toast(t("uploadFail")); }
+    };
+    return h("div",{class:"sub"},
+      h("input",{value:sb.name.ar,dir:"rtl",placeholder:t("subName")+" (AR)","aria-label":t("subName")+" (AR)",oninput:e=>{sb.name.ar=e.target.value;touch();relabel(c,sb);}}),
+      h("input",{value:sb.name.en,dir:"ltr",placeholder:t("subName")+" (EN)","aria-label":t("subName")+" (EN)",oninput:e=>{sb.name.en=e.target.value;touch();relabel(c,sb);}}),
+      h("div",{class:"ph-row"},prev,h("div",{style:"display:grid;gap:4px"},
+        h("button",{class:"btn gold sm",type:"button",onclick:()=>file.click()},"\u2b06"),sel),file),
+      h("div",{class:"acts"},
+        h("button",{class:"ib",type:"button",title:t("up"),"aria-label":t("up"),onclick:()=>{if(move(c.subs,si,-1)){keep();touch();render();}}},"\u2191"),
+        h("button",{class:"ib",type:"button",title:t("down"),"aria-label":t("down"),onclick:()=>{if(move(c.subs,si,1)){keep();touch();render();}}},"\u2193"),
+        h("button",{class:"ib del",type:"button",title:t("del"),"aria-label":t("del"),onclick:()=>{
+          if(!confirm(t("confirmDelSub"))) return;
+          c.items.forEach(i=>{if(i.sub===sb.key) delete i.sub;});
+          c.subs.splice(si,1); keep(); touch(); render();}},"\u2715")));
+  });
+  return h("div",{class:"subs"},
+    h("b",{},t("subs")),
+    h("p",{class:"subs-hint"},t("subHint")),
+    ...rows,
+    h("button",{class:"btn gold sm",type:"button",onclick:()=>{
+      c.subs.push({key:uid("s"),name:{en:"",ar:""},img:""});
+      keep(); touch(); render();
+      const last=document.querySelectorAll("#sec-"+c.key+" .sub");
+      if(last.length) last[last.length-1].querySelector("input").focus();
+    }},t("addSub")));
 }
 async function uploadPhoto(file){
   const fd=new FormData(); fd.append("file",file);
@@ -387,6 +450,10 @@ function itemRow(c,it,i,draw){
         h("button",{class:"ib",type:"button",title:t("down"),"aria-label":t("down"),onclick:()=>{if(move(c.items,i,1)){touch();draw();}}},"↓"),
         h("button",{class:"ib del",type:"button",title:t("del"),"aria-label":t("del"),onclick:()=>{if(confirm(t("confirmDel"))){c.items.splice(i,1);touch();draw();}}},"✕"))),
     h("div",{class:"more"},
+      (c.subs&&c.subs.length)?h("label",{class:"sub-pick"},t("itemSub"),
+        h("select",{onchange:e=>{if(e.target.value) it.sub=e.target.value; else delete it.sub; touch();}},
+          h("option",{value:"",selected:!it.sub},t("noSub")),
+          c.subs.map(s=>h("option",{value:s.key,selected:s.key===it.sub},nm(s)||"?")))):null,
       h("label",{},t("descAr"),h("textarea",{dir:"rtl",oninput:bind(it.ar,"desc")},it.ar.desc||"")),
       h("label",{},t("descEn"),h("textarea",{dir:"ltr",oninput:bind(it.en,"desc")},it.en.desc||""))));
   return el;

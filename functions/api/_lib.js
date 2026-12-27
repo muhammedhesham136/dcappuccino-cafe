@@ -73,6 +73,20 @@ export function cleanMenu(input) {
     if (!c.name || !str(c.name.en, 80) || !str(c.name.ar, 80)) return null;
     if (!str(c.img, 120) || !/^images\/[\w.\-]+$/.test(c.img)) return null;
     if (!Array.isArray(c.items) || c.items.length > 60) return null;
+    // optional subsections: [{key, name:{en,ar}, img}]
+    const subs = [];
+    const skeys = new Set();
+    if (c.subs !== undefined) {
+      if (!Array.isArray(c.subs) || c.subs.length > 12) return null;
+      for (const sb of c.subs) {
+        if (!sb || !str(sb.key, 40) || !/^[a-z0-9_-]+$/i.test(sb.key) || skeys.has(sb.key)) return null;
+        if (!sb.name || !str(sb.name.en, 80) || !str(sb.name.ar, 80) || !sb.name.en.trim() || !sb.name.ar.trim()) return null;
+        const simg = sb.img || "";
+        if (simg !== "" && (!str(simg, 120) || !/^images\/(uploads\/)?[\w.\-]+$/.test(simg))) return null;
+        skeys.add(sb.key);
+        subs.push({ key: sb.key, name: { en: sb.name.en.trim(), ar: sb.name.ar.trim() }, img: simg });
+      }
+    }
     const items = [];
     for (const i of c.items) {
       total++;
@@ -83,16 +97,21 @@ export function cleanMenu(input) {
         price = Number(i.price);
         if (!Number.isFinite(price) || price < 0 || price > 100000) return null;
       }
-      items.push({
+      const row = {
         id: i.id,
         en: { name: i.en.name.trim(), desc: (i.en.desc || "").trim() },
         ar: { name: i.ar.name.trim(), desc: (i.ar.desc || "").trim() },
         price,
         fav: !!i.fav,
         hidden: !!i.hidden,
-      });
+      };
+      if (typeof i.sub === "string" && skeys.has(i.sub)) row.sub = i.sub;
+      items.push(row);
     }
-    categories.push({ key: c.key, name: { en: c.name.en.trim(), ar: c.name.ar.trim() }, img: c.img, items });
+    const cat = { key: c.key, name: { en: c.name.en.trim(), ar: c.name.ar.trim() }, img: c.img };
+    if (subs.length) cat.subs = subs;
+    cat.items = items;
+    categories.push(cat);
   }
   if (total > 300) return null;
   const cur = input.currency || {};

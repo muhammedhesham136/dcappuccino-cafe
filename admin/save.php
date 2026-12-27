@@ -42,6 +42,20 @@ foreach ($cats as $c) {
     if (!is_array($n) || !isset($n['en'], $n['ar']) || !s($n['en'], 80) || !s($n['ar'], 80) || trim($n['en']) === '' || trim($n['ar']) === '') out(400, $bad);
     if (!s($c['img'], 120) || !preg_match("/^images\/(uploads\/)?[\w.\-]+$/", $c["img"])) out(400, $bad);
     if (!is_array($c['items']) || count($c['items']) > 60) out(400, $bad);
+    // optional subsections: [{key, name:{en,ar}, img}]
+    $subs = array(); $skeys = array();
+    if (isset($c['subs'])) {
+        if (!is_array($c['subs']) || count($c['subs']) > 12) out(400, $bad);
+        foreach ($c['subs'] as $sb) {
+            if (!is_array($sb) || !isset($sb['key'], $sb['name']) || !is_array($sb['name'])) out(400, $bad);
+            if (!s($sb['key'], 40) || !preg_match('/^[a-z0-9_-]+$/i', $sb['key']) || isset($skeys[$sb['key']])) out(400, $bad);
+            if (!isset($sb['name']['en'], $sb['name']['ar']) || !s($sb['name']['en'], 80) || !s($sb['name']['ar'], 80) || trim($sb['name']['en']) === '' || trim($sb['name']['ar']) === '') out(400, $bad);
+            $simg = isset($sb['img']) ? $sb['img'] : '';
+            if ($simg !== '' && (!s($simg, 120) || !preg_match("/^images\/(uploads\/)?[\w.\-]+$/", $simg))) out(400, $bad);
+            $skeys[$sb['key']] = true;
+            $subs[] = array('key' => $sb['key'], 'name' => array('en' => trim($sb['name']['en']), 'ar' => trim($sb['name']['ar'])), 'img' => $simg);
+        }
+    }
     $items = array();
     foreach ($c['items'] as $i) {
         $total++;
@@ -56,7 +70,7 @@ foreach ($cats as $c) {
             $price = $i['price'] + 0;
             if ($price < 0 || $price > 100000) out(400, $bad);
         }
-        $items[] = array(
+        $row = array(
             'id' => $i['id'],
             'en' => array('name' => trim($i['en']['name']), 'desc' => trim($ed)),
             'ar' => array('name' => trim($i['ar']['name']), 'desc' => trim($ad)),
@@ -64,8 +78,13 @@ foreach ($cats as $c) {
             'fav' => !empty($i['fav']),
             'hidden' => !empty($i['hidden']),
         );
+        if (isset($i['sub']) && is_string($i['sub']) && isset($skeys[$i['sub']])) $row['sub'] = $i['sub'];
+        $items[] = $row;
     }
-    $categories[] = array('key' => $c['key'], 'name' => array('en' => trim($n['en']), 'ar' => trim($n['ar'])), 'img' => $c['img'], 'items' => $items);
+    $cat = array('key' => $c['key'], 'name' => array('en' => trim($n['en']), 'ar' => trim($n['ar'])), 'img' => $c['img']);
+    if (count($subs)) $cat['subs'] = $subs;
+    $cat['items'] = $items;
+    $categories[] = $cat;
 }
 if ($total > 300) out(400, $bad);
 
