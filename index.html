@@ -168,6 +168,10 @@ section{padding:110px 0}
 .tab:hover{transform:translateY(-2px)}
 .tab[aria-selected=true]{background:var(--butter)}
 .items{display:grid;gap:4px;transition:opacity .25s}
+.item .thumb{flex:none;width:76px;height:76px;object-fit:cover;border-radius:14px;border:2px solid var(--ink);cursor:pointer;transition:transform .2s}
+.item .thumb:hover{transform:scale(1.05) rotate(-1.5deg)}
+.item.has-img{cursor:pointer}
+.item.active .dot{background:var(--ink)}
 .items.fade{opacity:0}
 .item{display:flex;gap:16px;align-items:flex-start;padding:18px 4px;border-bottom:2px dashed var(--line)}
 .item .dot{flex:none;width:12px;height:12px;margin-top:9px;border-radius:50%;border:2px solid var(--ink);background:var(--butter-2)}
@@ -567,7 +571,7 @@ async function loadMenu(){
       for(const c of d.categories){
         const items=c.items.filter(i=>!i.hidden);
         if(!items.length)continue;
-        MENU[c.key]={img:c.img,items:items.map(i=>({en:[i.en.name,i.en.desc||""],ar:[i.ar.name,i.ar.desc||""],fav:i.fav,price:i.price}))};
+        MENU[c.key]={img:c.img,items:items.map(i=>({en:[i.en.name,i.en.desc||""],ar:[i.ar.name,i.ar.desc||""],fav:i.fav,price:i.price,img:i.img||""}))};
         T.en.cats[c.key]=c.name.en;T.ar.cats[c.key]=c.name.ar;
       }
       if(d.currency)CUR=d.currency;
@@ -593,9 +597,16 @@ function renderTabs(){
 function renderMenu(animate){
   const t=T[lang], c=MENU[cat], el=$("#items"), img=$("#menuImg");
   const draw=()=>{
-    el.innerHTML=c.items.map(i=>`<div class="item"><span class="dot"></span><div><h3>${esc(i[lang][0])}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${esc(i[lang][1])}</p></div>${i.price!=null?`<span class="price">${esc(i.price)} ${esc(CUR[lang])}</span>`:""}</div>`).join("");
+    el.innerHTML=c.items.map((i,n)=>`<div class="item${i.img?" has-img":""}" data-n="${n}"><span class="dot"></span>${i.img?`<img class="thumb" src="${esc(i.img)}" alt="" loading="lazy" onerror="this.remove()">`:""}<div><h3>${esc(i[lang][0])}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${esc(i[lang][1])}</p></div>${i.price!=null?`<span class="price">${esc(i.price)} ${esc(CUR[lang])}</span>`:""}</div>`).join("");
     if(!img.src.endsWith(c.img)){img.style.visibility="";img.src=c.img;}
     img.alt=t.cats[cat]; $("#menuLabel").textContent=t.cats[cat];
+    el.querySelectorAll(".item.has-img").forEach(d=>d.onclick=()=>{
+      const it=c.items[+d.dataset.n];
+      el.querySelectorAll(".item").forEach(x=>x.classList.toggle("active",x===d));
+      img.classList.add("swap");
+      setTimeout(()=>{img.style.visibility="";img.src=it.img;img.alt=it[lang][0];$("#menuLabel").textContent=it[lang][0];img.classList.remove("swap");},200);
+      if(matchMedia("(max-width:860px)").matches)img.scrollIntoView({behavior:"smooth",block:"center"});
+    });
     el.classList.remove("fade"); img.classList.remove("swap");
   };
   if(!animate)return draw();

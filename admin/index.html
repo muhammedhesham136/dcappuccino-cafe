@@ -86,6 +86,12 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 .ib:hover{background:var(--accent-2)}
 .ib.del{border-color:var(--bad);color:var(--bad)}
 .ib.del:hover{background:#f7d8d3}
+.more .ph-box{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1.5px dashed var(--line);border-radius:10px;padding:8px}
+.more .ph-box img{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1.5px solid var(--line)}
+.more .ph-box .none{width:64px;height:64px;border-radius:10px;border:1.5px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:1.4rem}
+.more .ph-box select{max-width:220px}
+.ib.more-btn.has-img::after{content:"";position:absolute;top:3px;inset-inline-end:3px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.ib.more-btn{position:relative}
 .more{display:none;padding:0 12px 12px;grid-template-columns:1fr 1fr;gap:10px}
 .it.open .more{display:grid}
 .it.open .ib.more-btn{background:var(--ink);color:var(--card)}
@@ -142,7 +148,7 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 
 <script>
 const I = {
-  ar:{upload:"رفع صورة جديدة",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة وتعيينها للقسم",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر صورة (JPG أو PNG أو WebP)",or:"أو اختر صورة موجودة",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
+  ar:{upload:"رفع صورة جديدة",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة وتعيينها للقسم",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر صورة (JPG أو PNG أو WebP)",or:"أو اختر صورة موجودة",itemPhoto:"صورة الصنف",noPhoto:"بدون صورة",rmPhoto:"إزالة الصورة",itemUp:"تم رفع الصورة وتعيينها للصنف",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
     wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ لا يعمل هنا: يحتاج استضافة تدعم PHP (أو Cloudflare Pages).",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
@@ -150,7 +156,7 @@ const I = {
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
     confirmDel:"حذف هذا الصنف؟",confirmDelCat:"حذف هذا القسم وكل أصنافه؟",newItem:"صنف جديد",newCat:"قسم جديد",noItems:"لا توجد أصناف في هذا القسم.",
     leave:"لديك تغييرات غير محفوظة. هل تريد المغادرة؟",egp:"جنيه",other:"English"},
-  en:{upload:"Upload new photo",uploading:"Uploading photo...",uploaded:"Photo uploaded and set for this category",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image (JPG, PNG or WebP)",or:"or choose an existing photo",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
+  en:{upload:"Upload new photo",uploading:"Uploading photo...",uploaded:"Photo uploaded and set for this category",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image (JPG, PNG or WebP)",or:"or choose an existing photo",itemPhoto:"Item photo",noPhoto:"No photo",rmPhoto:"Remove photo",itemUp:"Photo uploaded and set for this item",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
     wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving doesn\u2019t work here: it needs hosting with PHP (or Cloudflare Pages).",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
@@ -362,6 +368,39 @@ function itemsBox(c){
   return h("div",{},list,add);
 }
 
+function photoBox(c,it,moreBtn){
+  const imgs=()=>[...new Set([...(data.images||[]),...lib,...data.categories.map(x=>x.img),...data.categories.flatMap(x=>x.items.map(i=>i.img).filter(Boolean))])].sort();
+  const box=h("div",{class:"ph-box"});
+  const file=h("input",{type:"file",accept:"image/jpeg,image/png,image/webp",class:"hide"});
+  const draw=()=>{
+    moreBtn.classList.toggle("has-img",!!it.img);
+    const sel=h("select",{"aria-label":t("itemPhoto"),onchange:e=>{if(e.target.value)it.img=e.target.value;else delete it.img;touch();draw();}},
+      h("option",{value:"",selected:!it.img},t("noPhoto")),
+      imgs().map(p=>h("option",{value:p,selected:p===it.img},p.replace("images/",""))));
+    box.replaceChildren(
+      it.img?h("img",{src:"../"+it.img,alt:""}):h("span",{class:"none"},"▣"),
+      h("b",{style:"font-size:.85rem"},t("itemPhoto")),
+      h("button",{class:"btn gold sm",type:"button",onclick:()=>file.click()},"⬆ "+t("upload")),
+      sel,
+      it.img?h("button",{class:"btn danger sm",type:"button",onclick:()=>{delete it.img;touch();draw();}},t("rmPhoto")):null,
+      file);
+  };
+  file.onchange=async()=>{
+    const f=file.files[0]; file.value=""; if(!f) return;
+    if(!/^image\/(jpeg|png|webp)$/.test(f.type)) return toast(t("notImg"));
+    if(f.size>6*1024*1024) return toast(t("bigFile"));
+    toast(t("uploading"));
+    try{
+      const r=await uploadPhoto(f);
+      if(r.noServer) return toast(t("notready"));
+      if(!r.ok||!r.body||!r.body.path) return toast((r.body&&r.body.error)||t("uploadFail"));
+      if(!lib.includes(r.body.path)) lib.push(r.body.path);
+      it.img=r.body.path; touch(); draw(); toast(t("itemUp"));
+    }catch{ toast(t("uploadFail")); }
+  };
+  draw();
+  return box;
+}
 function itemRow(c,it,i,draw){
   const bind=(obj,key)=>e=>{obj[key]=e.target.value;touch();};
   const el=h("div",{class:"it"+(it.hidden?" is-hidden":"")});
@@ -387,6 +426,7 @@ function itemRow(c,it,i,draw){
         h("button",{class:"ib",type:"button",title:t("down"),"aria-label":t("down"),onclick:()=>{if(move(c.items,i,1)){touch();draw();}}},"↓"),
         h("button",{class:"ib del",type:"button",title:t("del"),"aria-label":t("del"),onclick:()=>{if(confirm(t("confirmDel"))){c.items.splice(i,1);touch();draw();}}},"✕"))),
     h("div",{class:"more"},
+      photoBox(c,it,moreBtn),
       h("label",{},t("descAr"),h("textarea",{dir:"rtl",oninput:bind(it.ar,"desc")},it.ar.desc||"")),
       h("label",{},t("descEn"),h("textarea",{dir:"ltr",oninput:bind(it.en,"desc")},it.en.desc||""))));
   return el;

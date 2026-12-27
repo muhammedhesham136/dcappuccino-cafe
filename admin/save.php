@@ -56,7 +56,7 @@ foreach ($cats as $c) {
             $price = $i['price'] + 0;
             if ($price < 0 || $price > 100000) out(400, $bad);
         }
-        $items[] = array(
+        $row = array(
             'id' => $i['id'],
             'en' => array('name' => trim($i['en']['name']), 'desc' => trim($ed)),
             'ar' => array('name' => trim($i['ar']['name']), 'desc' => trim($ad)),
@@ -64,6 +64,12 @@ foreach ($cats as $c) {
             'fav' => !empty($i['fav']),
             'hidden' => !empty($i['hidden']),
         );
+        // optional photo of the item
+        if (isset($i['img']) && $i['img'] !== '' && $i['img'] !== null) {
+            if (!s($i['img'], 120) || !preg_match("/^images\/(uploads\/)?[\w.\-]+$/", $i['img'])) out(400, $bad);
+            $row['img'] = $i['img'];
+        }
+        $items[] = $row;
     }
     $categories[] = array('key' => $c['key'], 'name' => array('en' => trim($n['en']), 'ar' => trim($n['ar'])), 'img' => $c['img'], 'items' => $items);
 }

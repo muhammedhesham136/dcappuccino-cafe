@@ -83,14 +83,20 @@ export function cleanMenu(input) {
         price = Number(i.price);
         if (!Number.isFinite(price) || price < 0 || price > 100000) return null;
       }
-      items.push({
+      const row = {
         id: i.id,
         en: { name: i.en.name.trim(), desc: (i.en.desc || "").trim() },
         ar: { name: i.ar.name.trim(), desc: (i.ar.desc || "").trim() },
         price,
         fav: !!i.fav,
         hidden: !!i.hidden,
-      });
+      };
+      // optional photo of the item
+      if (i.img) {
+        if (!str(i.img, 120) || !/^images\/(uploads\/)?[\w.\-]+$/.test(i.img)) return null;
+        row.img = i.img;
+      }
+      items.push(row);
     }
     categories.push({ key: c.key, name: { en: c.name.en.trim(), ar: c.name.ar.trim() }, img: c.img, items });
   }
