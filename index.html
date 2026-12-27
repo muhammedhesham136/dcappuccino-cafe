@@ -167,10 +167,6 @@ section{padding:110px 0}
 .tab{border:2px solid var(--ink);background:var(--paper);border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;color:var(--ink);transition:background .2s,transform .2s}
 .tab:hover{transform:translateY(-2px)}
 .tab[aria-selected=true]{background:var(--butter)}
-.subtabs{display:flex;gap:6px;flex-wrap:wrap;margin:-12px 0 22px}
-.subtabs:empty{display:none}
-.subtab{border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:5px 14px;font-size:.92rem;font-weight:700;cursor:pointer;color:var(--ink);transition:background .2s}
-.subtab[aria-selected=true]{background:var(--ink);color:var(--paper)}
 .items{display:grid;gap:4px;transition:opacity .25s}
 .items.fade{opacity:0}
 .item{display:flex;gap:16px;align-items:flex-start;padding:18px 4px;border-bottom:2px dashed var(--line)}
@@ -378,7 +374,6 @@ html:not(.loaded) .hero .rise,html:not(.loaded) .arch img,html:not(.loaded) .sti
       <div class="menu-photo rv"><img id="menuImg" src="images/breakfast.jpg" alt="" onerror="this.style.visibility='hidden'"><span class="label" id="menuLabel"></span></div>
       <div>
         <div class="tabs" id="tabs" role="tablist"></div>
-        <div class="subtabs" id="subtabs" role="tablist"></div>
         <div class="items" id="items"></div>
         <p class="menu-note" data-i="menuNote">Dishes are from D.cappuccino's menu. Ask in store or call for today's prices.</p>
       </div>
@@ -487,7 +482,7 @@ const T = {
     c1:"Google review",c2:"Google review",c3:"Tripadvisor review",scoreT:"out of 5 from 3,790 Google reviews",
     vTag:"Visit",vT1:"Your table is",vT2:"waiting",addr:"Address",addrV:"51 Ahmed Kasem Gouda St, first street off Abbas El Akkad (Ibn El Haytham), Nasr City, Cairo",
     hours:"Hours",hoursV:"Open daily, until 11:30 PM",phone:"Phone",also:"Also",alsoV:"Dine-in · Takeaway · No-contact delivery",wa:"WhatsApp",dir:"Directions",
-    demo:"Design concept by Muhammed Hesham · not the official website",fav:"favourite",all:"All",
+    demo:"Design concept by Muhammed Hesham · not the official website",fav:"favourite",
     cats:{breakfast:"Breakfast",pasta:"Pasta",mains:"Mains",salads:"Salads",desserts:"Desserts",coffee:"Coffee",cold:"Shakes & cold"}},
   ar:{nWhy:"ليه إحنا",nMenu:"المنيو",nGal:"الصور",nVisit:"زورونا",ctaVisit:"زورونا",call:"اتصل بينا",
     heroTag:"مدينة نصر · عباس العقاد",h1a:"الكافيه الرسمي",h1b:"للروقان",
@@ -510,7 +505,7 @@ const T = {
     c1:"تقييم جوجل",c2:"تقييم جوجل",c3:"تقييم تريب أدفايزر",scoreT:"من ٥ من ٣٬٧٩٠ تقييم على جوجل",
     vTag:"زورونا",vT1:"ترابيزتك",vT2:"مستنياك",addr:"العنوان",addrV:"٥١ ش أحمد قاسم جودة، أول شارع ابن الهيثم المتفرع من عباس العقاد، مدينة نصر، القاهرة",
     hours:"المواعيد",hoursV:"يومياً لحد ١١:٣٠ مساءً",phone:"الهاتف",also:"كمان",alsoV:"أكل في المكان · تيك أواي · دليفري",wa:"واتساب",dir:"الاتجاهات",
-    demo:"تصميم تجريبي من محمد هشام · ليس الموقع الرسمي",fav:"مفضل",all:"الكل",
+    demo:"تصميم تجريبي من محمد هشام · ليس الموقع الرسمي",fav:"مفضل",
     cats:{breakfast:"الفطار",pasta:"باستا",mains:"أطباق رئيسية",salads:"سلطات",desserts:"حلويات",coffee:"قهوة",cold:"ميلك شيك وساقع"}}
 };
 /* dishes from D.cappuccino's published menu (elmenus); prices left off since they change */
@@ -572,9 +567,7 @@ async function loadMenu(){
       for(const c of d.categories){
         const items=c.items.filter(i=>!i.hidden);
         if(!items.length)continue;
-        const used=new Set(items.map(i=>i.sub).filter(Boolean));
-        const subs=(c.subs||[]).filter(s=>used.has(s.key)).map(s=>({k:s.key,en:s.name.en,ar:s.name.ar,img:s.img||""}));
-        MENU[c.key]={img:c.img,subs,items:items.map(i=>({en:[i.en.name,i.en.desc||""],ar:[i.ar.name,i.ar.desc||""],fav:i.fav,price:i.price,sub:i.sub||""}))};
+        MENU[c.key]={img:c.img,items:items.map(i=>({en:[i.en.name,i.en.desc||""],ar:[i.ar.name,i.ar.desc||""],fav:i.fav,price:i.price}))};
         T.en.cats[c.key]=c.name.en;T.ar.cats[c.key]=c.name.ar;
       }
       if(d.currency)CUR=d.currency;
@@ -593,22 +586,16 @@ function applyLang(){
   const w=t.ticker.map(x=>`<span>${x}</span>`).join(""); $("#tk").innerHTML=w+w+w+w;
   renderTabs(); renderMenu(false);
 }
-let sub="";
 function renderTabs(){
   $("#tabs").innerHTML=Object.keys(MENU).map(k=>`<button class="tab" role="tab" aria-selected="${k===cat}" data-k="${k}">${T[lang].cats[k]}</button>`).join("");
-  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{if(b.dataset.k===cat)return;cat=b.dataset.k;sub="";renderTabs();renderMenu(true);});
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{if(b.dataset.k===cat)return;cat=b.dataset.k;renderTabs();renderMenu(true);});
 }
 function renderMenu(animate){
   const t=T[lang], c=MENU[cat], el=$("#items"), img=$("#menuImg");
-  const subs=c.subs||[]; if(!subs.some(s=>s.k===sub))sub="";
-  const cur=subs.find(s=>s.k===sub), photo=(cur&&cur.img)||c.img, label=cur?cur[lang]:t.cats[cat];
-  $("#subtabs").innerHTML=subs.length?[`<button class="subtab" role="tab" aria-selected="${sub===""}" data-s="">${t.all}</button>`,...subs.map(s=>`<button class="subtab" role="tab" aria-selected="${s.k===sub}" data-s="${esc(s.k)}">${esc(s[lang])}</button>`)].join(""):"";
-  document.querySelectorAll(".subtab").forEach(b=>b.onclick=()=>{if(b.dataset.s===sub)return;sub=b.dataset.s;renderMenu(true);});
-  const shown=sub?c.items.filter(i=>i.sub===sub):c.items;
   const draw=()=>{
-    el.innerHTML=shown.map(i=>`<div class="item"><span class="dot"></span><div><h3>${esc(i[lang][0])}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${esc(i[lang][1])}</p></div>${i.price!=null?`<span class="price">${esc(i.price)} ${esc(CUR[lang])}</span>`:""}</div>`).join("");
-    if(!img.src.endsWith(photo)){img.style.visibility="";img.src=photo;}
-    img.alt=label; $("#menuLabel").textContent=label;
+    el.innerHTML=c.items.map(i=>`<div class="item"><span class="dot"></span><div><h3>${esc(i[lang][0])}${i.fav?`<span class="fav">♥ ${t.fav}</span>`:""}</h3><p>${esc(i[lang][1])}</p></div>${i.price!=null?`<span class="price">${esc(i.price)} ${esc(CUR[lang])}</span>`:""}</div>`).join("");
+    if(!img.src.endsWith(c.img)){img.style.visibility="";img.src=c.img;}
+    img.alt=t.cats[cat]; $("#menuLabel").textContent=t.cats[cat];
     el.classList.remove("fade"); img.classList.remove("swap");
   };
   if(!animate)return draw();
