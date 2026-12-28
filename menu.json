@@ -1966,6 +1966,226 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "cz952mf",
+      "name": {
+        "en": "Sandwiches",
+        "ar": "الساندوتشات"
+      },
+      "img": "images/uploads/photo-2f465n.jpg",
+      "items": [
+        {
+          "id": "if1sc3y",
+          "en": {
+            "name": "Chicken Wrap",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن راب",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i6ph68f",
+          "en": {
+            "name": "Chicken Caesar",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن سيزر",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibo4hqh",
+          "en": {
+            "name": "Chicken Tornado",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن تورنيدو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ixtmmnu",
+          "en": {
+            "name": "Chicken Rosto",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن روستو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ih4m2os",
+          "en": {
+            "name": "Chicken Pane",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن بانـيه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iiiy20m",
+          "en": {
+            "name": "Chicken Fajita",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن فاهيتا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i8gipys",
+          "en": {
+            "name": "Cordon Bleu",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كوردن بلو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i2hm954",
+          "en": {
+            "name": "Shish Tawook",
+            "desc": ""
+          },
+          "ar": {
+            "name": "شيش طاووق",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i1enf6f",
+          "en": {
+            "name": "Mexican",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مكسيكان",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iol7sq6",
+          "en": {
+            "name": "Italian Hot Dog",
+            "desc": ""
+          },
+          "ar": {
+            "name": "إيطاليان هوت دوج",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibb1s5f",
+          "en": {
+            "name": "Tuna",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تونة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ih0yokw",
+          "en": {
+            "name": "Cheese Burger",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز برجر",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iefvxgu",
+          "en": {
+            "name": "Omelette Burger",
+            "desc": ""
+          },
+          "ar": {
+            "name": "أومليت برجر",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iw6e4do",
+          "en": {
+            "name": "Mushroom Burger",
+            "desc": ""
+          },
+          "ar": {
+            "name": "برجر مشروم",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "inz3dyi",
+          "en": {
+            "name": "Beef Rosto",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيف روستو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
