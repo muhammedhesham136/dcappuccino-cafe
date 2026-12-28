@@ -2708,6 +2708,58 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "c2xfpn9",
+      "name": {
+        "en": "Iced Coffee",
+        "ar": "القهوة المثلجة"
+      },
+      "img": "images/uploads/photo-rk01mh.jpg",
+      "items": [
+        {
+          "id": "i0byt0h",
+          "en": {
+            "name": "Iced Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "آيس لاتيه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ib5c4kc",
+          "en": {
+            "name": "Iced Cappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "آيس كابتشينو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ixzvvp3",
+          "en": {
+            "name": "Spanish Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سبانش لاتيه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
