@@ -2186,6 +2186,58 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "ced2135",
+      "name": {
+        "en": "Ice Cream",
+        "ar": "الآيس كريم"
+      },
+      "img": "images/uploads/photo-a4hrr9.jpg",
+      "items": [
+        {
+          "id": "ikzokwy",
+          "en": {
+            "name": "Coffee Toffee:",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كوفي توفي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "idlzsr5",
+          "en": {
+            "name": "Berry Berry Nice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيري بيري نايس",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ih9unof",
+          "en": {
+            "name": "Ice Cream Flavors",
+            "desc": ""
+          },
+          "ar": {
+            "name": "نكهات الآيس كريم",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
