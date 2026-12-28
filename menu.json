@@ -536,6 +536,15 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "coe62d6",
+      "name": {
+        "en": "New category",
+        "ar": "قسم جديد"
+      },
+      "img": "images/breakfast.jpg",
+      "items": []
     }
   ],
   "images": [
