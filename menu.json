@@ -1660,6 +1660,184 @@
     {
       "key": "coe62d6",
       "name": {
+        "en": "Pizza",
+        "ar": "البيتزا"
+      },
+      "img": "images/uploads/photo-r54vpy.jpg",
+      "items": [
+        {
+          "id": "i5wxb89",
+          "en": {
+            "name": "Chicken Ranch",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن رانش",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibo5mu5",
+          "en": {
+            "name": "Four Cheese",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فور تشيز",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i433g62",
+          "en": {
+            "name": "Turkey Pizza",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تركي بيتزا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i4ziee4",
+          "en": {
+            "name": "Mushroom",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مشروم",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iq4ief6",
+          "en": {
+            "name": "Chicken BBQ",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيكن باربيكيو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ilcwlto",
+          "en": {
+            "name": "Sausage",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سجق",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "im4ajk8",
+          "en": {
+            "name": "Super Supreme",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سوبر سوبرم",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "itkzr7d",
+          "en": {
+            "name": "Mexican Pizza",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مكسيكان هوت دوج",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i20yavl",
+          "en": {
+            "name": "Pepperoni",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيبروني",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i3r4if0",
+          "en": {
+            "name": "Margherita",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مارجريتا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ir0vxpc",
+          "en": {
+            "name": "Tuna",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تونة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i5281oq",
+          "en": {
+            "name": "Seafood",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سي فود",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "cah0b1k",
+      "name": {
         "en": "New category",
         "ar": "قسم جديد"
       },
