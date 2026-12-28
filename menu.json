@@ -2242,11 +2242,124 @@
     {
       "key": "cjylnce",
       "name": {
-        "en": "New category",
-        "ar": "قسم جديد"
+        "en": "Cocktails ",
+        "ar": "الكوكتيلات"
       },
       "img": "images/breakfast.jpg",
-      "items": []
+      "items": [
+        {
+          "id": "ikdt6g5",
+          "en": {
+            "name": "Mini Melon",
+            "desc": ""
+          },
+          "ar": {
+            "name": "ميني ميلون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iyaq21x",
+          "en": {
+            "name": "Mojito",
+            "desc": ""
+          },
+          "ar": {
+            "name": "موهيتو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i9nfiy0",
+          "en": {
+            "name": "Froozi",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فروزي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i7kmyrg",
+          "en": {
+            "name": "Vienna",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فيينا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iemadux",
+          "en": {
+            "name": "D Fruits",
+            "desc": ""
+          },
+          "ar": {
+            "name": "دي فروتس",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "izsam04",
+          "en": {
+            "name": "Pink Drink",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بينك درينك",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iqto4xe",
+          "en": {
+            "name": "Berry Love",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيري لاف",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iwvp8cb",
+          "en": {
+            "name": "Electric Lemon",
+            "desc": ""
+          },
+          "ar": {
+            "name": "إليكتريك ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
