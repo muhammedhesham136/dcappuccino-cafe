@@ -20,7 +20,7 @@
             "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
           },
           "ar": {
-            "name": "فطار شرقي",
+            "name": "فطار شرقي ",
             "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
           },
           "price": null,
@@ -62,7 +62,7 @@
             "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
           },
           "ar": {
-            "name": "كلوب ساندوتش",
+            "name": "كلوب ساندوتش/",
             "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
           },
           "price": null,
