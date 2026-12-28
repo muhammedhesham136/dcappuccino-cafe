@@ -2656,6 +2656,15 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "cra9n99",
+      "name": {
+        "en": "New category",
+        "ar": "قسم جديد"
+      },
+      "img": "images/breakfast.jpg",
+      "items": []
     }
   ],
   "images": [
