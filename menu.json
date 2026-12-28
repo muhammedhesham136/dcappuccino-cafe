@@ -730,6 +730,258 @@
           "price": null,
           "fav": false,
           "hidden": false
+        },
+        {
+          "id": "if4eqdd",
+          "en": {
+            "name": "Nutella",
+            "desc": ""
+          },
+          "ar": {
+            "name": "نوتيلا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ikc8x1x",
+          "en": {
+            "name": "Yogurt",
+            "desc": ""
+          },
+          "ar": {
+            "name": "زبادي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i66fvda",
+          "en": {
+            "name": "Milkshake (Your Choice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "ميلك شيك مع اختيارك",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iy9yta8",
+          "en": {
+            "name": "Watermelon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي بطيخ",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "imzgo6p",
+          "en": {
+            "name": "Mango Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي مانجو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "id4tnr2",
+          "en": {
+            "name": "Lemon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ieln5y0",
+          "en": {
+            "name": " Mix Berry Smoothie:",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ميكس بيري",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i3mobnp",
+          "en": {
+            "name": "Strawberry Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي فراولة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "inbutai",
+          "en": {
+            "name": "Avocado Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير أفوكادو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i958ec8",
+          "en": {
+            "name": " Banana Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير موز",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iuww142",
+          "en": {
+            "name": "Lemon Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i5jvrbt",
+          "en": {
+            "name": "Lemon Mint Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير ليمون نعناع",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i4s7zbj",
+          "en": {
+            "name": " Kiwi Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير كيوي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iorwrxn",
+          "en": {
+            "name": "Watermelon Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير بطيخ ",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iab57xh",
+          "en": {
+            "name": "Orange Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير برتقال ",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iiway1d",
+          "en": {
+            "name": "Mango Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير مانجو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i4yz5k0",
+          "en": {
+            "name": "Strawberry Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير فراولة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i9i6nr9",
+          "en": {
+            "name": "Guava Juice:",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير جوافة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
         }
       ]
     },
