@@ -53,7 +53,7 @@ within a minute or two. This keeps working after you add a custom domain.
 
 1. On GitHub: Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate.
 2. Repository access: only this repository. Permissions: Contents = Read and write.
-3. Open `/admin/#setup` once: paste the token and choose a password (12+ characters). The token is saved
+3. Open `/admin/#setup` once: paste the token and choose a password (8+ characters). The token is saved
    in `admin/key.json` encrypted with that password. After that, `/admin/` asks only for the password.
 
 The token is stored only in that browser (never in the site's files). Use it only
