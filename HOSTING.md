@@ -39,3 +39,16 @@ If an upload fails with "not writable", give the `images/uploads` folder permiss
 
 ## Updating the site later: do not overwrite your saved data
 Your live menu edits are stored **on the host** in `menu.json` and your uploaded photos in `images/uploads/`. When you upload a newer version of the site files, **skip `menu.json` and the `images/uploads` folder** (or download them first as a backup), otherwise the copy from this repo replaces your saved changes. The host also keeps the previous menu as `menu.backup.json`.
+
+## Using the admin on GitHub Pages (with your own domain)
+
+GitHub Pages is static, so the admin saves by committing `menu.json` and photos
+(`images/uploads/`) to this repository through the GitHub API. The site rebuilds
+within a minute or two. This keeps working after you add a custom domain.
+
+1. On GitHub: Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate.
+2. Repository access: only this repository. Permissions: Contents = Read and write.
+3. Open `/admin/`, expand "Saving through GitHub", paste the token, press Connect.
+
+The token is stored only in that browser (never in the site's files). Use it only
+on your own devices; to revoke access, delete the token on GitHub.
