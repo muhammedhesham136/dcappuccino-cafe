@@ -151,7 +151,9 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 <section id="gate" class="hide">
   <form class="login-card" id="gateForm" autocomplete="off">
     <h1 data-i="gateTitle">Admin</h1>
-    <label><span data-i="gateKey">Admin key</span><input type="password" id="gk" dir="ltr" autocomplete="off" required></label>
+    <label id="gkRow"><span data-i="gateKey">Admin key</span><input type="password" id="gk" dir="ltr" autocomplete="off"></label>
+    <label><span data-i="password">Password</span><input type="password" id="gp" dir="ltr" autocomplete="current-password" required></label>
+    <label id="gp2Row"><span data-i="gateAgain">Repeat password</span><input type="password" id="gp2" dir="ltr" autocomplete="new-password"></label>
     <div class="err" id="gateErr" role="alert"></div>
     <button class="btn" type="submit" data-i="gateGo">Open</button>
     <button class="btn sec sm" type="button" id="langGate">English</button>
@@ -205,11 +207,11 @@ const I = {
     gPhotos:"صور الموقع",gContact:"أرقام وروابط التواصل",gHdr:"القائمة العلوية",gHero:"الواجهة الرئيسية",gWhy:"ليه الناس بتحب تقعد",gMad:"تشيز مادنس",gMenu:"قسم المنيو",gGal:"الصور",gRev:"آراء الزوار",gVisit:"زورونا",
     upload:"رفع صورة جديدة",choose:"اختيار صورة موجودة",reset:"الصورة الأصلية",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر ملف صورة (JPG أو PNG أو WebP)",
     pHero:"صورة الواجهة (الطبق الكبير)",pMad:"صورة تشيز مادنس",pG1:"المعرض 1 (طويلة)",pG2:"المعرض 2 (عريضة)",pG3:"المعرض 3",pG4:"المعرض 4 (طويلة)",pG5:"المعرض 5",pG6:"المعرض 6 (الشريط العريض)",
-    lPhone:"رقم الهاتف للاتصال",lWa:"رقم واتساب (بالأرقام فقط مع كود الدولة)",lFb:"رابط فيسبوك",lIg:"رابط إنستجرام",lMaps:"رابط الخريطة",fields:"حقل",changed:"معدّل",or:"أو اختر صورة موجودة",gateTitle:"لوحة التحكم",gateKey:"مفتاح الدخول",gateGo:"فتح",gateBad:"المفتاح غير صحيح أو لا يملك صلاحية على الموقع",ghTitle:"الحفظ على GitHub",ghOn:"متصل بـ GitHub: الحفظ والرفع يعملان",ghOff:"غير متصل بـ GitHub: اضغط هنا لتفعيل الحفظ",
+    lPhone:"رقم الهاتف للاتصال",lWa:"رقم واتساب (بالأرقام فقط مع كود الدولة)",lFb:"رابط فيسبوك",lIg:"رابط إنستجرام",lMaps:"رابط الخريطة",fields:"حقل",changed:"معدّل",or:"أو اختر صورة موجودة",gateTitle:"لوحة التحكم",gateKey:"مفتاح الدخول",gateGo:"فتح",gateAgain:"أعد كتابة كلمة المرور",gateShort:"كلمة المرور يجب ألا تقل عن 12 حرفًا",gateDiff:"كلمتا المرور غير متطابقتين",gateBad:"بيانات الدخول غير صحيحة",ghTitle:"الحفظ على GitHub",ghOn:"متصل بـ GitHub: الحفظ والرفع يعملان",ghOff:"غير متصل بـ GitHub: اضغط هنا لتفعيل الحفظ",
     ghSteps:["افتح GitHub ثم Settings ثم Developer settings ثم Personal access tokens ثم Fine-grained tokens ثم Generate new token.","اختر Only select repositories وحدد مستودع الموقع فقط.","من Permissions اجعل Contents: Read and write.","انسخ الرمز (Token) والصقه هنا. يُحفظ في هذا المتصفح فقط، لا تشاركه مع أحد."],
-    ghRepo:"المستودع (المالك/الاسم)",ghBranch:"الفرع",ghToken:"رمز GitHub (Token)",ghConnect:"اتصال",ghDisconnect:"قطع الاتصال",ghChecking:"جاري التحقق...",ghOkMsg:"تم الاتصال. يمكنك الآن الحفظ ورفع الصور.",ghBadTok:"الرمز غير صحيح أو منتهي",ghNoWrite:"هذا الرمز لا يملك صلاحية الكتابة على المستودع",ghSavedOk:"تم الحفظ على GitHub. يظهر في الموقع خلال دقيقة أو دقيقتين.",ghErr:"تعذر الحفظ على GitHub",itemPhoto:"صورة الصنف",noPhoto:"بدون صورة",rmPhoto:"إزالة الصورة",itemUp:"تم رفع الصورة وتعيينها للصنف",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
+    ghRepo:"المستودع (المالك/الاسم)",ghBranch:"الفرع",ghToken:"رمز GitHub (Token)",ghConnect:"اتصال",ghDisconnect:"قطع الاتصال",ghChecking:"جاري التحقق...",ghOkMsg:"تم الاتصال. يمكنك الآن الحفظ ورفع الصور.",ghBadTok:"مفتاح الدخول لم يعد صالحًا",ghNoWrite:"مفتاح الدخول لا يملك صلاحية التعديل",ghSavedOk:"تم الحفظ. يظهر في الموقع خلال دقيقة أو دقيقتين.",ghErr:"تعذر الحفظ",itemPhoto:"صورة الصنف",noPhoto:"بدون صورة",rmPhoto:"إزالة الصورة",itemUp:"تم رفع الصورة وتعيينها للصنف",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
-    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ غير مفعّل: افتح \"الحفظ على GitHub\" بالأعلى وأدخل الرمز.",
+    wrong:"كلمة المرور غير صحيحة",neterr:"تعذر الاتصال بالخادم",notready:"الحفظ غير مفعّل: سجّل الدخول من جديد.",
     saved:"تم الحفظ",saving:"جاري الحفظ...",unsaved:"توجد تغييرات غير محفوظة",nochange:"لا توجد تغييرات",saveFail:"فشل الحفظ",
     nameAr:"الاسم بالعربي",nameEn:"الاسم بالإنجليزي",descAr:"الوصف بالعربي",descEn:"الوصف بالإنجليزي",price:"السعر",fav:"مفضل ♥",hidden:"مخفي",
     up:"أعلى",down:"أسفل",del:"حذف",count:"صنف",catName:"اسم القسم",catImg:"صورة القسم",delCat:"حذف القسم",
@@ -219,11 +221,11 @@ const I = {
     gPhotos:"Website photos",gContact:"Phone numbers and links",gHdr:"Top menu",gHero:"Home / hero",gWhy:"Why people stay",gMad:"Cheese Madness",gMenu:"Menu section",gGal:"Gallery",gRev:"Reviews",gVisit:"Visit",
     upload:"Upload new photo",choose:"Choose an existing photo",reset:"Original photo",uploading:"Uploading photo...",uploaded:"Photo uploaded",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image file (JPG, PNG or WebP)",
     pHero:"Hero photo (big plate)",pMad:"Cheese Madness photo",pG1:"Gallery 1 (tall)",pG2:"Gallery 2 (wide)",pG3:"Gallery 3",pG4:"Gallery 4 (tall)",pG5:"Gallery 5",pG6:"Gallery 6 (wide banner)",
-    lPhone:"Phone number for calls",lWa:"WhatsApp number (digits only, with country code)",lFb:"Facebook link",lIg:"Instagram link",lMaps:"Map link",fields:"fields",changed:"edited",or:"or choose an existing photo",gateTitle:"Admin",gateKey:"Admin key",gateGo:"Open",gateBad:"The key is wrong or has no access to this site",ghTitle:"Saving through GitHub",ghOn:"Connected to GitHub: saving and uploads work",ghOff:"Not connected to GitHub: click here to turn saving on",
+    lPhone:"Phone number for calls",lWa:"WhatsApp number (digits only, with country code)",lFb:"Facebook link",lIg:"Instagram link",lMaps:"Map link",fields:"fields",changed:"edited",or:"or choose an existing photo",gateTitle:"Admin",gateKey:"Admin key",gateGo:"Open",gateAgain:"Repeat password",gateShort:"The password needs at least 12 characters",gateDiff:"The two passwords do not match",gateBad:"Wrong login details",ghTitle:"Saving through GitHub",ghOn:"Connected to GitHub: saving and uploads work",ghOff:"Not connected to GitHub: click here to turn saving on",
     ghSteps:["On GitHub open Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token.","Choose Only select repositories and pick just this site's repository.","Under Permissions set Contents to Read and write.","Copy the token and paste it here. It is kept in this browser only; never share it."],
-    ghRepo:"Repository (owner/name)",ghBranch:"Branch",ghToken:"GitHub token",ghConnect:"Connect",ghDisconnect:"Disconnect",ghChecking:"Checking...",ghOkMsg:"Connected. You can now save and upload photos.",ghBadTok:"The token is wrong or expired",ghNoWrite:"This token cannot write to the repository",ghSavedOk:"Saved to GitHub. The site updates in a minute or two.",ghErr:"Could not save to GitHub",itemPhoto:"Item photo",noPhoto:"No photo",rmPhoto:"Remove photo",itemUp:"Photo uploaded and set for this item",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
+    ghRepo:"Repository (owner/name)",ghBranch:"Branch",ghToken:"GitHub token",ghConnect:"Connect",ghDisconnect:"Disconnect",ghChecking:"Checking...",ghOkMsg:"Connected. You can now save and upload photos.",ghBadTok:"The admin key is no longer valid",ghNoWrite:"The admin key has no permission to edit",ghSavedOk:"Saved. The site updates in a minute or two.",ghErr:"Could not save",itemPhoto:"Item photo",noPhoto:"No photo",rmPhoto:"Remove photo",itemUp:"Photo uploaded and set for this item",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
-    wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving is not turned on: open \"Saving through GitHub\" above and add your token.",
+    wrong:"Wrong password",neterr:"Could not reach the server",notready:"Saving is not turned on: log in again.",
     saved:"Saved",saving:"Saving...",unsaved:"You have unsaved changes",nochange:"No changes",saveFail:"Save failed",
     nameAr:"Arabic name",nameEn:"English name",descAr:"Arabic description",descEn:"English description",price:"Price",fav:"Favourite ♥",hidden:"Hidden",
     up:"Up",down:"Down",del:"Delete",count:"items",catName:"Category name",catImg:"Category photo",delCat:"Delete category",
@@ -265,7 +267,7 @@ function applyLang(){
   renderGh(); if(data) render(); if(site) renderSite(); setStatus();
 }
 function toggleLang(){lang=lang==="ar"?"en":"ar";try{localStorage.setItem("dc_lang",lang)}catch{} applyLang();}
-$("#langApp").onclick=toggleLang; $("#langLogin").onclick=toggleLang; $("#langGate").onclick=toggleLang;
+$("#langApp").onclick=toggleLang; $("#langLogin").onclick=toggleLang; $("#langGate").onclick=()=>{toggleLang(); gateText();};
 
 /* ---------- API ---------- */
 async function api(path, opts = {}){
@@ -314,7 +316,7 @@ async function ghApi(path,opts={},cfg){
 function ghMsg(r){
   if(r.status===401) return t("ghBadTok");
   if(r.status===403||r.status===404) return t("ghNoWrite");
-  return (r.body&&r.body.message)||t("ghErr");
+  return t("ghErr");
 }
 async function ghPut(path,content64,message){
   const c=gh.cfg(), br=c.branch||"main"; let r;
@@ -393,25 +395,69 @@ function renderGh(){
 /* On static hosting (GitHub Pages) nothing of the admin is shown until the owner's key is entered.
    The key is a GitHub token with write access to this site's repository; it is kept in this browser only. */
 const DEFAULT_REPO="muhammedhesham136/dcappuccino-cafe";
-function showGate(msg){
+/* The admin key is saved in admin/key.json encrypted with the owner's password (PBKDF2 + AES-GCM),
+   so the password is all that is needed on any device. The key itself is never published as plain text. */
+const ITER=600000;
+const bin=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+const txt=u=>btoa(String.fromCharCode.apply(null,new Uint8Array(u)));
+async function deriveKey(pass,salt,iter){
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pass),"PBKDF2",false,["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:iter,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+}
+async function seal(token,pass){
+  const salt=crypto.getRandomValues(new Uint8Array(16)), iv=crypto.getRandomValues(new Uint8Array(12));
+  const data=await crypto.subtle.encrypt({name:"AES-GCM",iv},await deriveKey(pass,salt,ITER),new TextEncoder().encode(token));
+  return {v:1,iter:ITER,salt:txt(salt),iv:txt(iv),data:txt(data)};
+}
+async function unseal(box,pass){
+  const out=await crypto.subtle.decrypt({name:"AES-GCM",iv:bin(box.iv)},await deriveKey(pass,bin(box.salt),box.iter),bin(box.data));
+  return new TextDecoder().decode(out);
+}
+let sealed=null;
+async function showGate(msg){
+  try{ const r=await fetch("key.json?t="+Date.now(),{cache:"no-store"}); sealed=r.ok?await r.json():null; }catch{ sealed=null; }
+  if(location.hash==="#setup") sealed=null;
+  $("#gkRow").classList.toggle("hide",!!sealed); $("#gp2Row").classList.toggle("hide",!!sealed);
   $("#gate").classList.remove("hide"); $("#app").classList.add("hide"); $("#login").classList.add("hide");
+  gateText(); $("#gateErr").textContent=msg||"";
+}
+function gateText(){
   document.documentElement.lang=lang; document.documentElement.dir=lang==="ar"?"rtl":"ltr";
   document.querySelectorAll("#gate [data-i]").forEach(e=>e.textContent=t(e.dataset.i));
-  $("#langGate").textContent=t("other"); $("#gateErr").textContent=msg||"";
+  $("#langGate").textContent=t("other"); $("#gateErr").textContent="";
 }
 $("#gateForm").onsubmit=async e=>{
-  e.preventDefault(); $("#gateErr").textContent="";
-  const cfg={repo:DEFAULT_REPO,branch:"main",token:$("#gk").value.trim()};
+  e.preventDefault(); const err=m=>{$("#gateErr").textContent=m;};
+  const pass=$("#gp").value; err("");
+  let token;
+  if(sealed){
+    try{ token=await unseal(sealed,pass); }catch{ return err(t("gateBad")); }
+  }else{
+    token=$("#gk").value.trim();
+    if(!token) return err(t("gateBad"));
+    if(pass.length<12) return err(t("gateShort"));
+    if(pass!==$("#gp2").value) return err(t("gateDiff"));
+  }
+  const cfg={repo:DEFAULT_REPO,branch:"main",token};
   try{
     const r=await ghApi("",{},cfg);
-    if(!r.ok||!(r.body&&r.body.permissions&&r.body.permissions.push)){ $("#gateErr").textContent=t("gateBad"); return; }
-    gh.set(cfg); $("#gk").value=""; start();
-  }catch{ $("#gateErr").textContent=t("neterr"); }
+    if(!r.ok||!(r.body&&r.body.permissions&&r.body.permissions.push)) return err(t("gateBad"));
+    // "push" describes the account, not the key: try a harmless write (an unused blob) to prove the key can save
+    const probe=await ghApi("/git/blobs",{method:"POST",body:JSON.stringify({content:"check"})},cfg);
+    if(!probe.ok) return err(t("ghNoWrite"));
+    gh.set(cfg);
+    if(!sealed){
+      const w=await ghPut("admin/key.json",b64(JSON.stringify(await seal(token,pass))+"\n"),"Set the admin login");
+      if(!w.ok){ gh.clear(); return err(w.body.error); }
+      history.replaceState(null,"",location.pathname);
+    }
+    $("#gk").value=""; $("#gp").value=""; $("#gp2").value=""; start();
+  }catch{ err(t("neterr")); }
 };
 async function start(){
   let php=false;
   try{ const r=await api("upload.php"); if(r.ok&&r.body&&Array.isArray(r.body.images)){ php=true; lib=r.body.images; } }catch{}
-  if(!php&&!ghOn()){ showGate(); return; }
+  if(!php&&(!ghOn()||location.hash==="#setup")){ showGate(); return; }
   try{
     await loadMenu();
     if(!lib.length&&ghOn()){ try{ lib=await ghLoadLib(); }catch{} }
