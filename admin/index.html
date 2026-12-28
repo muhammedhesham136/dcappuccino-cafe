@@ -167,7 +167,7 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
       <label><span data-i="gateSubUser">Sub-admin username</span><input id="gsu" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
       <label><span data-i="gateSub">Sub-admin password</span><input type="password" id="gs" dir="ltr" autocomplete="new-password"></label>
       <hr>
-      <label><span data-i="gateKey">Setup key</span><input type="password" id="gk" dir="ltr" autocomplete="off"></label>
+      <label id="gkRow"><span data-i="gateKey">Setup key</span><input type="password" id="gk" dir="ltr" autocomplete="off"></label>
     </div>
     <div class="err" id="gateErr" role="alert"></div>
     <button class="btn" type="submit" data-i="gateGo">Sign in</button>
@@ -435,6 +435,7 @@ async function loadSealed(){
 }
 async function showGate(msg){
   $("#gate .setup").classList.toggle("hide",location.hash!=="#setup");
+  $("#gkRow").classList.toggle("hide",!!ownerKey());   // the signed-in owner resets logins without the key
   $("#gate").classList.remove("hide"); $("#app").classList.add("hide"); $("#login").classList.add("hide");
   gateText(); $("#gateErr").textContent=msg||"";
 }
@@ -444,8 +445,13 @@ function gateText(){
   $("#langGate").textContent=t("other"); $("#gateErr").textContent="";
 }
 addEventListener("hashchange",()=>{ if(!$("#gate").classList.contains("hide")) showGate(); });
+const ownerKey=()=>{const c=gh.cfg();return c&&c.role==="admin"?c.token:"";};
+let signing=false;   // stops a double tap from saving the logins twice
 $("#gateForm").onsubmit=async e=>{
-  e.preventDefault(); const err=m=>{$("#gateErr").textContent=m;};
+  e.preventDefault(); if(signing) return; signing=true;
+  try{ await signIn(); } finally{ signing=false; }
+};
+async function signIn(){ const err=m=>{$("#gateErr").textContent=m;};
   const pass=$("#gp").value; err("");
   const setup=location.hash==="#setup";
   const user=$("#gu").value.trim().toLowerCase(), subUser=$("#gsu").value.trim().toLowerCase(), sub=$("#gs").value;
@@ -461,7 +467,7 @@ $("#gateForm").onsubmit=async e=>{
     }
     if(!found) return err(t("gateBad"));
   }else{
-    token=$("#gk").value.trim();
+    token=$("#gk").value.trim()||ownerKey();
     if(!token) return err(t("gateBad"));
     if(pass.length<12||(sub&&sub.length<12)) return err(t("gateShort"));
     if(pass!==$("#gp2").value) return err(t("gateDiff"));
@@ -485,7 +491,7 @@ $("#gateForm").onsubmit=async e=>{
     }
     ["#gk","#gu","#gp","#gp2","#gsu","#gs"].forEach(id=>$(id).value=""); start();
   }catch{ err(t("neterr")); }
-};
+}
 async function start(){
   let php=false;
   try{ const r=await api("upload.php"); if(r.ok&&r.body&&Array.isArray(r.body.images)){ php=true; lib=r.body.images; } }catch{}
