@@ -454,6 +454,202 @@
           "price": null,
           "fav": false,
           "hidden": false
+        },
+        {
+          "id": "ijxj40k",
+          "en": {
+            "name": "Avocado Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة الأفوجاتو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i0j1vau",
+          "en": {
+            "name": "Espresso",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iiyrbn8",
+          "en": {
+            "name": "Espresso Macchiato",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو ماكياتو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i9ake40",
+          "en": {
+            "name": "Coffee Americano",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو كون بانا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i1m5ssz",
+          "en": {
+            "name": "Turkish Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة تركي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ifjvdat",
+          "en": {
+            "name": "French Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة فرنساوي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ib9y303",
+          "en": {
+            "name": "Turkish Coffee Hazelnut",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة بندق",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iehflim",
+          "en": {
+            "name": "Caffè Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كافيه لاتيه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i6luxl3",
+          "en": {
+            "name": "Nescafé (Egyptian Alternative)",
+            "desc": ""
+          },
+          "ar": {
+            "name": "نسكافيه (بديل مصري)",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iecxebs",
+          "en": {
+            "name": "Cappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iq9pt9f",
+          "en": {
+            "name": "Mocha",
+            "desc": ""
+          },
+          "ar": {
+            "name": "موكا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ixp5r9o",
+          "en": {
+            "name": "Caramel Macchiato",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كراميل ماكياتو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ilys8x8",
+          "en": {
+            "name": "Spanish Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سبانش لاتيه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iz3gvrv",
+          "en": {
+            "name": "Pistachio Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "لاتيه بستاشيو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
         }
       ]
     },
