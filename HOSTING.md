@@ -53,7 +53,7 @@ within a minute or two. This keeps working after you add a custom domain.
 
 1. On GitHub: Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate.
 2. Repository access: only this repository. Permissions: Contents = Read and write.
-3. Open `/admin/`, expand "Saving through GitHub", paste the token, press Connect.
+3. Open `/admin/`. Nothing of the admin is shown until you paste the token (the "Admin key") and press Open. Use "Log out" to forget it on that device.
 
 The token is stored only in that browser (never in the site's files). Use it only
 on your own devices; to revoke access, delete the token on GitHub.
