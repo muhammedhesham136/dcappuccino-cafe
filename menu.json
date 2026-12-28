@@ -2238,6 +2238,15 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "cjylnce",
+      "name": {
+        "en": "New category",
+        "ar": "قسم جديد"
+      },
+      "img": "images/breakfast.jpg",
+      "items": []
     }
   ],
   "images": [
