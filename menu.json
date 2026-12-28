@@ -2245,7 +2245,7 @@
         "en": "Cocktails ",
         "ar": "الكوكتيلات"
       },
-      "img": "images/breakfast.jpg",
+      "img": "images/uploads/rke-5i8phjtphctsyjrszxxbely57h-js1ysd.jpg",
       "items": [
         {
           "id": "ikdt6g5",
@@ -2353,6 +2353,72 @@
           },
           "ar": {
             "name": "إليكتريك ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "csf3bdm",
+      "name": {
+        "en": "Soft Drinks",
+        "ar": "المشروبات الغازية"
+      },
+      "img": "images/uploads/d8f36af1-212e-4a78-803a-ef625a-6dodi7.jpg",
+      "items": [
+        {
+          "id": "i127859",
+          "en": {
+            "name": "Spiro Spathis",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سبيرو سباتس",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "itvamjy",
+          "en": {
+            "name": "Double Dare",
+            "desc": ""
+          },
+          "ar": {
+            "name": "دبل دير",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibr5sxj",
+          "en": {
+            "name": "Energy Drink",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مشروب طاقة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibuf65r",
+          "en": {
+            "name": "Small Water",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مياه صغيرة",
             "desc": ""
           },
           "price": null,
