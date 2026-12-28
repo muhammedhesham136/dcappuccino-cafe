@@ -2660,11 +2660,54 @@
     {
       "key": "cra9n99",
       "name": {
-        "en": "New category",
-        "ar": "قسم جديد"
+        "en": "Frappuccino",
+        "ar": "فرابتشينو"
       },
-      "img": "images/breakfast.jpg",
-      "items": []
+      "img": "images/uploads/photo-9ffdwr.jpg",
+      "items": [
+        {
+          "id": "i8njtjd",
+          "en": {
+            "name": "Vanilla Frappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فانيليا",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "inhw20j",
+          "en": {
+            "name": "Chocolate Frappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "شوكليت",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "igtn3g9",
+          "en": {
+            "name": "Caramel Frappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كراميل",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
