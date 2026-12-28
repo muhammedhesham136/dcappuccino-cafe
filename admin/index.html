@@ -430,8 +430,10 @@ async function unseal(box,pass){
   return new TextDecoder().decode(out);
 }
 let sealed=null;
-async function showGate(msg){
+async function loadSealed(){
   try{ const r=await fetch("key.json?t="+Date.now(),{cache:"no-store"}); sealed=r.ok?await r.json():null; }catch{ sealed=null; }
+}
+async function showGate(msg){
   $("#gate .setup").classList.toggle("hide",location.hash!=="#setup");
   $("#gate").classList.remove("hide"); $("#app").classList.add("hide"); $("#login").classList.add("hide");
   gateText(); $("#gateErr").textContent=msg||"";
@@ -451,6 +453,7 @@ $("#gateForm").onsubmit=async e=>{
   const secret=user+"\n"+pass;
   let token, role="admin";
   if(!setup){
+    await loadSealed();   // fetched again so a page opened before the setup went live still works
     if(!sealed) return err(t("gateNone"));
     let found=false;
     for(const u of sealed.users||[]){
