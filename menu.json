@@ -2576,6 +2576,86 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "cr5bv4c",
+      "name": {
+        "en": "Smoothies",
+        "ar": "سموزي"
+      },
+      "img": "images/uploads/photo-s5us00.jpg",
+      "items": [
+        {
+          "id": "it5zjd8",
+          "en": {
+            "name": " Watermelon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي بطيخ",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i6v6ew6",
+          "en": {
+            "name": " Mango Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي مانجو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iivfssi",
+          "en": {
+            "name": "Lemon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iebzolf",
+          "en": {
+            "name": "Mix Berry Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ميكس بيري",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ixs2ugt",
+          "en": {
+            "name": "Strawberry Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي فراولة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
     }
   ],
   "images": [
