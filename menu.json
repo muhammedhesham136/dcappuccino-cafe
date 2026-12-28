@@ -2367,7 +2367,7 @@
         "en": "Soft Drinks",
         "ar": "المشروبات الغازية"
       },
-      "img": "images/uploads/d8f36af1-212e-4a78-803a-ef625a-6dodi7.jpg",
+      "img": "images/uploads/d8f36af1-212e-4a78-803a-ef625a-t71f1r.jpg",
       "items": [
         {
           "id": "i127859",
@@ -2419,6 +2419,156 @@
           },
           "ar": {
             "name": "مياه صغيرة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "cfq7hwi",
+      "name": {
+        "en": "Fresh Juices",
+        "ar": "العصائر"
+      },
+      "img": "images/uploads/12068b95-1858-4a80-b4d7-355d27-xe7223.jpg",
+      "items": [
+        {
+          "id": "i2fyxsg",
+          "en": {
+            "name": " Avocado Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير أفوكادو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i0chekh",
+          "en": {
+            "name": "Banana Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير موز",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iy0bbo4",
+          "en": {
+            "name": " Lemon Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير ليمون",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ihelu54",
+          "en": {
+            "name": "Lemon Mint Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير ليمون نعناع",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iavjp3s",
+          "en": {
+            "name": " Kiwi Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير كيوي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ivfrpbo",
+          "en": {
+            "name": "Watermelon Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير بطيخ",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i8bya2t",
+          "en": {
+            "name": "Orange Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير برتقال",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "igxl0sw",
+          "en": {
+            "name": "Mango Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير مانجو",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i3gdben",
+          "en": {
+            "name": "Strawberry Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير فراولة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "is6ard6",
+          "en": {
+            "name": " Guava Juice",
+            "desc": ""
+          },
+          "ar": {
+            "name": "عصير جوافة",
             "desc": ""
           },
           "price": null,
