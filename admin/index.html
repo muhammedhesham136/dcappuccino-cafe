@@ -32,6 +32,11 @@ label{display:grid;gap:4px;font-size:.8rem;color:var(--muted);font-weight:700}
 #login,#gate{min-height:100vh;display:grid;place-items:center;padding:20px}
 .login-card{width:min(380px,100%);background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:28px;display:grid;gap:14px;box-shadow:6px 6px 0 var(--accent)}
 .login-card h1{font-size:1.5rem}
+.gate-brand{display:grid;justify-items:center;text-align:center;gap:2px}
+.gate-brand svg{width:64px;height:60px}
+.gate-brand small{color:var(--muted)}
+.setup{display:grid;gap:14px}
+.setup hr{width:100%;border:0;border-top:1.5px dashed var(--line)}
 .err{color:var(--bad);font-size:.9rem;min-height:1.3em}
 
 /* top bar */
@@ -149,14 +154,23 @@ header.bar{position:sticky;top:0;z-index:20;background:rgba(255,251,243,.94);bac
 <body>
 
 <section id="gate" class="hide">
-  <form class="login-card" id="gateForm" autocomplete="off">
-    <h1 data-i="gateTitle">Admin</h1>
-    <label id="gkRow"><span data-i="gateKey">Admin key</span><input type="password" id="gk" dir="ltr" autocomplete="off"></label>
+  <form class="login-card" id="gateForm">
+    <div class="gate-brand">
+      <svg viewBox="0 0 42 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="2.6" d="M7 4H20A16 16 0 0 1 20 36H7A2.5 2.5 0 0 1 4.5 33.5V6.5A2.5 2.5 0 0 1 7 4Z"/><path stroke-width="2.6" d="M33.5 17H36a3 3 0 0 1 0 6H33.5"/><circle cx="19" cy="20" r="11.5" stroke-width="1.5"/><circle cx="19" cy="20" r="6" stroke-width="1.5"/></svg>
+      <h1 data-i="gateTitle">Admin</h1><small>D.cappuccino Café</small>
+    </div>
+    <label><span data-i="gateUser">Username</span><input id="gu" dir="ltr" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
     <label><span data-i="password">Password</span><input type="password" id="gp" dir="ltr" autocomplete="current-password" required></label>
-    <label id="gp2Row"><span data-i="gateAgain">Repeat password</span><input type="password" id="gp2" dir="ltr" autocomplete="new-password"></label>
-    <label id="gsRow"><span data-i="gateSub">Sub-admin password</span><input type="password" id="gs" dir="ltr" autocomplete="new-password"></label>
+    <div class="setup">
+      <label><span data-i="gateAgain">Repeat password</span><input type="password" id="gp2" dir="ltr" autocomplete="new-password"></label>
+      <hr>
+      <label><span data-i="gateSubUser">Sub-admin username</span><input id="gsu" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+      <label><span data-i="gateSub">Sub-admin password</span><input type="password" id="gs" dir="ltr" autocomplete="new-password"></label>
+      <hr>
+      <label><span data-i="gateKey">Setup key</span><input type="password" id="gk" dir="ltr" autocomplete="off"></label>
+    </div>
     <div class="err" id="gateErr" role="alert"></div>
-    <button class="btn" type="submit" data-i="gateGo">Open</button>
+    <button class="btn" type="submit" data-i="gateGo">Sign in</button>
     <button class="btn sec sm" type="button" id="langGate">English</button>
   </form>
 </section>
@@ -208,7 +222,7 @@ const I = {
     gPhotos:"صور الموقع",gContact:"أرقام وروابط التواصل",gHdr:"القائمة العلوية",gHero:"الواجهة الرئيسية",gWhy:"ليه الناس بتحب تقعد",gMad:"تشيز مادنس",gMenu:"قسم المنيو",gGal:"الصور",gRev:"آراء الزوار",gVisit:"زورونا",
     upload:"رفع صورة جديدة",choose:"اختيار صورة موجودة",reset:"الصورة الأصلية",uploading:"جاري رفع الصورة...",uploaded:"تم رفع الصورة",uploadFail:"فشل رفع الصورة",bigFile:"الصورة أكبر من 6 ميجا",notImg:"اختر ملف صورة (JPG أو PNG أو WebP)",
     pHero:"صورة الواجهة (الطبق الكبير)",pMad:"صورة تشيز مادنس",pG1:"المعرض 1 (طويلة)",pG2:"المعرض 2 (عريضة)",pG3:"المعرض 3",pG4:"المعرض 4 (طويلة)",pG5:"المعرض 5",pG6:"المعرض 6 (الشريط العريض)",
-    lPhone:"رقم الهاتف للاتصال",lWa:"رقم واتساب (بالأرقام فقط مع كود الدولة)",lFb:"رابط فيسبوك",lIg:"رابط إنستجرام",lMaps:"رابط الخريطة",fields:"حقل",changed:"معدّل",or:"أو اختر صورة موجودة",gateTitle:"لوحة التحكم",gateKey:"مفتاح الدخول",gateGo:"فتح",gateSub:"كلمة مرور المساعد (المنيو فقط)",gateSame:"يجب أن تختلف كلمة مرور المساعد عن كلمة مرورك",gateAgain:"أعد كتابة كلمة المرور",gateShort:"كلمة المرور يجب ألا تقل عن 12 حرفًا",gateDiff:"كلمتا المرور غير متطابقتين",gateBad:"بيانات الدخول غير صحيحة",ghTitle:"الحفظ على GitHub",ghOn:"متصل بـ GitHub: الحفظ والرفع يعملان",ghOff:"غير متصل بـ GitHub: اضغط هنا لتفعيل الحفظ",
+    lPhone:"رقم الهاتف للاتصال",lWa:"رقم واتساب (بالأرقام فقط مع كود الدولة)",lFb:"رابط فيسبوك",lIg:"رابط إنستجرام",lMaps:"رابط الخريطة",fields:"حقل",changed:"معدّل",or:"أو اختر صورة موجودة",gateTitle:"تسجيل الدخول",gateKey:"مفتاح الإعداد",gateGo:"دخول",gateSub:"كلمة مرور المساعد (المنيو فقط)",gateSame:"يجب أن تختلف كلمة مرور المساعد عن كلمة مرورك",gateAgain:"أعد كتابة كلمة المرور",gateUser:"اسم المستخدم",gateSubUser:"اسم مستخدم المساعد (المنيو فقط)",gateNone:"لم يتم إعداد لوحة التحكم بعد",gateNeed:"أكمل اسم المستخدم وكلمة المرور",gateShort:"كلمة المرور يجب ألا تقل عن 12 حرفًا",gateDiff:"كلمتا المرور غير متطابقتين",gateBad:"اسم المستخدم أو كلمة المرور غير صحيحة",ghTitle:"الحفظ على GitHub",ghOn:"متصل بـ GitHub: الحفظ والرفع يعملان",ghOff:"غير متصل بـ GitHub: اضغط هنا لتفعيل الحفظ",
     ghSteps:["افتح GitHub ثم Settings ثم Developer settings ثم Personal access tokens ثم Fine-grained tokens ثم Generate new token.","اختر Only select repositories وحدد مستودع الموقع فقط.","من Permissions اجعل Contents: Read and write.","انسخ الرمز (Token) والصقه هنا. يُحفظ في هذا المتصفح فقط، لا تشاركه مع أحد."],
     ghRepo:"المستودع (المالك/الاسم)",ghBranch:"الفرع",ghToken:"رمز GitHub (Token)",ghConnect:"اتصال",ghDisconnect:"قطع الاتصال",ghChecking:"جاري التحقق...",ghOkMsg:"تم الاتصال. يمكنك الآن الحفظ ورفع الصور.",ghBadTok:"مفتاح الدخول لم يعد صالحًا",ghNoWrite:"مفتاح الدخول لا يملك صلاحية التعديل",ghSavedOk:"تم الحفظ. يظهر في الموقع خلال دقيقة أو دقيقتين.",ghErr:"تعذر الحفظ",itemPhoto:"صورة الصنف",noPhoto:"بدون صورة",rmPhoto:"إزالة الصورة",itemUp:"تم رفع الصورة وتعيينها للصنف",loginTitle:"تسجيل الدخول",password:"كلمة المرور",login:"دخول",title:"لوحة تحكم المنيو",viewSite:"عرض الموقع",logout:"خروج",save:"حفظ التغييرات",
     addCat:"+ قسم جديد",addItem:"+ صنف جديد",help:'كل قسم في المنيو له بطاقة خاصة: افتحها وعدّل الأصناف والأسعار ثم اضغط "حفظ التغييرات". الأصناف المخفية لا تظهر للزوار.',settings:"إعدادات القسم",more:"الوصف",colAr:"الاسم بالعربي",colEn:"الاسم بالإنجليزي",colPrice:"السعر",favS:"♥ مفضل",hidS:"مخفي",items:"أصناف",hiddenN:"مخفي",
@@ -222,7 +236,7 @@ const I = {
     gPhotos:"Website photos",gContact:"Phone numbers and links",gHdr:"Top menu",gHero:"Home / hero",gWhy:"Why people stay",gMad:"Cheese Madness",gMenu:"Menu section",gGal:"Gallery",gRev:"Reviews",gVisit:"Visit",
     upload:"Upload new photo",choose:"Choose an existing photo",reset:"Original photo",uploading:"Uploading photo...",uploaded:"Photo uploaded",uploadFail:"Photo upload failed",bigFile:"The photo is bigger than 6 MB",notImg:"Pick an image file (JPG, PNG or WebP)",
     pHero:"Hero photo (big plate)",pMad:"Cheese Madness photo",pG1:"Gallery 1 (tall)",pG2:"Gallery 2 (wide)",pG3:"Gallery 3",pG4:"Gallery 4 (tall)",pG5:"Gallery 5",pG6:"Gallery 6 (wide banner)",
-    lPhone:"Phone number for calls",lWa:"WhatsApp number (digits only, with country code)",lFb:"Facebook link",lIg:"Instagram link",lMaps:"Map link",fields:"fields",changed:"edited",or:"or choose an existing photo",gateTitle:"Admin",gateKey:"Admin key",gateGo:"Open",gateSub:"Sub-admin password (menu only)",gateSame:"The sub-admin password must differ from yours",gateAgain:"Repeat password",gateShort:"The password needs at least 12 characters",gateDiff:"The two passwords do not match",gateBad:"Wrong login details",ghTitle:"Saving through GitHub",ghOn:"Connected to GitHub: saving and uploads work",ghOff:"Not connected to GitHub: click here to turn saving on",
+    lPhone:"Phone number for calls",lWa:"WhatsApp number (digits only, with country code)",lFb:"Facebook link",lIg:"Instagram link",lMaps:"Map link",fields:"fields",changed:"edited",or:"or choose an existing photo",gateTitle:"Sign in",gateKey:"Setup key",gateGo:"Sign in",gateSub:"Sub-admin password (menu only)",gateSame:"The sub-admin password must differ from yours",gateAgain:"Repeat password",gateUser:"Username",gateSubUser:"Sub-admin username (menu only)",gateNone:"The admin is not set up yet",gateNeed:"Fill in both username and password",gateShort:"The password needs at least 12 characters",gateDiff:"The two passwords do not match",gateBad:"Wrong username or password",ghTitle:"Saving through GitHub",ghOn:"Connected to GitHub: saving and uploads work",ghOff:"Not connected to GitHub: click here to turn saving on",
     ghSteps:["On GitHub open Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token.","Choose Only select repositories and pick just this site's repository.","Under Permissions set Contents to Read and write.","Copy the token and paste it here. It is kept in this browser only; never share it."],
     ghRepo:"Repository (owner/name)",ghBranch:"Branch",ghToken:"GitHub token",ghConnect:"Connect",ghDisconnect:"Disconnect",ghChecking:"Checking...",ghOkMsg:"Connected. You can now save and upload photos.",ghBadTok:"The admin key is no longer valid",ghNoWrite:"The admin key has no permission to edit",ghSavedOk:"Saved. The site updates in a minute or two.",ghErr:"Could not save",itemPhoto:"Item photo",noPhoto:"No photo",rmPhoto:"Remove photo",itemUp:"Photo uploaded and set for this item",loginTitle:"Sign in",password:"Password",login:"Sign in",title:"Menu admin",viewSite:"View site",logout:"Log out",save:"Save changes",
     addCat:"+ New category",addItem:"+ New item",help:'Each menu category is its own card: open it, edit items and prices, then press "Save changes". Hidden items are not shown to visitors.',settings:"Section settings",more:"Description",colAr:"Arabic name",colEn:"English name",colPrice:"Price",favS:"♥ Favourite",hidS:"Hidden",items:"items",hiddenN:"hidden",
@@ -418,8 +432,7 @@ async function unseal(box,pass){
 let sealed=null;
 async function showGate(msg){
   try{ const r=await fetch("key.json?t="+Date.now(),{cache:"no-store"}); sealed=r.ok?await r.json():null; }catch{ sealed=null; }
-  if(location.hash==="#setup") sealed=null;
-  ["#gkRow","#gp2Row","#gsRow"].forEach(id=>$(id).classList.toggle("hide",!!sealed));
+  $("#gate .setup").classList.toggle("hide",location.hash!=="#setup");
   $("#gate").classList.remove("hide"); $("#app").classList.add("hide"); $("#login").classList.add("hide");
   gateText(); $("#gateErr").textContent=msg||"";
 }
@@ -428,15 +441,20 @@ function gateText(){
   document.querySelectorAll("#gate [data-i]").forEach(e=>e.textContent=t(e.dataset.i));
   $("#langGate").textContent=t("other"); $("#gateErr").textContent="";
 }
+addEventListener("hashchange",()=>{ if(!$("#gate").classList.contains("hide")) showGate(); });
 $("#gateForm").onsubmit=async e=>{
   e.preventDefault(); const err=m=>{$("#gateErr").textContent=m;};
   const pass=$("#gp").value; err("");
+  const setup=location.hash==="#setup";
+  const user=$("#gu").value.trim().toLowerCase(), subUser=$("#gsu").value.trim().toLowerCase(), sub=$("#gs").value;
+  if(!user) return err(t("gateNeed"));
+  const secret=user+"\n"+pass;
   let token, role="admin";
-  const sub=$("#gs").value;
-  if(sealed){
+  if(!setup){
+    if(!sealed) return err(t("gateNone"));
     let found=false;
-    for(const u of sealed.users||[sealed]){
-      try{ const x=await unseal(u,pass); const o=x[0]==="{"?JSON.parse(x):{token:x,role:"admin"}; token=o.token; role=o.role; found=true; break; }catch{}
+    for(const u of sealed.users||[]){
+      try{ const o=JSON.parse(await unseal(u,secret)); token=o.token; role=o.role; found=true; break; }catch{}
     }
     if(!found) return err(t("gateBad"));
   }else{
@@ -444,7 +462,8 @@ $("#gateForm").onsubmit=async e=>{
     if(!token) return err(t("gateBad"));
     if(pass.length<12||(sub&&sub.length<12)) return err(t("gateShort"));
     if(pass!==$("#gp2").value) return err(t("gateDiff"));
-    if(sub===pass) return err(t("gateSame"));
+    if(!!sub!==!!subUser) return err(t("gateNeed"));
+    if(sub&&(sub===pass||subUser===user)) return err(t("gateSame"));
   }
   const cfg={repo:DEFAULT_REPO,branch:"main",token,role};
   try{
@@ -454,14 +473,14 @@ $("#gateForm").onsubmit=async e=>{
     const probe=await ghApi("/git/blobs",{method:"POST",body:JSON.stringify({content:"check"})},cfg);
     if(!probe.ok) return err(t("ghNoWrite"));
     gh.set(cfg);
-    if(!sealed){
-      const users=[await seal(JSON.stringify({token,role:"admin"}),pass)];
-      if(sub) users.push(await seal(JSON.stringify({token,role:"sub"}),sub));
+    if(setup){
+      const users=[await seal(JSON.stringify({token,role:"admin"}),secret)];
+      if(sub) users.push(await seal(JSON.stringify({token,role:"sub"}),subUser+"\n"+sub));
       const w=await ghPut("admin/key.json",b64(JSON.stringify({v:2,users})+"\n"),"Set the admin logins");
       if(!w.ok){ gh.clear(); return err(w.body.error); }
       history.replaceState(null,"",location.pathname);
     }
-    $("#gk").value=""; $("#gp").value=""; $("#gp2").value=""; $("#gs").value=""; start();
+    ["#gk","#gu","#gp","#gp2","#gsu","#gs"].forEach(id=>$(id).value=""); start();
   }catch{ err(t("neterr")); }
 };
 async function start(){
