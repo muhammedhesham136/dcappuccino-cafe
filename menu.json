@@ -2760,6 +2760,123 @@
           "hidden": false
         }
       ]
+    },
+    {
+      "key": "c19ixk8",
+      "name": {
+        "en": "Hot Beverages",
+        "ar": "المشروبات الساخنة"
+      },
+      "img": "images/uploads/photo-e5z2g4.jpg",
+      "items": [
+        {
+          "id": "i2fsu7z",
+          "en": {
+            "name": "Classic Hot Chocolate",
+            "desc": ""
+          },
+          "ar": {
+            "name": "هوت شوكليت",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ipc48qv",
+          "en": {
+            "name": "Hot Cider",
+            "desc": ""
+          },
+          "ar": {
+            "name": "هوت سيدر",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i3wf8pq",
+          "en": {
+            "name": "Hot Ginger Pineapple",
+            "desc": ""
+          },
+          "ar": {
+            "name": "هوت جنجر أناناس",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i2rsxgb",
+          "en": {
+            "name": "Tea",
+            "desc": ""
+          },
+          "ar": {
+            "name": "شاي",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iu0nom4",
+          "en": {
+            "name": "Tea with Fruits",
+            "desc": ""
+          },
+          "ar": {
+            "name": "شاي فواكه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "if7ywfq",
+          "en": {
+            "name": "Plain Sahlab",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سحلب سادة",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "inpvbm1",
+          "en": {
+            "name": "Fruit Sahlab",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سحلب فواكه",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        }
+      ]
+    },
+    {
+      "key": "cib15qk",
+      "name": {
+        "en": "New category",
+        "ar": "قسم جديد"
+      },
+      "img": "images/breakfast.jpg",
+      "items": []
     }
   ],
   "images": [
