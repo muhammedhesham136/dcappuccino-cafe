@@ -2375,43 +2375,46 @@
           "id": "i2fsu7z",
           "en": {
             "name": "Classic Hot Chocolate",
-            "desc": ""
+            "desc": " Chocolate + Whipped Cream + Milk"
           },
           "ar": {
             "name": "هوت شوكليت",
-            "desc": ""
+            "desc": "شوكليت + كريمة مخفوقة + حليب"
           },
-          "price": null,
+          "price": 95,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-pr04yt.jpg"
         },
         {
           "id": "ipc48qv",
           "en": {
             "name": "Hot Cider",
-            "desc": ""
+            "desc": "Apple Juice + Cinnamon"
           },
           "ar": {
             "name": "هوت سيدر",
-            "desc": ""
+            "desc": " عصير تفاح + قرفة"
           },
-          "price": null,
+          "price": 80,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-44fe2z.jpg"
         },
         {
           "id": "i3wf8pq",
           "en": {
             "name": "Hot Ginger Pineapple",
-            "desc": ""
+            "desc": "Fresh Ginger + Pineapple Juice"
           },
           "ar": {
             "name": "هوت جنجر أناناس",
-            "desc": ""
+            "desc": " جنزبيل فريش + عصير أناناس"
           },
-          "price": null,
+          "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-6llc8n.jpg"
         },
         {
           "id": "i2rsxgb",
@@ -2423,9 +2426,10 @@
             "name": "شاي",
             "desc": ""
           },
-          "price": null,
+          "price": 45,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-wjgcq9.jpg"
         },
         {
           "id": "iu0nom4",
@@ -2437,7 +2441,7 @@
             "name": "شاي فواكه",
             "desc": ""
           },
-          "price": null,
+          "price": 50,
           "fav": false,
           "hidden": false
         },
@@ -2453,7 +2457,8 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-zmikko.jpg"
         },
         {
           "id": "inpvbm1",
@@ -2467,7 +2472,8 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-gznn8u.jpg"
         }
       ]
     },
