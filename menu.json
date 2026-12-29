@@ -1485,57 +1485,61 @@
           "id": "iauqvox",
           "en": {
             "name": "Chicken Almond Curry",
-            "desc": ""
+            "desc": "Chicken Breast + Roasted Potatoes + Curry Sauce + Rice + Bell Peppers"
           },
           "ar": {
             "name": "تشيكن الموند كاري",
-            "desc": ""
+            "desc": " صدور فراخ + بطاطس مشوية + صوص كاري + أرز + فلفل ألوان"
           },
-          "price": null,
+          "price": 240,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-r690a1.jpg"
         },
         {
           "id": "ifgnglb",
           "en": {
             "name": "Chicken Grill:",
-            "desc": ""
+            "desc": " Grilled Chicken Breast + Sautéed Vegetables + Mashed Potatoes"
           },
           "ar": {
             "name": "تشيكن جريل",
-            "desc": ""
+            "desc": "صدور فراخ جريل + خضار سوتيه + بطاطس بيوريه"
           },
-          "price": null,
+          "price": 240,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-5wt8tq.jpg"
         },
         {
           "id": "ircgkr1",
           "en": {
             "name": "Fried Shish Tawook",
-            "desc": ""
+            "desc": "Shish Tawook + Mashed Potatoes + Bell Peppers + Onions + Sautéed Vegetables + Thyme"
           },
           "ar": {
             "name": "شيش طاووق",
-            "desc": ""
+            "desc": "شيش طاووق + بطاطس بيوريه + فلفل ألوان + بصل + خضار سوتيه + زعتر"
           },
-          "price": null,
+          "price": 215,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-vrqorx.jpg"
         },
         {
           "id": "iqjogxi",
           "en": {
             "name": "Chicken Bokkolay",
-            "desc": ""
+            "desc": " Chicken Breast + Spinach + Mushrooms + Roasted Potatoes + Rice + Red Kidney Beans + Bell Peppers"
           },
           "ar": {
             "name": "تشيكن بوكولاي",
-            "desc": ""
+            "desc": "صدور فراخ + سبانخ + مشروم + بطاطس مشوية + أرز + فاصوليا حمراء + فلفل ألوان"
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-yfuhpg.jpg"
         }
       ]
     },
