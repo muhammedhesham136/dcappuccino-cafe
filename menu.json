@@ -2024,15 +2024,16 @@
           "id": "i2fyxsg",
           "en": {
             "name": " Avocado Juice",
-            "desc": ""
+            "desc": "Avocado + Vanilla Ice Cream + Honey + Milk + Cream + Cashews"
           },
           "ar": {
             "name": "عصير أفوكادو",
-            "desc": ""
+            "desc": "- أفوكادو + آيس كريم فانيليا + عسل أبيض + لبن + كريمة + كاجو"
           },
-          "price": null,
+          "price": 120,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/12068b95-1858-4a80-b4d7-355d27-oyjyhu.jpg"
         },
         {
           "id": "i0chekh",
@@ -2044,9 +2045,10 @@
             "name": "عصير موز",
             "desc": ""
           },
-          "price": null,
+          "price": 90,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ruyxr8.jpg"
         },
         {
           "id": "iy0bbo4",
@@ -2058,7 +2060,7 @@
             "name": "عصير ليمون",
             "desc": ""
           },
-          "price": null,
+          "price": 65,
           "fav": false,
           "hidden": false
         },
@@ -2072,9 +2074,10 @@
             "name": "عصير ليمون نعناع",
             "desc": ""
           },
-          "price": null,
+          "price": 65,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-669plh.jpg"
         },
         {
           "id": "iavjp3s",
@@ -2114,9 +2117,10 @@
             "name": "عصير برتقال",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-z6ow5u.jpg"
         },
         {
           "id": "igxl0sw",
@@ -2128,9 +2132,10 @@
             "name": "عصير مانجو",
             "desc": ""
           },
-          "price": null,
+          "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-asmehk.jpg"
         },
         {
           "id": "i3gdben",
@@ -2142,9 +2147,10 @@
             "name": "عصير فراولة",
             "desc": ""
           },
-          "price": null,
+          "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-c374vu.jpg"
         },
         {
           "id": "is6ard6",
@@ -2156,9 +2162,10 @@
             "name": "عصير جوافة",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-6dpmaw.jpg"
         }
       ]
     },
