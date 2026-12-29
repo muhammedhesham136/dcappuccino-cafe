@@ -1963,9 +1963,10 @@
             "name": "سبيرو سباتس",
             "desc": ""
           },
-          "price": null,
+          "price": 40,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/lupy1xtdhqimswztrlnngimcnfiorq-awstgf.jpg"
         },
         {
           "id": "itvamjy",
@@ -1977,7 +1978,7 @@
             "name": "دبل دير",
             "desc": ""
           },
-          "price": null,
+          "price": 40,
           "fav": false,
           "hidden": false
         },
@@ -1991,7 +1992,7 @@
             "name": "مشروب طاقة",
             "desc": ""
           },
-          "price": null,
+          "price": 68,
           "fav": false,
           "hidden": false
         },
@@ -2005,7 +2006,7 @@
             "name": "مياه صغيرة",
             "desc": ""
           },
-          "price": null,
+          "price": 9,
           "fav": false,
           "hidden": false
         }
