@@ -1292,7 +1292,7 @@
             "desc": "Chicken Strips + Bell Peppers + Mozzarella + Ranch Sauce + Pizza Sauce"
           },
           "ar": {
-            "name": "تشيكن رانش",
+            "name": "تشيكن رانش R",
             "desc": "ستربس + فلفل ألوان + موزاريلا + رانش + صوص بيتز"
           },
           "price": null,
@@ -1307,7 +1307,7 @@
             "desc": "Mozzarella + Cheddar + Roquefort + Roumy Cheese + Pizza Sauce"
           },
           "ar": {
-            "name": "فور تشيز",
+            "name": "فور تشيز R",
             "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
           },
           "price": null,
@@ -1322,7 +1322,7 @@
             "desc": "Smoked Roumy Cheese + Smoked Beef + Olives + Bell Peppers + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "تركي بيتزا",
+            "name": "تركي بيتزا R",
             "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1337,7 +1337,7 @@
             "desc": "Bell Peppers + Mushrooms + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "مشروم",
+            "name": "مشروم R",
             "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1352,7 +1352,7 @@
             "desc": "Chicken + Bell Peppers + Mozzarella + BBQ Sauce + Olives + Pizza Sauce"
           },
           "ar": {
-            "name": "تشيكن باربيكيو",
+            "name": "تشيكن باربيكيو R",
             "desc": " فراخ + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
           },
           "price": null,
@@ -1367,7 +1367,7 @@
             "desc": "Sausage + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "سجق",
+            "name": "سجق R",
             "desc": "سجق + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1382,7 +1382,7 @@
             "desc": "Minced Meat + Hot Dogs + Sausage + Mozzarella + Bell Peppers + Olives + Pizza Sauce"
           },
           "ar": {
-            "name": "سوبر سوبرم",
+            "name": "سوبر سوبرم R ",
             "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
           },
           "price": null,
@@ -1397,7 +1397,7 @@
             "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "مكسيكان هوت دوج",
+            "name": "مكسيكان هوت دوج R",
             "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
           },
           "price": null,
@@ -1412,7 +1412,7 @@
             "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "بيبروني",
+            "name": "بيبروني R ",
             "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1427,7 +1427,7 @@
             "desc": " Mozzarella Cheese + Pizza Sauce"
           },
           "ar": {
-            "name": "مارجريتا",
+            "name": "مارجريتا R",
             "desc": " جبنة موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1442,7 +1442,7 @@
             "desc": " Tuna + Bell Peppers + Olives + Onions + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "تونة",
+            "name": "تونة R",
             "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
           },
           "price": null,
@@ -1457,13 +1457,27 @@
             "desc": " Seafood + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
-            "name": "سي فود",
+            "name": "سي فود R",
             "desc": " سي فود + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
           },
           "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-tq31ob.jpg"
+        },
+        {
+          "id": "i7osq9x",
+          "en": {
+            "name": "New item",
+            "desc": ""
+          },
+          "ar": {
+            "name": " تشكن رانش S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
         }
       ]
     },
