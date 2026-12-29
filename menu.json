@@ -994,20 +994,6 @@
           "img": "images/uploads/photo-at9upw.jpg"
         },
         {
-          "id": "i28",
-          "en": {
-            "name": "Sahleb with Fruits",
-            "desc": "Warm, creamy, winter in a cup"
-          },
-          "ar": {
-            "name": "سحلب بالفواكه",
-            "desc": "سخن وكريمي، الشتا في كوباية"
-          },
-          "price": 95,
-          "fav": false,
-          "hidden": false
-        },
-        {
           "id": "i9ake40",
           "en": {
             "name": "Coffee Americano",
@@ -1205,6 +1191,20 @@
             "desc": ""
           },
           "price": 99,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i28",
+          "en": {
+            "name": "Sahleb with Fruits",
+            "desc": "Warm, creamy, winter in a cup"
+          },
+          "ar": {
+            "name": "سحلب بالفواكه",
+            "desc": "سخن وكريمي، الشتا في كوباية"
+          },
+          "price": 95,
           "fav": false,
           "hidden": false
         }
