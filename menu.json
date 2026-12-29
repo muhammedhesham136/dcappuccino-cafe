@@ -35,7 +35,7 @@
             "desc": "Omelette, feta cheese, potatoes, toast and tea"
           },
           "ar": {
-            "name": "فطار",
+            "name": "فطار بريك فاست",
             "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
           },
           "price": 99,
@@ -51,7 +51,7 @@
           },
           "ar": {
             "name": "أومليت كلاسيك",
-            "desc": "أومليت بيبروني، بطاطس سبايسي، توست، سلطة وكوكتيل صوص"
+            "desc": "أومليت بيبروني، بطاطس حارة، توست، سلطة وكوكتيل صوص"
           },
           "price": 105,
           "fav": false,
@@ -65,7 +65,7 @@
             "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
           },
           "ar": {
-            "name": "كلوب ساندوتش/",
+            "name": "كلوب ساندوتش",
             "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
           },
           "price": 110,
@@ -90,8 +90,8 @@
             "desc": "Creamy white sauce with chicken"
           },
           "ar": {
-            "name": "باستا ألفريدو",
-            "desc": "صوص أبيض كريمي بالفراخ"
+            "name": "باستا الفريدو",
+            "desc": "مكرونة بنا أو شرايط + فراخ جريل + مشروم + وايت صوص\n"
           },
           "price": 185,
           "fav": true,
@@ -105,8 +105,8 @@
             "desc": "Baked, golden and cheesy"
           },
           "ar": {
-            "name": "باستا نجرسكو",
-            "desc": "في الفرن، دهبية ومليانة جبنة"
+            "name": "نجرسكو",
+            "desc": "مكرونة بنا + فراخ جريل + مشروم + وايت صوص + موتزيرلا\n"
           },
           "price": 180,
           "fav": false,
@@ -136,7 +136,7 @@
           },
           "ar": {
             "name": "باستا سي فود",
-            "desc": "جمبري، كاليماري وصوص كريمي"
+            "desc": " مكرونة بنا + جمبري + كاليماري + كابوريا + وايت صوص"
           },
           "price": 265,
           "fav": false,
@@ -166,7 +166,7 @@
           },
           "ar": {
             "name": "أرابياتا",
-            "desc": "مكرونة بينا + صوص إيطالي + مشروم + فلفل ألوان + زيتون"
+            "desc": "مكرونة بنا + صوص إيطالي + مشروم + فلفل ألوان + زيتون"
           },
           "price": 125,
           "fav": false,
@@ -181,27 +181,12 @@
           },
           "ar": {
             "name": "نجرسكو هالبينو",
-            "desc": "مكرونة بينا + وايت صوص + موزاريلا + شيدر + ستربس + مشروم + هالبينو"
+            "desc": "مكرونة بنا + وايت صوص + موزاريلا + شيدر + ستربس + مشروم + هالبينو"
           },
           "price": 185,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-1l7xm4.jpg"
-        },
-        {
-          "id": "iqh78un",
-          "en": {
-            "name": "Seafood",
-            "desc": " Pasta + Seafood + White Sauce\nIs this conversation helpful so far?"
-          },
-          "ar": {
-            "name": "سي فود",
-            "desc": "مكرونة + سي فود + وايت صوص"
-          },
-          "price": 265,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-hm5jy2.jpg"
         },
         {
           "id": "inkm14a",
@@ -211,7 +196,7 @@
           },
           "ar": {
             "name": "كابيتافي",
-            "desc": "مكرونة بينا + فلفل ألوان + زيتون + فراخ جريل + صوص كاري"
+            "desc": "مكرونة بنا + فلفل ألوان + زيتون + فراخ جريل + صوص كاري"
           },
           "price": 170,
           "fav": false,
@@ -256,7 +241,7 @@
           },
           "ar": {
             "name": "تشيكن فاير",
-            "desc": "مكرونة بينا + ريد صوص + سويت كورن + هالبينو + ستربس"
+            "desc": "مكرونة بنا + ريد صوص + سويت كورن + هالبينو + ستربس"
           },
           "price": 170,
           "fav": false,
@@ -281,9 +266,9 @@
           },
           "ar": {
             "name": "ميكس جريل",
-            "desc": "كفتة، طاووق وفراخ مشوية مع أرز وبطاطس"
+            "desc": "كفتة + شيش طاووق + فراخ مشوية + سجق"
           },
-          "price": null,
+          "price": 275,
           "fav": true,
           "hidden": false
         },
@@ -294,8 +279,8 @@
             "desc": "Tender beef in a creamy mushroom sauce"
           },
           "ar": {
-            "name": "بيف ستروجانوف",
-            "desc": "لحم طري في صوص مشروم كريمي"
+            "name": "بيف ستروجانوف ( بلدي 100 % )",
+            "desc": "لحم فلتو بلدي + فلفل الوان + مشروم + خيار مخلل + صوص مشروم + كريمة "
           },
           "price": 285,
           "fav": false,
@@ -308,8 +293,8 @@
             "desc": "Chicken, mushroom and lemon-butter sauce"
           },
           "ar": {
-            "name": "مشروم بيكاتا",
-            "desc": "فراخ، مشروم وصوص ليمون بالزبدة"
+            "name": "بيكاتا مشروم ( بلدي 100% )",
+            "desc": "لحم فلتو بلدي + صوص مشروم + مشروم + كريمة "
           },
           "price": 355,
           "fav": false,
@@ -323,8 +308,8 @@
             "desc": "Crispy chicken stuffed with turkey and cheese"
           },
           "ar": {
-            "name": "كوردن بلو",
-            "desc": "فراخ مقرمشة محشية تركي وجبنة"
+            "name": "كوردن بلو ( جريل أو فرايد )",
+            "desc": "صدور فراخ + تركي مدخن + لحم مدخن + جبنة شيدر + موتزريلا "
           },
           "price": 245,
           "fav": false,
@@ -338,8 +323,8 @@
             "desc": "Rice, crispy bread, garlic sauce and tawook"
           },
           "ar": {
-            "name": "فتة شيش طاووق",
-            "desc": "أرز، عيش محمص، صوص ثوم وطاووق"
+            "name": "فتة شيش ",
+            "desc": "أرز + شيش طاووق + صلصة + باربكيو + فلفل الوان "
           },
           "price": 190,
           "fav": false,
@@ -422,21 +407,6 @@
           "img": "images/uploads/photo-9jnbgr.jpg"
         },
         {
-          "id": "iitcnia",
-          "en": {
-            "name": "Piccata Mushroom",
-            "desc": "Beef Fillet Slices + Mushroom Sauce + Mushrooms + Fresh Cream"
-          },
-          "ar": {
-            "name": "بيكاتا مشروم",
-            "desc": "- شرائح لحم فيليه بلدي + صوص مشروم + مشروم + كريمة لباني"
-          },
-          "price": 355,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-lloazz.jpg"
-        },
-        {
           "id": "iwd85im",
           "en": {
             "name": "Fajita Fatteh",
@@ -450,20 +420,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-vdopts.jpg"
-        },
-        {
-          "id": "ifdvnfz",
-          "en": {
-            "name": "Shish Fatteh",
-            "desc": "Shish Tawook + Sauce + Rice + BBQ Sauce + Bell Peppers"
-          },
-          "ar": {
-            "name": "فتة شيش",
-            "desc": "شيش + صلصة + أرز + باربكيو + فلفل"
-          },
-          "price": 190,
-          "fav": false,
-          "hidden": false
         },
         {
           "id": "ivsnl2z",
@@ -481,21 +437,6 @@
           "img": "images/uploads/photo-a6lc3e.jpg"
         },
         {
-          "id": "i3p63ih",
-          "en": {
-            "name": "Beef Stroganoff",
-            "desc": "Local Beef Fillet + Bell Peppers + Mushrooms + Pickles + Mushroom Sauce + Cream"
-          },
-          "ar": {
-            "name": "بيف ستروجانوڤ",
-            "desc": "- لحم فيليه بلدي + فلفل ألوان + مشروم + خيار مخلل + صوص مشروم + كريمة"
-          },
-          "price": 285,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-2aqjpx.jpg"
-        },
-        {
           "id": "ixdftgo",
           "en": {
             "name": "Chicken Country:",
@@ -503,7 +444,7 @@
           },
           "ar": {
             "name": "تشيكن كانتري",
-            "desc": "- بيبروني + بانيو + روزبيف + زيتون + موزاريلا + شيدر"
+            "desc": "- بيبروني + بانية + روزبيف + زيتون + موزاريلا + شيدر"
           },
           "price": 245,
           "fav": false,
@@ -518,7 +459,7 @@
           },
           "ar": {
             "name": "تشيكن فرانس",
-            "desc": "بانيو + وايت صوص + سويت كورن + شيبت + فلفل ألوان + زيتون"
+            "desc": "بانية + وايت صوص + سويت كورن + شبت + فلفل ألوان + زيتون"
           },
           "price": 245,
           "fav": false,
@@ -543,7 +484,7 @@
           },
           "ar": {
             "name": "سلطة هاواي",
-            "desc": "تفاح، فراخ مشوية، ذرة وفلفل ألوان"
+            "desc": "تفاح + فراخ جريل  + سويت كورن  + فلفل ألوان + كمبوت اناناس + صوص كوكتيل "
           },
           "price": 185,
           "fav": true,
@@ -558,7 +499,7 @@
           },
           "ar": {
             "name": "سلطة سيزر بالفراخ",
-            "desc": "فراخ مشوية، تركي، صوص سيزر وخس آيسبرج"
+            "desc": "فراخ جريل + رومي + كابوتشا  + زيتون + عيش كريتون + صوص سيزر "
           },
           "price": 145,
           "fav": false,
@@ -573,7 +514,7 @@
           },
           "ar": {
             "name": "سلطة دي كابتشينو",
-            "desc": "باستا، فراخ، تركي، روستو، ذرة وبيستو"
+            "desc": "مكرونة فيوسيللي + فراخ جريل +  تركي مدخن + روزبيف + سويت كورن + شيدر + فلفل الوان + زيتون + صوص بيستو"
           },
           "price": 175,
           "fav": false,
@@ -587,9 +528,9 @@
           },
           "ar": {
             "name": "سلطة يوناني",
-            "desc": "خيار، طماطم، زيتون، فلفل وزيت زيتون"
+            "desc": "خيار +طماطم + زيتون + فلفل الوان + كابوتشا + جبنة فيتا + زيت زيتون"
           },
-          "price": null,
+          "price": 125,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-bzdni3.jpg"
@@ -602,9 +543,9 @@
           },
           "ar": {
             "name": "سلطة جرجير",
-            "desc": "جرجير ومشروم"
+            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فاصوليا حمراء + شيدر "
           },
-          "price": 125,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-263h3x.jpg"
@@ -617,7 +558,7 @@
           },
           "ar": {
             "name": "بافلو سالاد",
-            "desc": "فراخ استربس + تركي + روزبيف + بيبروني + صوص بافلو + خس + تاتشوس"
+            "desc": "فراخ استربس + تركي + روزبيف + بيبروني + صوص بافلو + كابوتشا + ناتشوس"
           },
           "price": 185,
           "fav": false,
