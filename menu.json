@@ -222,141 +222,61 @@
           "id": "inkm14a",
           "en": {
             "name": "Cabitavi",
-            "desc": ""
+            "desc": "Penne Pasta + Bell Peppers + Olives + Grilled Chicken + Curry Sauce"
           },
           "ar": {
             "name": "كابيتافي",
-            "desc": ""
+            "desc": "مكرونة بينا + فلفل ألوان + زيتون + فراخ جريل + صوص كاري"
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-qngiah.jpg"
         },
         {
           "id": "iydtu4q",
           "en": {
             "name": "Shrimp Noodles",
-            "desc": ""
+            "desc": "English: Asian-Style Noodles + Shrimp + Oyster Sauce + Sesame Oil + Sesame Seeds + Sliced Vegetables (Bell Peppers + Green Onions + Carrots + Zucchini)"
           },
           "ar": {
             "name": "نودلز جمبري",
-            "desc": ""
+            "desc": "مكرونة شريط بالطريقة الآسيوية + جمبري + صوص أويستر + زيت سمسم + سمسم + شرائح خضار (فلفل ألوان + بصل أخضر + جزر + كوسة)"
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-kvjpqn.jpg"
         },
         {
           "id": "i0civxe",
           "en": {
             "name": "Chicken Noodles",
-            "desc": ""
+            "desc": "Asian-Style Noodles + Grilled Chicken + Oyster Sauce + Sesame Oil + Sesame Seeds + Sliced Vegetables (Bell Peppers + Green Onions + Carrots + Zucchini)"
           },
           "ar": {
             "name": "نودلز فراخ",
-            "desc": ""
+            "desc": "مكرونة شريط بالطريقة الآسيوية + فراخ جريل + صوص أويستر + زيت سمسم + سمسم + شرائح خضار (فلفل ألوان + بصل أخضر + جزر + كوسة)"
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-1dfq3l.jpg"
         },
         {
           "id": "i8kbsna",
           "en": {
             "name": "Chicken Fire",
-            "desc": ""
+            "desc": "- Penne Pasta + Red Sauce + Sweet Corn + Jalapeños + Chicken Strips"
           },
           "ar": {
             "name": "تشيكن فاير",
-            "desc": ""
+            "desc": "مكرونة بينا + ريد صوص + سويت كورن + هالبينو + ستربس"
           },
           "price": null,
           "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "i54kbxi",
-          "en": {
-            "name": "Chicken Caesar Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سيزر سالاد فراخ",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ion3ouc",
-          "en": {
-            "name": "Greek Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "جريك سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ia29xh5",
-          "en": {
-            "name": "Hawaii Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "هاواي سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "iebiw1e",
-          "en": {
-            "name": "Buffalo Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "بافلو سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "iqe0dro",
-          "en": {
-            "name": "Cappuccino Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "دي كابتشينو سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ixk35sj",
-          "en": {
-            "name": "Rocca Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "روكا سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-leso49.jpg"
         }
       ]
     },
