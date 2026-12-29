@@ -663,62 +663,6 @@
       "img": "images/brownie.jpg",
       "items": [
         {
-          "id": "i20",
-          "en": {
-            "name": "Cheese Madness",
-            "desc": "Caramel, chocolate or raspberry"
-          },
-          "ar": {
-            "name": "تشيز مادنس",
-            "desc": "كراميل، شوكولاتة أو توت"
-          },
-          "price": null,
-          "fav": true,
-          "hidden": false
-        },
-        {
-          "id": "i21",
-          "en": {
-            "name": "Dark Molten Cake",
-            "desc": "Warm chocolate heart"
-          },
-          "ar": {
-            "name": "دارك مولتن كيك",
-            "desc": "قلب شوكولاتة سخن"
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "i22",
-          "en": {
-            "name": "Waffle",
-            "desc": "Crisp, warm, with your favourite topping"
-          },
-          "ar": {
-            "name": "وافل",
-            "desc": "مقرمش وسخن بالصوص اللي تحبه"
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "i23",
-          "en": {
-            "name": "Coffee Toffee Ice Cream",
-            "desc": "Two of our favourite things"
-          },
-          "ar": {
-            "name": "آيس كريم كوفي توفي",
-            "desc": "اتنين من أحلى الحاجات"
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
           "id": "iycoucw",
           "en": {
             "name": "Cheese Madness Caramel",
