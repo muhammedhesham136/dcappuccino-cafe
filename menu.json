@@ -1829,41 +1829,43 @@
           "id": "ikdt6g5",
           "en": {
             "name": "Mini Melon",
-            "desc": ""
+            "desc": "- Sweet & Sour + Mini Melon + Soda"
           },
           "ar": {
             "name": "ميني ميلون",
-            "desc": ""
+            "desc": "- سويت آند ساور + ميني ميلون + صودا"
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-gv32gw.jpg"
         },
         {
           "id": "iyaq21x",
           "en": {
             "name": "Mojito",
-            "desc": ""
+            "desc": "- Choice of Strawberry, Berry or Passion Fruit\n- Lemon + Mint Leaves + Soda + Pepper"
           },
           "ar": {
             "name": "موهيتو",
-            "desc": ""
+            "desc": "- الاختيار: فراولة أو توت أو باشن فروت\n- ليمون + ورق نعناع + صودا + فلفل"
           },
-          "price": null,
+          "price": 115,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-vuw262.jpg"
         },
         {
           "id": "i9nfiy0",
           "en": {
             "name": "Froozi",
-            "desc": ""
+            "desc": " Mango + Banana + Milk + Guava + Vanilla Ice Cream + Strawberry"
           },
           "ar": {
             "name": "فروزي",
-            "desc": ""
+            "desc": " مانجو + موز + لبن + جوافة + آيس كريم فانيليا + فراولة"
           },
-          "price": null,
+          "price": 105,
           "fav": false,
           "hidden": false
         },
@@ -1871,55 +1873,58 @@
           "id": "i7kmyrg",
           "en": {
             "name": "Vienna",
-            "desc": ""
+            "desc": " Banana + Mango + Vanilla Ice Cream + Milk"
           },
           "ar": {
             "name": "فيينا",
-            "desc": ""
+            "desc": " موز + مانجو + آيس كريم فانيليا + لبن"
           },
-          "price": null,
+          "price": 105,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-aa5qsd.jpg"
         },
         {
           "id": "iemadux",
           "en": {
             "name": "D Fruits",
-            "desc": ""
+            "desc": "- Mango + Strawberry + Banana"
           },
           "ar": {
             "name": "دي فروتس",
-            "desc": ""
+            "desc": "- مانجو + فراولة + موز"
           },
-          "price": null,
+          "price": 90,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-s9x03b.jpg"
         },
         {
           "id": "izsam04",
           "en": {
             "name": "Pink Drink",
-            "desc": ""
+            "desc": "Coconut Pepper + Strawberry + Cream + Pineapple"
           },
           "ar": {
             "name": "بينك درينك",
-            "desc": ""
+            "desc": "فلفل جوز هند + فراولة + كريمة + أناناس"
           },
-          "price": null,
+          "price": 110,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-x8w10q.jpg"
         },
         {
           "id": "iqto4xe",
           "en": {
             "name": "Berry Love",
-            "desc": ""
+            "desc": " Coconut Flakes + Mango + Cream + Pineapple"
           },
           "ar": {
             "name": "بيري لاف",
-            "desc": ""
+            "desc": " فليك جوز هند + مانجو + كريمة + أناناس"
           },
-          "price": null,
+          "price": 110,
           "fav": false,
           "hidden": false
         },
@@ -1927,15 +1932,16 @@
           "id": "iwvp8cb",
           "en": {
             "name": "Electric Lemon",
-            "desc": ""
+            "desc": " Sweet & Sour + Blue Curaçao Syrup + Lemon Slices + Soda"
           },
           "ar": {
             "name": "إليكتريك ليمون",
-            "desc": ""
+            "desc": "سويت آند ساور + سيرب بلو كراسو + شرائح ليمون + صودا"
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ifkk02.jpg"
         }
       ]
     },
