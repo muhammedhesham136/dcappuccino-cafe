@@ -870,10 +870,10 @@
             "desc": "The one we're named after"
           },
           "ar": {
-            "name": "كابتشينو",
+            "name": "كابتشينو (M)",
             "desc": "اللي اتسمينا على اسمه"
           },
-          "price": null,
+          "price": 72,
           "fav": true,
           "hidden": false,
           "img": "images/uploads/photo-mjg0yp.jpg"
@@ -888,7 +888,7 @@
             "name": "لوتس كوفي",
             "desc": "إسبريسو، لبن وبسكوت لوتس"
           },
-          "price": null,
+          "price": 95,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-8v0rhg.jpg"
@@ -903,7 +903,7 @@
             "name": "قهوة تركي بالنوتيلا",
             "desc": "لمسة حلوة على الكلاسيك"
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-f1q36s.jpg"
@@ -962,7 +962,7 @@
             "name": "اسبريسو",
             "desc": ""
           },
-          "price": null,
+          "price": 50,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-fm3bkt.jpg"
@@ -977,7 +977,7 @@
             "name": "اسبريسو ماكياتو",
             "desc": ""
           },
-          "price": null,
+          "price": 53,
           "fav": false,
           "hidden": false
         },
@@ -991,7 +991,7 @@
             "name": "اسبريسو كون بانا",
             "desc": ""
           },
-          "price": null,
+          "price": 82,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-wa63de.jpg"
@@ -1006,7 +1006,7 @@
             "name": "قهوة تركي",
             "desc": ""
           },
-          "price": null,
+          "price": 45,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-l9kssc.jpg"
@@ -1021,7 +1021,7 @@
             "name": "قهوة فرنساوي",
             "desc": ""
           },
-          "price": null,
+          "price": 70,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-dvopi1.jpg"
@@ -1036,7 +1036,7 @@
             "name": "قهوة بندق",
             "desc": ""
           },
-          "price": null,
+          "price": 78,
           "fav": false,
           "hidden": false
         },
@@ -1123,6 +1123,105 @@
             "desc": ""
           },
           "price": 99,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i4c4yn9",
+          "en": {
+            "name": "Co ee with nutella ",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوه نوتيلا ",
+            "desc": ""
+          },
+          "price": 80,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-usiqv5.jpg"
+        },
+        {
+          "id": "ifle680",
+          "en": {
+            "name": "Espresso",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو",
+            "desc": ""
+          },
+          "price": 60,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "innzfgv",
+          "en": {
+            "name": "Espresso Macchiato",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو ماكياتو",
+            "desc": ""
+          },
+          "price": 63,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibq8i6e",
+          "en": {
+            "name": "Turkish Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة تركي",
+            "desc": ""
+          },
+          "price": 55,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i5vdol4",
+          "en": {
+            "name": "Americano Coffee",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 55,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ii40amm",
+          "en": {
+            "name": "Americano Coffee",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 65,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ib8cwe5",
+          "en": {
+            "name": "Cappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو  (L)",
+            "desc": ""
+          },
+          "price": 85,
           "fav": false,
           "hidden": false
         }
