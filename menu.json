@@ -559,9 +559,10 @@
             "name": "سلطة هاواي",
             "desc": "تفاح، فراخ مشوية، ذرة وفلفل ألوان"
           },
-          "price": null,
+          "price": 185,
           "fav": true,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ljlh62.jpg"
         },
         {
           "id": "i16",
@@ -573,7 +574,7 @@
             "name": "سلطة سيزر بالفراخ",
             "desc": "فراخ مشوية، تركي، صوص سيزر وخس آيسبرج"
           },
-          "price": null,
+          "price": 145,
           "fav": false,
           "hidden": false
         },
@@ -587,7 +588,7 @@
             "name": "سلطة دي كابتشينو",
             "desc": "باستا، فراخ، تركي، روستو، ذرة وبيستو"
           },
-          "price": null,
+          "price": 175,
           "fav": false,
           "hidden": false
         },
@@ -603,7 +604,8 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-bzdni3.jpg"
         },
         {
           "id": "i19",
@@ -615,7 +617,7 @@
             "name": "سلطة جرجير",
             "desc": "جرجير ومشروم"
           },
-          "price": null,
+          "price": 125,
           "fav": false,
           "hidden": false
         },
@@ -623,57 +625,46 @@
           "id": "iq8a4sd",
           "en": {
             "name": "Greek Salad",
-            "desc": ""
+            "desc": "Lettuce + Cucumber + Tomatoes + Olives + Bell Peppers + Olive Oil + Onions + Feta Cheese + Thyme"
           },
           "ar": {
             "name": "جريك سالاد",
-            "desc": ""
+            "desc": "كابوتشا + خيار + طماطم + زيتون + فلفل ألوان + زيت زيتون + بصل + جبنة فيتا + زعتر"
           },
-          "price": null,
+          "price": 125,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-y6jfx7.jpg"
         },
         {
           "id": "ia0pjvr",
           "en": {
             "name": "Buffalo Salad",
-            "desc": ""
+            "desc": "Chicken Strips + Smoked Turkey + Roast Beef + Pepperoni + Buffalo Sauce + Lettuce + Nachos"
           },
           "ar": {
             "name": "بافلو سالاد",
-            "desc": ""
+            "desc": "فراخ استربس + تركي + روزبيف + بيبروني + صوص بافلو + خس + تاتشوس"
           },
-          "price": null,
+          "price": 185,
           "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "itm78zw",
-          "en": {
-            "name": "D. Cappuccino Salad",
-            "desc": ""
-          },
-          "ar": {
-            "name": "دي كابتشينو سالاد",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-0f6wk4.jpg"
         },
         {
           "id": "inwngnx",
           "en": {
             "name": "Rocca Salad",
-            "desc": ""
+            "desc": "- Arugula + Mushrooms + Walnuts + Balsamic Sauce + Roquefort Cheese + Sweet Corn + Bell Peppers + Red Garlic Cloves + Cheddar Cheese"
           },
           "ar": {
             "name": "روكا سالاد",
-            "desc": ""
+            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فلفل ألوان + فصوص ثوم حمراء + شيدر"
           },
-          "price": null,
+          "price": 155,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-3joh5j.jpg"
         }
       ]
     },
