@@ -23,7 +23,7 @@
             "name": "فطار شرقي ",
             "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
           },
-          "price": null,
+          "price": 110,
           "fav": true,
           "hidden": false,
           "img": "images/uploads/photo-1vgyxk.jpg"
@@ -38,7 +38,7 @@
             "name": "فطار",
             "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
           },
-          "price": null,
+          "price": 99,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-ukad6b.jpg"
@@ -53,7 +53,7 @@
             "name": "أومليت كلاسيك",
             "desc": "أومليت بيبروني، بطاطس سبايسي، توست، سلطة وكوكتيل صوص"
           },
-          "price": null,
+          "price": 105,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-ik18qf.jpg"
@@ -68,7 +68,7 @@
             "name": "كلوب ساندوتش/",
             "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
           },
-          "price": null,
+          "price": 110,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gp6erw.jpg"
