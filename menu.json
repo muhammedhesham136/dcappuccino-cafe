@@ -576,7 +576,8 @@
           },
           "price": 145,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-07ulao.jpg"
         },
         {
           "id": "i17",
@@ -620,21 +621,6 @@
           "price": 125,
           "fav": false,
           "hidden": false
-        },
-        {
-          "id": "iq8a4sd",
-          "en": {
-            "name": "Greek Salad",
-            "desc": "Lettuce + Cucumber + Tomatoes + Olives + Bell Peppers + Olive Oil + Onions + Feta Cheese + Thyme"
-          },
-          "ar": {
-            "name": "جريك سالاد",
-            "desc": "كابوتشا + خيار + طماطم + زيتون + فلفل ألوان + زيت زيتون + بصل + جبنة فيتا + زعتر"
-          },
-          "price": 125,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-y6jfx7.jpg"
         },
         {
           "id": "ia0pjvr",
