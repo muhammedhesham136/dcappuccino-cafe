@@ -1576,6 +1576,34 @@
           "price": null,
           "fav": false,
           "hidden": false
+        },
+        {
+          "id": "i892ulp",
+          "en": {
+            "name": "Pepperoni S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيبروني S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ih9y5kw",
+          "en": {
+            "name": "Tuna S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تونة S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
         }
       ]
     },
