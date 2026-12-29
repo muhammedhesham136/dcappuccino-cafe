@@ -1288,7 +1288,7 @@
         {
           "id": "i5wxb89",
           "en": {
-            "name": "Chicken Ranch",
+            "name": "Chicken Ranch R",
             "desc": "Chicken Strips + Bell Peppers + Mozzarella + Ranch Sauce + Pizza Sauce"
           },
           "ar": {
@@ -1303,7 +1303,7 @@
         {
           "id": "ibo5mu5",
           "en": {
-            "name": "Four Cheese",
+            "name": "Four Cheese R",
             "desc": "Mozzarella + Cheddar + Roquefort + Roumy Cheese + Pizza Sauce"
           },
           "ar": {
@@ -1318,7 +1318,7 @@
         {
           "id": "i433g62",
           "en": {
-            "name": "Turkey Pizza",
+            "name": "Turkey Pizza R",
             "desc": "Smoked Roumy Cheese + Smoked Beef + Olives + Bell Peppers + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1333,7 +1333,7 @@
         {
           "id": "i4ziee4",
           "en": {
-            "name": "Mushroom",
+            "name": "Mushroom R",
             "desc": "Bell Peppers + Mushrooms + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1348,7 +1348,7 @@
         {
           "id": "iq4ief6",
           "en": {
-            "name": "Chicken BBQ",
+            "name": "Chicken BBQ R",
             "desc": "Chicken + Bell Peppers + Mozzarella + BBQ Sauce + Olives + Pizza Sauce"
           },
           "ar": {
@@ -1363,7 +1363,7 @@
         {
           "id": "ilcwlto",
           "en": {
-            "name": "Sausage",
+            "name": "Sausage R",
             "desc": "Sausage + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1378,7 +1378,7 @@
         {
           "id": "im4ajk8",
           "en": {
-            "name": "Super Supreme",
+            "name": "Super Supreme R",
             "desc": "Minced Meat + Hot Dogs + Sausage + Mozzarella + Bell Peppers + Olives + Pizza Sauce"
           },
           "ar": {
@@ -1393,7 +1393,7 @@
         {
           "id": "itkzr7d",
           "en": {
-            "name": "Mexican Pizza",
+            "name": "Mexican Pizza R",
             "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1408,7 +1408,7 @@
         {
           "id": "i20yavl",
           "en": {
-            "name": "Pepperoni",
+            "name": "Pepperoni R",
             "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1423,7 +1423,7 @@
         {
           "id": "i3r4if0",
           "en": {
-            "name": "Margherita",
+            "name": "Margherita R",
             "desc": " Mozzarella Cheese + Pizza Sauce"
           },
           "ar": {
@@ -1438,7 +1438,7 @@
         {
           "id": "ir0vxpc",
           "en": {
-            "name": "Tuna",
+            "name": "Tuna R",
             "desc": " Tuna + Bell Peppers + Olives + Onions + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1453,7 +1453,7 @@
         {
           "id": "i5281oq",
           "en": {
-            "name": "Seafood",
+            "name": "Seafood R",
             "desc": " Seafood + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
           },
           "ar": {
@@ -1468,11 +1468,25 @@
         {
           "id": "i7osq9x",
           "en": {
-            "name": "New item",
+            "name": "Chicken Ranch S",
             "desc": ""
           },
           "ar": {
             "name": " تشكن رانش S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ieuve38",
+          "en": {
+            "name": "New item",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فورتشيز S",
             "desc": ""
           },
           "price": null,
