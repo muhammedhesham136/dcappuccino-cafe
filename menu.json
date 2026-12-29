@@ -297,7 +297,7 @@
             "name": "بيف ستروجانوف",
             "desc": "لحم طري في صوص مشروم كريمي"
           },
-          "price": null,
+          "price": 285,
           "fav": false,
           "hidden": false
         },
@@ -311,7 +311,7 @@
             "name": "مشروم بيكاتا",
             "desc": "فراخ، مشروم وصوص ليمون بالزبدة"
           },
-          "price": null,
+          "price": 355,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-5jt5fd.jpg"
@@ -326,7 +326,7 @@
             "name": "كوردن بلو",
             "desc": "فراخ مقرمشة محشية تركي وجبنة"
           },
-          "price": null,
+          "price": 245,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-9880o7.jpg"
@@ -341,7 +341,7 @@
             "name": "فتة شيش طاووق",
             "desc": "أرز، عيش محمص، صوص ثوم وطاووق"
           },
-          "price": null,
+          "price": 190,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-wescg6.jpg"
