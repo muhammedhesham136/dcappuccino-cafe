@@ -1352,7 +1352,7 @@
             "desc": "Chicken + Bell Peppers + Mozzarella + BBQ Sauce + Olives + Pizza Sauce"
           },
           "ar": {
-            "name": "تشيكن باربيكيو R",
+            "name": "تشكن باربكيو R",
             "desc": " فراخ + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
           },
           "price": null,
@@ -1515,6 +1515,62 @@
           },
           "ar": {
             "name": "مشروم S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ia9hf0q",
+          "en": {
+            "name": "Chicken BBQ S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشكن باربكيو S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibf4zva",
+          "en": {
+            "name": "Sausage S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سجق S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iqfzac7",
+          "en": {
+            "name": "Super Supreme S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سوبر سوبرم S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iwl8y4k",
+          "en": {
+            "name": "Mexican Pizza S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مكسيكان هوت دوج S",
             "desc": ""
           },
           "price": null,
