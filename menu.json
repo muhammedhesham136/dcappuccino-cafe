@@ -889,7 +889,7 @@
             "desc": "اللي اتسمينا على اسمه"
           },
           "price": 72,
-          "fav": true,
+          "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-mjg0yp.jpg"
         },
@@ -1482,11 +1482,39 @@
         {
           "id": "ieuve38",
           "en": {
-            "name": "New item",
+            "name": "Four Cheese S",
             "desc": ""
           },
           "ar": {
             "name": "فورتشيز S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ik4ucgc",
+          "en": {
+            "name": "Turkey Pizza S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تركي بيتزا S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ii3rwas",
+          "en": {
+            "name": "Mushroom S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مشروم S",
             "desc": ""
           },
           "price": null,
