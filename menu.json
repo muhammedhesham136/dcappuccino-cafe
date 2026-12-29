@@ -93,7 +93,7 @@
             "name": "باستا ألفريدو",
             "desc": "صوص أبيض كريمي بالفراخ"
           },
-          "price": null,
+          "price": 185,
           "fav": true,
           "hidden": false,
           "img": "images/uploads/photo-a48xle.jpg"
@@ -108,25 +108,10 @@
             "name": "باستا نجرسكو",
             "desc": "في الفرن، دهبية ومليانة جبنة"
           },
-          "price": null,
+          "price": 180,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-6aydft.jpg"
-        },
-        {
-          "id": "i7",
-          "en": {
-            "name": "Shrimp Noodles",
-            "desc": "Wok-tossed noodles with shrimp and vegetables"
-          },
-          "ar": {
-            "name": "نودلز جمبري",
-            "desc": "نودلز مقلبة مع جمبري وخضار"
-          },
-          "price": null,
-          "fav": true,
-          "hidden": false,
-          "img": "images/uploads/photo-q89o6c.jpg"
         },
         {
           "id": "i8",
@@ -138,7 +123,7 @@
             "name": "كواترو فورماجي",
             "desc": "أربع أنواع جبنة في طبق واحد"
           },
-          "price": null,
+          "price": 170,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/quatro-formaggi-0qukkb.jpg"
@@ -153,7 +138,7 @@
             "name": "باستا سي فود",
             "desc": "جمبري، كاليماري وصوص كريمي"
           },
-          "price": null,
+          "price": 265,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-uq0d7g.jpg"
@@ -168,7 +153,7 @@
             "name": "اسباجيتي بولونيز",
             "desc": "مكرونة اسباجيتي + لحم مفروم + صوص إيطالي"
           },
-          "price": null,
+          "price": 140,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-8jjjw7.jpg"
@@ -183,7 +168,7 @@
             "name": "أرابياتا",
             "desc": "مكرونة بينا + صوص إيطالي + مشروم + فلفل ألوان + زيتون"
           },
-          "price": null,
+          "price": 125,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-sra37d.jpg"
@@ -198,7 +183,7 @@
             "name": "نجرسكو هالبينو",
             "desc": "مكرونة بينا + وايت صوص + موزاريلا + شيدر + ستربس + مشروم + هالبينو"
           },
-          "price": null,
+          "price": 185,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-1l7xm4.jpg"
@@ -213,7 +198,7 @@
             "name": "سي فود",
             "desc": "مكرونة + سي فود + وايت صوص"
           },
-          "price": null,
+          "price": 265,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-hm5jy2.jpg"
@@ -228,7 +213,7 @@
             "name": "كابيتافي",
             "desc": "مكرونة بينا + فلفل ألوان + زيتون + فراخ جريل + صوص كاري"
           },
-          "price": null,
+          "price": 170,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-qngiah.jpg"
@@ -243,7 +228,7 @@
             "name": "نودلز جمبري",
             "desc": "مكرونة شريط بالطريقة الآسيوية + جمبري + صوص أويستر + زيت سمسم + سمسم + شرائح خضار (فلفل ألوان + بصل أخضر + جزر + كوسة)"
           },
-          "price": null,
+          "price": 265,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-kvjpqn.jpg"
@@ -258,7 +243,7 @@
             "name": "نودلز فراخ",
             "desc": "مكرونة شريط بالطريقة الآسيوية + فراخ جريل + صوص أويستر + زيت سمسم + سمسم + شرائح خضار (فلفل ألوان + بصل أخضر + جزر + كوسة)"
           },
-          "price": null,
+          "price": 175,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-1dfq3l.jpg"
@@ -273,7 +258,7 @@
             "name": "تشيكن فاير",
             "desc": "مكرونة بينا + ريد صوص + سويت كورن + هالبينو + ستربس"
           },
-          "price": null,
+          "price": 170,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-leso49.jpg"
