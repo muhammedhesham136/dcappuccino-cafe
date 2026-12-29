@@ -2320,43 +2320,46 @@
           "id": "i0byt0h",
           "en": {
             "name": "Iced Latte",
-            "desc": ""
+            "desc": "Milk + Caramel Flavor + Espresso Shot"
           },
           "ar": {
             "name": "آيس لاتيه",
-            "desc": ""
+            "desc": " حليب + فلفر كراميل + شوت إسبريسو"
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-xip2mt.jpg"
         },
         {
           "id": "ib5c4kc",
           "en": {
             "name": "Iced Cappuccino",
-            "desc": ""
+            "desc": " Milk + Caramel Flavor + Double Espresso Shot"
           },
           "ar": {
             "name": "آيس كابتشينو",
-            "desc": ""
+            "desc": "عربي: حليب + فلفر كراميل + دبل شوت إسبريسو"
           },
-          "price": null,
+          "price": 110,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ndjwgm.jpg"
         },
         {
           "id": "ixzvvp3",
           "en": {
             "name": "Spanish Latte",
-            "desc": ""
+            "desc": "Spanish Latte"
           },
           "ar": {
             "name": "سبانش لاتيه",
-            "desc": ""
+            "desc": " سبانش لاتيه"
           },
-          "price": null,
+          "price": 110,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-crwkvk.jpg"
         }
       ]
     },
