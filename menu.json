@@ -2187,9 +2187,10 @@
             "name": "سموزي بطيخ",
             "desc": ""
           },
-          "price": null,
+          "price": 95,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-jyt0zx.jpg"
         },
         {
           "id": "i6v6ew6",
@@ -2201,9 +2202,10 @@
             "name": "سموزي مانجو",
             "desc": ""
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-i9c4qx.jpg"
         },
         {
           "id": "iivfssi",
@@ -2215,9 +2217,10 @@
             "name": "سموزي ليمون",
             "desc": ""
           },
-          "price": null,
+          "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-h4epm3.jpg"
         },
         {
           "id": "iebzolf",
@@ -2229,7 +2232,7 @@
             "name": "سموزي ميكس بيري",
             "desc": ""
           },
-          "price": null,
+          "price": 105,
           "fav": false,
           "hidden": false
         },
@@ -2243,9 +2246,10 @@
             "name": "سموزي فراولة",
             "desc": ""
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-gvisb9.jpg"
         }
       ]
     },
