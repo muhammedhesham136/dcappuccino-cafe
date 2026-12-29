@@ -2265,43 +2265,46 @@
           "id": "i8njtjd",
           "en": {
             "name": "Vanilla Frappuccino",
-            "desc": ""
+            "desc": "Vanilla Ice Cream + Espresso + Milk + Whipped Cream"
           },
           "ar": {
             "name": "فانيليا",
-            "desc": ""
+            "desc": " آيس كريم فانيليا + إسبريسو + لبن + كريمة مخفوقة"
           },
-          "price": null,
+          "price": 115,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-yzx38n.jpg"
         },
         {
           "id": "inhw20j",
           "en": {
             "name": "Chocolate Frappuccino",
-            "desc": ""
+            "desc": "Chocolate Ice Cream + Espresso + Milk + Chocolate Sauce + Whipped Cream"
           },
           "ar": {
             "name": "شوكليت",
-            "desc": ""
+            "desc": "آيس كريم شوكليت + إسبريسو + لبن + صوص شوكليت + كريمة مخفوقة"
           },
-          "price": null,
+          "price": 115,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-wsv3wh.jpg"
         },
         {
           "id": "igtn3g9",
           "en": {
             "name": "Caramel Frappuccino",
-            "desc": ""
+            "desc": "Caramel Ice Cream + Espresso + Milk + Whipped Cream + Caramel Sauce"
           },
           "ar": {
             "name": "كراميل",
-            "desc": ""
+            "desc": " آيس كريم كراميل + إسبريسو + لبن + كريمة مخفوقة + صوص كراميل"
           },
-          "price": null,
+          "price": 155,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ubub1d.jpg"
         }
       ]
     },
