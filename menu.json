@@ -25,7 +25,8 @@
           },
           "price": null,
           "fav": true,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-1vgyxk.jpg"
         },
         {
           "id": "i2",
@@ -39,7 +40,8 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ukad6b.jpg"
         },
         {
           "id": "i3",
@@ -53,7 +55,8 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-ik18qf.jpg"
         },
         {
           "id": "i4",
