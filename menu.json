@@ -1775,39 +1775,41 @@
           "id": "ikzokwy",
           "en": {
             "name": "Coffee Toffee:",
-            "desc": ""
+            "desc": " Caramel Ice Cream + Vanilla Ice Cream + Whipped Cream + Crushed Coffee + Caramel Sauce"
           },
           "ar": {
             "name": "كوفي توفي",
-            "desc": ""
+            "desc": " آيس كريم كراميل + آيس كريم فانيليا + الكريمة المخفوقة + مزين بمجروش القهوة + صوص الكراميل"
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-98opz5.jpg"
         },
         {
           "id": "idlzsr5",
           "en": {
             "name": "Berry Berry Nice",
-            "desc": ""
+            "desc": "Vanilla Ice Cream + Mango Ice Cream + Strawberries + Berries + Cream"
           },
           "ar": {
             "name": "بيري بيري نايس",
-            "desc": ""
+            "desc": "آيس كريم فانيليا + آيس كريم مانجو + فراولة + توت + كريمة"
           },
-          "price": null,
+          "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-d1hcwu.jpg"
         },
         {
           "id": "ih9unof",
           "en": {
             "name": "Ice Cream Flavors",
-            "desc": ""
+            "desc": "Choose from our delicious flavors: Chocolate, Vanilla, Caramel, Strawberry, and Mango."
           },
           "ar": {
             "name": "نكهات الآيس كريم",
-            "desc": ""
+            "desc": "اختيارك من النكهات اللذيذة: شوكليت، فانيليا، كراميل، فراولة، مانجو."
           },
           "price": null,
           "fav": false,
