@@ -1686,13 +1686,13 @@
           "id": "ibb1s5f",
           "en": {
             "name": "Tuna",
-            "desc": ""
+            "desc": " Tuna + Peppers + Olives + Onions + Mayonnaise + Cocktail Sauce + Toast Bread + French Fries"
           },
           "ar": {
             "name": "تونة",
-            "desc": ""
+            "desc": " تونة + فلفل + زيتون + بصل + مايونيز + صوص كوكتيل + عيش توست + بوم فريت"
           },
-          "price": null,
+          "price": 155,
           "fav": false,
           "hidden": false
         },
@@ -1700,27 +1700,28 @@
           "id": "ih0yokw",
           "en": {
             "name": "Cheese Burger",
-            "desc": ""
+            "desc": " Beef Patty + Cheddar Cheese + Tomatoes + Pickles + Mayonnaise + Cocktail Sauce + Lettuce + Burger Bun + French Fries"
           },
           "ar": {
             "name": "تشيز برجر",
-            "desc": ""
+            "desc": " لحم بقري + شيدر + طماطم + خيار مخلل + مايونيز + صوص كوكتيل + كابوتشا + عيش برجر + بوم فريت"
           },
-          "price": null,
+          "price": 155,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-g78159.jpg"
         },
         {
           "id": "iefvxgu",
           "en": {
             "name": "Omelette Burger",
-            "desc": ""
+            "desc": "Beef Patty + Tomatoes + Pickles + Lettuce + Mayonnaise + Omelette + Cocktail Sauce + Burger Bun + French Fries"
           },
           "ar": {
             "name": "أومليت برجر",
-            "desc": ""
+            "desc": " لحم بقري + طماطم + خيار مخلل + كابوتشا + مايونيز + بيض أومليت + صوص كوكتيل + عيش برجر + بوم فريت"
           },
-          "price": null,
+          "price": 165,
           "fav": false,
           "hidden": false
         },
@@ -1728,29 +1729,31 @@
           "id": "iw6e4do",
           "en": {
             "name": "Mushroom Burger",
-            "desc": ""
+            "desc": "Beef Patty + Tomatoes + Pickles + Mushrooms + Mayonnaise + Cocktail Sauce + Lettuce + Burger Bun + French Fries"
           },
           "ar": {
             "name": "برجر مشروم",
-            "desc": ""
+            "desc": " لحم بقري + طماطم + خيار مخلل + مشروم + مايونيز + صوص كوكتيل + كابوتشا + عيش برجر + بوم فريت"
           },
-          "price": null,
+          "price": 160,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-3laozs.jpg"
         },
         {
           "id": "inz3dyi",
           "en": {
             "name": "Beef Rosto",
-            "desc": ""
+            "desc": " Beef Fillet + Mushrooms + Cheddar Cheese + Vienna Bread + French Fries"
           },
           "ar": {
             "name": "بيف روستو",
-            "desc": ""
+            "desc": " لحم فيليه + مشروم + شيدر + عيش فيينا + بوم فريت"
           },
-          "price": null,
+          "price": 198,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-aqfi91.jpg"
         }
       ]
     },
