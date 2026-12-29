@@ -1295,7 +1295,7 @@
             "name": "تشيكن رانش R",
             "desc": "ستربس + فلفل ألوان + موزاريلا + صوص رانش + صوص بيتزا"
           },
-          "price": null,
+          "price": 190,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-3o7dzi.jpg"
@@ -1310,7 +1310,7 @@
             "name": "فور تشيز R",
             "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
           },
-          "price": null,
+          "price": 185,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-ylj4r6.jpg"
@@ -1325,7 +1325,7 @@
             "name": "تركي بيتزا R",
             "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 190,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-l4ayw4.jpg"
@@ -1340,7 +1340,7 @@
             "name": "مشروم R",
             "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 170,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-wubhc7.jpg"
@@ -1355,7 +1355,7 @@
             "name": "تشكن باربكيو R",
             "desc": " فراخ جريل + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
           },
-          "price": null,
+          "price": 195,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-obvng8.jpg"
@@ -1370,7 +1370,7 @@
             "name": "سجق R",
             "desc": "سجق بلدي + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 195,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-55og4y.jpg"
@@ -1385,7 +1385,7 @@
             "name": "سوبر سوبرم R ",
             "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
           },
-          "price": null,
+          "price": 210,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-8gcqb4.jpg"
@@ -1400,7 +1400,7 @@
             "name": "مكسيكان هوت دوج R",
             "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
           },
-          "price": null,
+          "price": 180,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-aq2agb.jpg"
@@ -1415,7 +1415,7 @@
             "name": "بيبروني R ",
             "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 180,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gv1cz5.jpg"
@@ -1430,7 +1430,7 @@
             "name": "مارجريتا R",
             "desc": " جبنة موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 145,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-3r2m8k.jpg"
@@ -1445,7 +1445,7 @@
             "name": "تونة R",
             "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 190,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-vr52o6.jpg"
@@ -1460,7 +1460,7 @@
             "name": "سي فود R",
             "desc": " سي فود + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
           },
-          "price": null,
+          "price": 265,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-tq31ob.jpg"
