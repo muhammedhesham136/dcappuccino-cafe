@@ -908,20 +908,6 @@
           "hidden": false
         },
         {
-          "id": "iiyrbn8",
-          "en": {
-            "name": "Espresso Macchiato",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو ماكياتو S",
-            "desc": ""
-          },
-          "price": 53,
-          "fav": false,
-          "hidden": false
-        },
-        {
           "id": "innzfgv",
           "en": {
             "name": "Espresso Macchiato",
@@ -932,6 +918,20 @@
             "desc": ""
           },
           "price": 63,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iiyrbn8",
+          "en": {
+            "name": "Espresso Macchiato",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو ماكياتو S",
+            "desc": ""
+          },
+          "price": 53,
           "fav": false,
           "hidden": false
         },
@@ -949,6 +949,34 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-f1q36s.jpg"
+        },
+        {
+          "id": "ii40amm",
+          "en": {
+            "name": "Americano Coffee",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي L",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 65,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "i5vdol4",
+          "en": {
+            "name": "Americano Coffee",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي S",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 55,
+          "fav": false,
+          "hidden": false
         },
         {
           "id": "i27",
@@ -1053,30 +1081,30 @@
           "hidden": false
         },
         {
-          "id": "ii40amm",
+          "id": "ibq8i6e",
           "en": {
-            "name": "Americano Coffee",
-            "desc": "Americano Coffee + Hot Water"
+            "name": "Turkish Coffee",
+            "desc": ""
           },
           "ar": {
-            "name": "أمريكان كوفي L",
-            "desc": "قهوة أمريكانو + ماء ساخن"
+            "name": "قهوة تركي L",
+            "desc": ""
           },
-          "price": 65,
+          "price": 55,
           "fav": false,
           "hidden": false
         },
         {
-          "id": "i5vdol4",
+          "id": "in7qain",
           "en": {
-            "name": "Americano Coffee",
-            "desc": "Americano Coffee + Hot Water"
+            "name": "New item",
+            "desc": ""
           },
           "ar": {
-            "name": "أمريكان كوفي S",
-            "desc": "قهوة أمريكانو + ماء ساخن"
+            "name": "قهوة تركي S",
+            "desc": ""
           },
-          "price": 55,
+          "price": null,
           "fav": false,
           "hidden": false
         },
@@ -1101,7 +1129,21 @@
             "desc": ""
           },
           "ar": {
-            "name": "موكا",
+            "name": "موكا L",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ipi9pub",
+          "en": {
+            "name": "New item",
+            "desc": ""
+          },
+          "ar": {
+            "name": "موكا S",
             "desc": ""
           },
           "price": null,
@@ -1115,13 +1157,27 @@
             "desc": ""
           },
           "ar": {
-            "name": "كراميل ماكياتو",
+            "name": "كراميل ماكياتو L",
             "desc": ""
           },
           "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gxwr2u.jpg"
+        },
+        {
+          "id": "imp8oeu",
+          "en": {
+            "name": "New item",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كارميل ماكياتو S",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
         },
         {
           "id": "ilys8x8",
@@ -1149,20 +1205,6 @@
             "desc": ""
           },
           "price": 99,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ibq8i6e",
-          "en": {
-            "name": "Turkish Coffee",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة تركي",
-            "desc": ""
-          },
-          "price": 55,
           "fav": false,
           "hidden": false
         }
@@ -1198,7 +1240,7 @@
             "desc": "Vanilla Ice Cream + Nutella + Milk + Whipped Cream + Nutella Sauce"
           },
           "ar": {
-            "name": "نوتيلا",
+            "name": "ميلك شيك نوتيلا",
             "desc": "آيس كريم فانيليا + نوتيلا + لبن + كريمة مخفوقة + صوص نوتيلا"
           },
           "price": 115,
@@ -1212,7 +1254,7 @@
             "desc": "Vanilla Ice Cream + Yogurt + Berries + Milk + Whipped Cream"
           },
           "ar": {
-            "name": "زبادي",
+            "name": "ميلك شيك زبادي توت",
             "desc": "آيس كريم فانيليا + زبادي + توت + لبن + كريمة مخفوقة"
           },
           "price": 120,
