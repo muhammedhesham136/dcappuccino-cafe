@@ -844,7 +844,7 @@
             "name": "قهوة الأفوجاتو",
             "desc": ""
           },
-          "price": null,
+          "price": 90,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-cuh78m.jpg"
@@ -996,7 +996,7 @@
         {
           "id": "i9ake40",
           "en": {
-            "name": "Coffee Americano",
+            "name": "Coffee Con Pana",
             "desc": ""
           },
           "ar": {
@@ -1055,21 +1055,21 @@
         {
           "id": "iehflim",
           "en": {
-            "name": "Caffè Latte",
+            "name": "Caffè Latte L",
             "desc": ""
           },
           "ar": {
             "name": "كافيه لاتيه",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false
         },
         {
           "id": "ibq8i6e",
           "en": {
-            "name": "Turkish Coffee",
+            "name": "Turkish Coffee L",
             "desc": ""
           },
           "ar": {
@@ -1083,7 +1083,7 @@
         {
           "id": "in7qain",
           "en": {
-            "name": "New item",
+            "name": "Turkish Coffee S",
             "desc": ""
           },
           "ar": {
@@ -1111,7 +1111,7 @@
         {
           "id": "iq9pt9f",
           "en": {
-            "name": "Mocha",
+            "name": "Mocha L",
             "desc": ""
           },
           "ar": {
@@ -1125,7 +1125,7 @@
         {
           "id": "ipi9pub",
           "en": {
-            "name": "New item",
+            "name": "Mocha S",
             "desc": ""
           },
           "ar": {
@@ -1139,7 +1139,7 @@
         {
           "id": "ixp5r9o",
           "en": {
-            "name": "Caramel Macchiato",
+            "name": "Caramel Macchiato L",
             "desc": ""
           },
           "ar": {
@@ -1154,7 +1154,7 @@
         {
           "id": "imp8oeu",
           "en": {
-            "name": "New item",
+            "name": "Caramel Macchiato S",
             "desc": ""
           },
           "ar": {
