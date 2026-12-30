@@ -860,7 +860,7 @@
         {
           "id": "ifle680",
           "en": {
-            "name": "Espresso",
+            "name": "Espresso  L",
             "desc": ""
           },
           "ar": {
@@ -874,7 +874,7 @@
         {
           "id": "i0j1vau",
           "en": {
-            "name": "Espresso",
+            "name": "Espresso  S",
             "desc": ""
           },
           "ar": {
@@ -888,7 +888,7 @@
         {
           "id": "i24",
           "en": {
-            "name": "Cappuccino",
+            "name": "Cappuccino  S",
             "desc": "The one we're named after"
           },
           "ar": {
@@ -903,7 +903,7 @@
         {
           "id": "ib8cwe5",
           "en": {
-            "name": "Cappuccino",
+            "name": "Cappuccino  L",
             "desc": ""
           },
           "ar": {
@@ -918,7 +918,7 @@
         {
           "id": "innzfgv",
           "en": {
-            "name": "Espresso Macchiato",
+            "name": "Espresso Macchiato  L",
             "desc": ""
           },
           "ar": {
@@ -933,7 +933,7 @@
         {
           "id": "iiyrbn8",
           "en": {
-            "name": "Espresso Macchiato",
+            "name": "Espresso Macchiato  S",
             "desc": ""
           },
           "ar": {
@@ -962,7 +962,7 @@
         {
           "id": "ii40amm",
           "en": {
-            "name": "Americano Coffee",
+            "name": "Americano Coffee  L ",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -977,7 +977,7 @@
         {
           "id": "i5vdol4",
           "en": {
-            "name": "Americano Coffee",
+            "name": "Americano Coffee  S",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -1052,7 +1052,7 @@
         {
           "id": "iehflim",
           "en": {
-            "name": "Caffè Latte",
+            "name": "Caffè Latte  L",
             "desc": ""
           },
           "ar": {
@@ -1066,7 +1066,7 @@
         {
           "id": "ibq8i6e",
           "en": {
-            "name": "Turkish Coffee",
+            "name": "Turkish Coffee  L",
             "desc": ""
           },
           "ar": {
@@ -1081,7 +1081,7 @@
         {
           "id": "in7qain",
           "en": {
-            "name": "New item",
+            "name": "Turkish Coffee  S",
             "desc": ""
           },
           "ar": {
@@ -1110,7 +1110,7 @@
         {
           "id": "iq9pt9f",
           "en": {
-            "name": "Mocha",
+            "name": "Mocha  L",
             "desc": ""
           },
           "ar": {
@@ -1124,7 +1124,7 @@
         {
           "id": "ipi9pub",
           "en": {
-            "name": "New item",
+            "name": "New item  S",
             "desc": ""
           },
           "ar": {
@@ -1138,7 +1138,7 @@
         {
           "id": "ixp5r9o",
           "en": {
-            "name": "Caramel Macchiato",
+            "name": "Caramel Macchiato  L",
             "desc": ""
           },
           "ar": {
@@ -1153,7 +1153,7 @@
         {
           "id": "imp8oeu",
           "en": {
-            "name": "New item",
+            "name": "New item   S",
             "desc": ""
           },
           "ar": {
@@ -1213,7 +1213,7 @@
         {
           "id": "ib2g85g",
           "en": {
-            "name": "New item",
+            "name": "Caffè Latte   S",
             "desc": ""
           },
           "ar": {
