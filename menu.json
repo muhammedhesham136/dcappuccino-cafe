@@ -110,7 +110,8 @@
           },
           "price": 180,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-6aydft.jpg"
         },
         {
           "id": "i8",
@@ -269,7 +270,8 @@
           },
           "price": 275,
           "fav": true,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/561b5ac2-8be7-4de9-b5bd-cc07ac-wy9bzg.jpg"
         },
         {
           "id": "i11",
@@ -283,7 +285,8 @@
           },
           "price": 285,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/dc7b4f5d-0468-40ee-abb8-e8ae46-kmdx04.jpg"
         },
         {
           "id": "i12",
@@ -397,7 +400,7 @@
             "desc": "Chicken Breast + Smoked Turkey + Smoked Beef + Cheddar Cheese + Mozzarella"
           },
           "ar": {
-            "name": "كوردن بلو ( فرايد أو جريل )",
+            "name": "كوردن بلو",
             "desc": "- صدور دجاج + تركي مدخن + لحم مدخن + جبنة شيدر + موزاريلا\n"
           },
           "price": 245,
@@ -535,6 +538,21 @@
           "img": "images/uploads/photo-bzdni3.jpg"
         },
         {
+          "id": "i19",
+          "en": {
+            "name": "Rocca Salad",
+            "desc": "Arugula and mushrooms"
+          },
+          "ar": {
+            "name": "سلطة جرجير",
+            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فاصوليا حمراء + شيدر "
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-263h3x.jpg"
+        },
+        {
           "id": "ia0pjvr",
           "en": {
             "name": "Buffalo Salad",
@@ -586,7 +604,8 @@
           },
           "price": 175,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/59f9eb69-e12d-4a7f-a94a-e2284c-8fu67h.jpg"
         },
         {
           "id": "ith8lsm",
@@ -600,7 +619,8 @@
           },
           "price": 175,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/whatsapp-image-2026-12-29-at-2-kx8nhg.jpg"
         },
         {
           "id": "i6opsi1",
@@ -704,7 +724,8 @@
           },
           "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/7e4a7940-22f5-4110-83d1-69e569-q4a8o5.jpg"
         },
         {
           "id": "i12qou4",
@@ -718,7 +739,8 @@
           },
           "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/cb619bb1-af40-43f2-8f1d-0aae01-eedbh2.jpg"
         },
         {
           "id": "icx05t0",
@@ -732,7 +754,8 @@
           },
           "price": 85,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/bd7b7b94-d3bd-43ac-b652-fe2fb8-uc5jks.jpg"
         },
         {
           "id": "ijzmpg3",
@@ -761,7 +784,8 @@
           },
           "price": 110,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/9048acd6-e13f-4555-9de4-0eee41-6j2t3a.jpg"
         },
         {
           "id": "ivy2y74",
@@ -828,7 +852,7 @@
             "name": "قهوة الأفوجاتو",
             "desc": ""
           },
-          "price": 90,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-cuh78m.jpg"
@@ -845,7 +869,8 @@
           },
           "price": 60,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-df42ei.jpg"
         },
         {
           "id": "i0j1vau",
@@ -860,26 +885,12 @@
           "price": 50,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/photo-fm3bkt.jpg"
-        },
-        {
-          "id": "ib8cwe5",
-          "en": {
-            "name": "Cappuccino L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كابتشينو  (L)",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-alsjo8.jpg"
         },
         {
           "id": "i24",
           "en": {
-            "name": "Cappuccino S",
+            "name": "Cappuccino",
             "desc": "The one we're named after"
           },
           "ar": {
@@ -890,6 +901,20 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-mjg0yp.jpg"
+        },
+        {
+          "id": "ib8cwe5",
+          "en": {
+            "name": "Cappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو  (L)",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false
         },
         {
           "id": "innzfgv",
@@ -903,7 +928,8 @@
           },
           "price": 63,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-tbgbv9.jpg"
         },
         {
           "id": "iiyrbn8",
@@ -917,7 +943,8 @@
           },
           "price": 53,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-jqaxvs.jpg"
         },
         {
           "id": "i26",
@@ -937,7 +964,7 @@
         {
           "id": "ii40amm",
           "en": {
-            "name": "Americano Coffee L",
+            "name": "Americano Coffee",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -951,7 +978,7 @@
         {
           "id": "i5vdol4",
           "en": {
-            "name": "Americano Coffee S",
+            "name": "Americano Coffee",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -980,7 +1007,7 @@
         {
           "id": "i9ake40",
           "en": {
-            "name": "Coffee Con Pana",
+            "name": "Coffee Americano",
             "desc": ""
           },
           "ar": {
@@ -991,6 +1018,21 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-wa63de.jpg"
+        },
+        {
+          "id": "i1m5ssz",
+          "en": {
+            "name": "Turkish Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة تركي",
+            "desc": ""
+          },
+          "price": 45,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-l9kssc.jpg"
         },
         {
           "id": "ifjvdat",
@@ -1019,26 +1061,27 @@
           },
           "price": 78,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/cd11bb56-60c5-4c8d-bc54-4b8192-kmt1hi.jpg"
         },
         {
           "id": "iehflim",
           "en": {
-            "name": "Caffè Latte L",
+            "name": "Caffè Latte",
             "desc": ""
           },
           "ar": {
             "name": "كافيه لاتيه",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
           "hidden": false
         },
         {
           "id": "ibq8i6e",
           "en": {
-            "name": "Turkish Coffee L",
+            "name": "Turkish Coffee",
             "desc": ""
           },
           "ar": {
@@ -1052,14 +1095,14 @@
         {
           "id": "in7qain",
           "en": {
-            "name": "Turkish Coffee S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
             "name": "قهوة تركي S",
             "desc": ""
           },
-          "price": 45,
+          "price": null,
           "fav": false,
           "hidden": false
         },
@@ -1073,49 +1116,49 @@
             "name": "نسكافيه (بديل مصري)",
             "desc": ""
           },
-          "price": 75,
+          "price": null,
           "fav": false,
           "hidden": false
         },
         {
           "id": "iq9pt9f",
           "en": {
-            "name": "Mocha L",
+            "name": "Mocha",
             "desc": ""
           },
           "ar": {
             "name": "موكا L",
             "desc": ""
           },
-          "price": 90,
+          "price": null,
           "fav": false,
           "hidden": false
         },
         {
           "id": "ipi9pub",
           "en": {
-            "name": "Mocha S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
             "name": "موكا S",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
           "hidden": false
         },
         {
           "id": "ixp5r9o",
           "en": {
-            "name": "Caramel Macchiato L",
+            "name": "Caramel Macchiato",
             "desc": ""
           },
           "ar": {
             "name": "كراميل ماكياتو L",
             "desc": ""
           },
-          "price": 90,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gxwr2u.jpg"
@@ -1123,16 +1166,17 @@
         {
           "id": "imp8oeu",
           "en": {
-            "name": "Caramel Macchiato S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
             "name": "كارميل ماكياتو S",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-4gidwl.jpg"
         },
         {
           "id": "ilys8x8",
@@ -1161,7 +1205,8 @@
           },
           "price": 99,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/6e06b8ca-ef26-438d-91bf-be3bff-4iw0zs.jpg"
         },
         {
           "id": "i28",
@@ -1175,7 +1220,8 @@
           },
           "price": 95,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/fc733284-f32a-49fe-aea8-5833b1-jpf974.jpg"
         }
       ]
     },
@@ -1195,7 +1241,7 @@
           },
           "ar": {
             "name": "ميلك شيك لوتس",
-            "desc": "ايس كريم + لوتس+ لبن + كريمة مخفوقة"
+            "desc": ""
           },
           "price": 115,
           "fav": true,
@@ -1214,7 +1260,8 @@
           },
           "price": 115,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/d17b301a-4144-480a-b0b8-7f2bd2-x38jtd.jpg"
         },
         {
           "id": "ikc8x1x",
@@ -1914,7 +1961,8 @@
           },
           "price": 165,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/6b747140-342c-448b-99e8-cca7b1-chiuf1.jpg"
         },
         {
           "id": "iw6e4do",
@@ -1996,7 +2044,7 @@
             "name": "نكهات الآيس كريم",
             "desc": "اختيارك من النكهات اللذيذة: شوكليت، فانيليا، كراميل، فراولة، مانجو."
           },
-          "price": 30,
+          "price": null,
           "fav": false,
           "hidden": false
         }
@@ -2123,7 +2171,7 @@
             "name": "إليكتريك ليمون",
             "desc": "سويت آند ساور + سيرب بلو كراسو + شرائح ليمون + صودا"
           },
-          "price": 105,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-ifkk02.jpg"
@@ -2274,7 +2322,7 @@
             "name": "عصير كيوي",
             "desc": ""
           },
-          "price": 120,
+          "price": null,
           "fav": false,
           "hidden": false
         },
@@ -2288,7 +2336,7 @@
             "name": "عصير بطيخ",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
           "hidden": false
         },
@@ -2640,7 +2688,7 @@
             "name": "سحلب سادة",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-zmikko.jpg"
@@ -2655,7 +2703,7 @@
             "name": "سحلب فواكه",
             "desc": ""
           },
-          "price": 95,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gznn8u.jpg"
