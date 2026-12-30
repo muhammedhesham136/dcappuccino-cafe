@@ -993,21 +993,6 @@
           "img": "images/uploads/photo-wa63de.jpg"
         },
         {
-          "id": "i1m5ssz",
-          "en": {
-            "name": "Turkish Coffee",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة تركي",
-            "desc": ""
-          },
-          "price": 45,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-l9kssc.jpg"
-        },
-        {
           "id": "ifjvdat",
           "en": {
             "name": "French Coffee",
