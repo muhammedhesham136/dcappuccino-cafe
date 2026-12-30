@@ -879,9 +879,23 @@
           "img": "images/uploads/photo-fm3bkt.jpg"
         },
         {
+          "id": "ib8cwe5",
+          "en": {
+            "name": "Cappuccino L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو  (L)",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false
+        },
+        {
           "id": "i24",
           "en": {
-            "name": "Cappuccino",
+            "name": "Cappuccino S",
             "desc": "The one we're named after"
           },
           "ar": {
@@ -892,20 +906,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-mjg0yp.jpg"
-        },
-        {
-          "id": "ib8cwe5",
-          "en": {
-            "name": "Cappuccino",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كابتشينو  (L)",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false
         },
         {
           "id": "innzfgv",
@@ -953,7 +953,7 @@
         {
           "id": "ii40amm",
           "en": {
-            "name": "Americano Coffee",
+            "name": "Americano Coffee L",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -967,7 +967,7 @@
         {
           "id": "i5vdol4",
           "en": {
-            "name": "Americano Coffee",
+            "name": "Americano Coffee S",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
