@@ -539,21 +539,6 @@
           "img": "images/uploads/photo-bzdni3.jpg"
         },
         {
-          "id": "i19",
-          "en": {
-            "name": "Rocca Salad",
-            "desc": "Arugula and mushrooms"
-          },
-          "ar": {
-            "name": "سلطة جرجير",
-            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فاصوليا حمراء + شيدر "
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-263h3x.jpg"
-        },
-        {
           "id": "ia0pjvr",
           "en": {
             "name": "Buffalo Salad",
@@ -853,7 +838,7 @@
             "name": "قهوة الأفوجاتو",
             "desc": ""
           },
-          "price": null,
+          "price": 90,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-cuh78m.jpg"
