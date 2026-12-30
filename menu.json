@@ -1645,8 +1645,7 @@
           },
           "price": 115,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ocxudv.jpg"
+          "hidden": false
         },
         {
           "id": "i2gjtlr",
@@ -1661,7 +1660,7 @@
           "price": 95,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/2-iv3igp.jpg"
+          "img": "images/uploads/photo-4t984i.jpg"
         },
         {
           "id": "i2x8epv",
@@ -1689,8 +1688,7 @@
           },
           "price": 75,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-6wcyex.jpg"
+          "hidden": false
         }
       ]
     },
