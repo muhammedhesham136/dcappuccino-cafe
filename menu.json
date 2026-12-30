@@ -1056,10 +1056,10 @@
             "desc": ""
           },
           "ar": {
-            "name": "كافيه لاتيه",
+            "name": "كافيه لاتيه  L",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false
         },
@@ -1117,7 +1117,7 @@
             "name": "موكا L",
             "desc": ""
           },
-          "price": null,
+          "price": 90,
           "fav": false,
           "hidden": false
         },
@@ -1131,7 +1131,7 @@
             "name": "موكا S",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false
         },
@@ -1209,6 +1209,20 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/fc733284-f32a-49fe-aea8-5833b1-jpf974.jpg"
+        },
+        {
+          "id": "ib2g85g",
+          "en": {
+            "name": "New item",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كافيه لاتيه  S",
+            "desc": ""
+          },
+          "price": 70,
+          "fav": false,
+          "hidden": false
         }
       ]
     },
