@@ -270,7 +270,8 @@
           },
           "price": 275,
           "fav": true,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/561b5ac2-8be7-4de9-b5bd-cc07ac-wy9bzg.jpg"
         },
         {
           "id": "i11",
@@ -284,7 +285,8 @@
           },
           "price": 285,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/dc7b4f5d-0468-40ee-abb8-e8ae46-kmdx04.jpg"
         },
         {
           "id": "i12",
@@ -398,7 +400,7 @@
             "desc": "Chicken Breast + Smoked Turkey + Smoked Beef + Cheddar Cheese + Mozzarella"
           },
           "ar": {
-            "name": "كوردن بلو ( فرايد أو جريل )",
+            "name": "كوردن بلو",
             "desc": "- صدور دجاج + تركي مدخن + لحم مدخن + جبنة شيدر + موزاريلا\n"
           },
           "price": 245,
@@ -844,7 +846,7 @@
             "name": "قهوة الأفوجاتو",
             "desc": ""
           },
-          "price": 90,
+          "price": null,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-cuh78m.jpg"
@@ -879,23 +881,9 @@
           "img": "images/uploads/photo-fm3bkt.jpg"
         },
         {
-          "id": "ib8cwe5",
-          "en": {
-            "name": "Cappuccino L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كابتشينو  (L)",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false
-        },
-        {
           "id": "i24",
           "en": {
-            "name": "Cappuccino S",
+            "name": "Cappuccino",
             "desc": "The one we're named after"
           },
           "ar": {
@@ -906,6 +894,20 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-mjg0yp.jpg"
+        },
+        {
+          "id": "ib8cwe5",
+          "en": {
+            "name": "Cappuccino",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو  (L)",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false
         },
         {
           "id": "innzfgv",
@@ -953,7 +955,7 @@
         {
           "id": "ii40amm",
           "en": {
-            "name": "Americano Coffee L",
+            "name": "Americano Coffee",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -967,7 +969,7 @@
         {
           "id": "i5vdol4",
           "en": {
-            "name": "Americano Coffee S",
+            "name": "Americano Coffee",
             "desc": "Americano Coffee + Hot Water"
           },
           "ar": {
@@ -996,7 +998,7 @@
         {
           "id": "i9ake40",
           "en": {
-            "name": "Coffee Con Pana",
+            "name": "Coffee Americano",
             "desc": ""
           },
           "ar": {
@@ -1055,21 +1057,21 @@
         {
           "id": "iehflim",
           "en": {
-            "name": "Caffè Latte L",
+            "name": "Caffè Latte",
             "desc": ""
           },
           "ar": {
             "name": "كافيه لاتيه",
             "desc": ""
           },
-          "price": 80,
+          "price": null,
           "fav": false,
           "hidden": false
         },
         {
           "id": "ibq8i6e",
           "en": {
-            "name": "Turkish Coffee L",
+            "name": "Turkish Coffee",
             "desc": ""
           },
           "ar": {
@@ -1083,7 +1085,7 @@
         {
           "id": "in7qain",
           "en": {
-            "name": "Turkish Coffee S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
@@ -1111,7 +1113,7 @@
         {
           "id": "iq9pt9f",
           "en": {
-            "name": "Mocha L",
+            "name": "Mocha",
             "desc": ""
           },
           "ar": {
@@ -1125,7 +1127,7 @@
         {
           "id": "ipi9pub",
           "en": {
-            "name": "Mocha S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
@@ -1139,7 +1141,7 @@
         {
           "id": "ixp5r9o",
           "en": {
-            "name": "Caramel Macchiato L",
+            "name": "Caramel Macchiato",
             "desc": ""
           },
           "ar": {
@@ -1154,7 +1156,7 @@
         {
           "id": "imp8oeu",
           "en": {
-            "name": "Caramel Macchiato S",
+            "name": "New item",
             "desc": ""
           },
           "ar": {
