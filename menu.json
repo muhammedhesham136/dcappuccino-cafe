@@ -1645,7 +1645,8 @@
           },
           "price": 115,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-38adat.jpg"
         },
         {
           "id": "i2gjtlr",
@@ -1674,7 +1675,8 @@
           },
           "price": 210,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/whatsapp-image-2026-12-30-at-1-hw4gyp.jpg"
         },
         {
           "id": "iupntmc",
@@ -1688,7 +1690,8 @@
           },
           "price": 75,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/photo-b3uhrv.jpg"
         }
       ]
     },
