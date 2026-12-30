@@ -2027,7 +2027,7 @@
             "name": "نكهات الآيس كريم",
             "desc": "اختيارك من النكهات اللذيذة: شوكليت، فانيليا، كراميل، فراولة، مانجو."
           },
-          "price": null,
+          "price": 30,
           "fav": false,
           "hidden": false
         }
@@ -2154,7 +2154,7 @@
             "name": "إليكتريك ليمون",
             "desc": "سويت آند ساور + سيرب بلو كراسو + شرائح ليمون + صودا"
           },
-          "price": null,
+          "price": 105,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-ifkk02.jpg"
@@ -2305,7 +2305,7 @@
             "name": "عصير كيوي",
             "desc": ""
           },
-          "price": null,
+          "price": 120,
           "fav": false,
           "hidden": false
         },
@@ -2319,7 +2319,7 @@
             "name": "عصير بطيخ",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false
         },
@@ -2671,7 +2671,7 @@
             "name": "سحلب سادة",
             "desc": ""
           },
-          "price": null,
+          "price": 80,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-zmikko.jpg"
@@ -2686,7 +2686,7 @@
             "name": "سحلب فواكه",
             "desc": ""
           },
-          "price": null,
+          "price": 95,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-gznn8u.jpg"
