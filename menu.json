@@ -892,7 +892,7 @@
             "desc": "The one we're named after"
           },
           "ar": {
-            "name": "كابتشينو (M)",
+            "name": "كابتشينو S",
             "desc": "اللي اتسمينا على اسمه"
           },
           "price": 72,
@@ -907,7 +907,7 @@
             "desc": ""
           },
           "ar": {
-            "name": "كابتشينو  (L)",
+            "name": "كابتشينو L",
             "desc": ""
           },
           "price": 85,
@@ -1020,21 +1020,6 @@
           "img": "images/uploads/photo-wa63de.jpg"
         },
         {
-          "id": "i1m5ssz",
-          "en": {
-            "name": "Turkish Coffee",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة تركي",
-            "desc": ""
-          },
-          "price": 45,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-l9kssc.jpg"
-        },
-        {
           "id": "ifjvdat",
           "en": {
             "name": "French Coffee",
@@ -1103,7 +1088,7 @@
             "name": "قهوة تركي S",
             "desc": ""
           },
-          "price": null,
+          "price": 45,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-3590nu.jpg"
