@@ -823,7 +823,7 @@
             "name": "قهوة نوتيلا ",
             "desc": ""
           },
-          "price": 80,
+          "price": 90,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/324b7ada-a361-4790-8c60-1bb6f3-2mkwz8.jpg"
@@ -853,7 +853,7 @@
             "name": "قهوة الأفوجاتو",
             "desc": ""
           },
-          "price": null,
+          "price": 90,
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-cuh78m.jpg"
