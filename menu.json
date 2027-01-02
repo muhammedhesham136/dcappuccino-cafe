@@ -6,12 +6,82 @@
   },
   "categories": [
     {
+      "key": "breakfast",
+      "name": {
+        "en": "Breakfast",
+        "ar": "الفطار"
+      },
+      "img": "images/breakfast.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "en": {
+            "name": "Oriental Breakfast",
+            "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
+          },
+          "ar": {
+            "name": "فطار شرقي ",
+            "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
+          },
+          "price": 110,
+          "fav": true,
+          "hidden": false,
+          "img": "images/uploads/eccce467-741b-4b7a-937e-e8440a-c0oxa0.jpg"
+        },
+        {
+          "id": "i2",
+          "en": {
+            "name": "Breakfast",
+            "desc": "Omelette, feta cheese, potatoes, toast and tea"
+          },
+          "ar": {
+            "name": "فطار بريك فاست",
+            "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ukad6b.jpg"
+        },
+        {
+          "id": "i3",
+          "en": {
+            "name": "Classic Omelette",
+            "desc": "Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"
+          },
+          "ar": {
+            "name": "أومليت كلاسيك",
+            "desc": "أومليت بيبروني، بطاطس حارة، توست، سلطة وكوكتيل صوص"
+          },
+          "price": 105,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ik18qf.jpg"
+        },
+        {
+          "id": "i4",
+          "en": {
+            "name": "Club Sandwich",
+            "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
+          },
+          "ar": {
+            "name": "كلوب ساندوتش",
+            "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
+          },
+          "price": 110,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-gp6erw.jpg"
+        }
+      ]
+    },
+    {
       "key": "pasta",
       "name": {
         "en": "Pasta",
         "ar": "باستا"
       },
-      "img": "images/uploads/photo-qi0xmz.jpg",
+      "img": "images/pasta.jpg",
       "items": [
         {
           "id": "i5",
@@ -177,76 +247,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-leso49.jpg"
-        }
-      ]
-    },
-    {
-      "key": "breakfast",
-      "name": {
-        "en": "Breakfast",
-        "ar": "الفطار"
-      },
-      "img": "images/breakfast.jpg",
-      "items": [
-        {
-          "id": "i1",
-          "en": {
-            "name": "Oriental Breakfast",
-            "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
-          },
-          "ar": {
-            "name": "فطار شرقي ",
-            "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
-          },
-          "price": 110,
-          "fav": true,
-          "hidden": false,
-          "img": "images/uploads/eccce467-741b-4b7a-937e-e8440a-c0oxa0.jpg"
-        },
-        {
-          "id": "i2",
-          "en": {
-            "name": "Breakfast",
-            "desc": "Omelette, feta cheese, potatoes, toast and tea"
-          },
-          "ar": {
-            "name": "فطار بريك فاست",
-            "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ukad6b.jpg"
-        },
-        {
-          "id": "i3",
-          "en": {
-            "name": "Classic Omelette",
-            "desc": "Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"
-          },
-          "ar": {
-            "name": "أومليت كلاسيك",
-            "desc": "أومليت بيبروني، بطاطس حارة، توست، سلطة وكوكتيل صوص"
-          },
-          "price": 105,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ik18qf.jpg"
-        },
-        {
-          "id": "i4",
-          "en": {
-            "name": "Club Sandwich",
-            "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
-          },
-          "ar": {
-            "name": "كلوب ساندوتش",
-            "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
-          },
-          "price": 110,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-gp6erw.jpg"
         }
       ]
     },
@@ -771,7 +771,7 @@
           "price": 110,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/c7ff5f75-b5ff-41a5-bd3c-97d1a1-oz26iu.jpg"
+          "img": "images/uploads/9048acd6-e13f-4555-9de4-0eee41-6j2t3a.jpg"
         },
         {
           "id": "ivy2y74",
@@ -811,7 +811,7 @@
           "price": 90,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/9796fcbd-d04c-4870-9e08-d27602-dwj9q4.jpg"
+          "img": "images/uploads/324b7ada-a361-4790-8c60-1bb6f3-2mkwz8.jpg"
         },
         {
           "id": "i25",
@@ -856,7 +856,7 @@
           "price": 60,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/e935aeb3-6a20-4ee6-b24f-801d4d-74c3f9.jpg"
+          "img": "images/uploads/44ea3922-1ef3-4480-8074-d60679-4kt6ig.jpg"
         },
         {
           "id": "i0j1vau",
@@ -871,7 +871,7 @@
           "price": 50,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/0e7cfd80-8cc4-49b6-9c70-21dfa4-sfsxym.jpg"
+          "img": "images/uploads/9d876ce5-f326-4232-8023-05c9ff-id9vwp.jpg"
         },
         {
           "id": "i24",
@@ -931,7 +931,7 @@
           "price": 53,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/f08d8274-eb2b-451f-a038-6a5256-0mphkd.jpg"
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-jqaxvs.jpg"
         },
         {
           "id": "i26",
@@ -945,8 +945,7 @@
           },
           "price": 80,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/624fd181-94cc-4a30-b066-f9a3c8-017t1w.jpg"
+          "hidden": false
         },
         {
           "id": "ii40amm",
@@ -1050,8 +1049,7 @@
           },
           "price": 80,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/71e2a739-9ada-4d6a-9448-bb60ff-m5cz38.jpg"
+          "hidden": false
         },
         {
           "id": "ibq8i6e",
@@ -1095,8 +1093,7 @@
           },
           "price": null,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/7d5642e6-210c-4bf9-bed2-a6b540-zyt0fj.jpg"
+          "hidden": false
         },
         {
           "id": "iq9pt9f",
@@ -1110,8 +1107,7 @@
           },
           "price": 90,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/4e1464fc-b226-4012-8d6f-9402be-np01ht.jpg"
+          "hidden": false
         },
         {
           "id": "ipi9pub",
@@ -1125,8 +1121,7 @@
           },
           "price": 80,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/97eede71-74a5-4ab1-a2f4-dcf4aa-poa41c.jpg"
+          "hidden": false
         },
         {
           "id": "ixp5r9o",
@@ -1156,7 +1151,7 @@
           "price": 80,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/977dcfc3-f2a0-4c43-8377-f946db-sb7nzl.jpg"
+          "img": "images/uploads/photo-4gidwl.jpg"
         },
         {
           "id": "ilys8x8",
@@ -1215,7 +1210,8 @@
           },
           "price": 70,
           "fav": false,
-          "hidden": false
+          "hidden": false,
+          "img": "images/uploads/71e2a739-9ada-4d6a-9448-bb60ff-vtolux.jpg"
         }
       ]
     },
@@ -1269,8 +1265,7 @@
           },
           "price": 120,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/b1518185-87ce-493d-984e-e16a7f-bugq87.jpg"
+          "hidden": false
         },
         {
           "id": "i66fvda",
@@ -1489,7 +1484,7 @@
           "price": 140,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/7174f24f-757e-4b8f-9e7e-b9a57b-hubwkg.jpg"
+          "img": "images/uploads/photo-vcm027.jpg"
         },
         {
           "id": "ieuve38",
@@ -1504,7 +1499,7 @@
           "price": 135,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/4f14c608-659a-4774-b6f5-ae50a5-1u7s75.jpg"
+          "img": "images/uploads/photo-sdsup5.jpg"
         },
         {
           "id": "ik4ucgc",
@@ -1519,7 +1514,7 @@
           "price": 155,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/03fe3d54-36b4-4fa1-a6e9-941ba2-9qcwxw.jpg"
+          "img": "images/uploads/photo-873fj0.jpg"
         },
         {
           "id": "ii3rwas",
@@ -1534,7 +1529,7 @@
           "price": 120,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/1f902b90-fe90-4eb8-a878-412c26-9s9vj0.jpg"
+          "img": "images/uploads/photo-8jiugp.jpg"
         },
         {
           "id": "ia9hf0q",
@@ -1549,7 +1544,7 @@
           "price": 135,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/30aed30b-7a8e-41ec-9eaa-fca696-2a2ygx.jpg"
+          "img": "images/uploads/photo-nipyh2.jpg"
         },
         {
           "id": "ibf4zva",
@@ -1564,7 +1559,7 @@
           "price": 140,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/e260431a-4b8f-4662-a178-58688b-sixwtg.jpg"
+          "img": "images/uploads/photo-68s5mm.jpg"
         },
         {
           "id": "iqfzac7",
@@ -1579,7 +1574,7 @@
           "price": 145,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/f570826f-db01-4ade-8034-5df994-6s4qfc.jpg"
+          "img": "images/uploads/photo-54d85s.jpg"
         },
         {
           "id": "iwl8y4k",
@@ -1594,7 +1589,7 @@
           "price": 125,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/2411f5d8-9e6f-48c3-9975-928a3c-ysgrzw.jpg"
+          "img": "images/uploads/photo-0gl0yx.jpg"
         },
         {
           "id": "i892ulp",
@@ -1609,7 +1604,7 @@
           "price": 130,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/050dbb23-85dd-410b-bb8a-69b1b9-x196zf.jpg"
+          "img": "images/uploads/photo-xwvl6s.jpg"
         },
         {
           "id": "ih9y5kw",
@@ -1624,7 +1619,7 @@
           "price": 135,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/8d666d9d-c7b2-43ca-b900-8413ed-3y5ce1.jpg"
+          "img": "images/uploads/photo-e4c3yb.jpg"
         }
       ]
     },
@@ -1938,8 +1933,7 @@
           },
           "price": 155,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/d8400b7d-86bc-4927-ad72-8a2195-jr50ab.jpg"
+          "hidden": false
         },
         {
           "id": "ih0yokw",
@@ -2051,10 +2045,10 @@
             "name": "نكهات الآيس كريم",
             "desc": "اختيارك من النكهات اللذيذة: شوكليت، فانيليا، كراميل، فراولة، مانجو."
           },
-          "price": null,
+          "price": 30,
           "fav": false,
           "hidden": false,
-          "img": "images/uploads/whatsapp-image-2026-12-30-at-1-jyqts0.jpg"
+          "img": "images/uploads/b2364432-d753-4b51-989e-4cc3b9-j74ecc.jpg"
         }
       ]
     },
@@ -2223,8 +2217,7 @@
           },
           "price": 40,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/98e77c8d-e121-4294-956e-d16b53-f28h6e.jpg"
+          "hidden": false
         },
         {
           "id": "ibr5sxj",
@@ -2238,8 +2231,7 @@
           },
           "price": 68,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/9343bc51-d7c0-4169-ad07-4033a6-9getqw.jpg"
+          "hidden": false
         },
         {
           "id": "ibuf65r",
@@ -2253,8 +2245,7 @@
           },
           "price": 9,
           "fav": false,
-          "hidden": false,
-          "img": "images/uploads/e5e891f0-e986-4122-a412-f6de53-e7h4xl.jpg"
+          "hidden": false
         }
       ]
     },
