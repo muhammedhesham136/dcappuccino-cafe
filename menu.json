@@ -1744,6 +1744,346 @@
       ]
     },
     {
+      "key": "coe62d6",
+      "name": {
+        "en": "Pizza",
+        "ar": "البيتزا"
+      },
+      "img": "images/uploads/photo-r54vpy.jpg",
+      "items": [
+        {
+          "id": "i5wxb89",
+          "en": {
+            "name": "Chicken Ranch R",
+            "desc": "Chicken Strips + Bell Peppers + Mozzarella + Ranch Sauce + Pizza Sauce"
+          },
+          "ar": {
+            "name": "تشيكن رانش R",
+            "desc": "ستربس + فلفل ألوان + موزاريلا + صوص رانش + صوص بيتزا"
+          },
+          "price": 190,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-3o7dzi.jpg"
+        },
+        {
+          "id": "ibo5mu5",
+          "en": {
+            "name": "Four Cheese R",
+            "desc": "Mozzarella + Cheddar + Roquefort + Roumy Cheese + Pizza Sauce"
+          },
+          "ar": {
+            "name": "فور تشيز R",
+            "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
+          },
+          "price": 185,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ylj4r6.jpg"
+        },
+        {
+          "id": "i433g62",
+          "en": {
+            "name": "Turkey Pizza R",
+            "desc": "Smoked Roumy Cheese + Smoked Beef + Olives + Bell Peppers + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "تركي بيتزا R",
+            "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
+          },
+          "price": 190,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-l4ayw4.jpg"
+        },
+        {
+          "id": "i4ziee4",
+          "en": {
+            "name": "Mushroom R",
+            "desc": "Bell Peppers + Mushrooms + Olives + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "مشروم R",
+            "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
+          },
+          "price": 170,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-wubhc7.jpg"
+        },
+        {
+          "id": "iq4ief6",
+          "en": {
+            "name": "Chicken BBQ R",
+            "desc": "Chicken + Bell Peppers + Mozzarella + BBQ Sauce + Olives + Pizza Sauce"
+          },
+          "ar": {
+            "name": "تشكن باربكيو R",
+            "desc": " فراخ جريل + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
+          },
+          "price": 195,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-obvng8.jpg"
+        },
+        {
+          "id": "ilcwlto",
+          "en": {
+            "name": "Sausage R",
+            "desc": "Sausage + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "سجق R",
+            "desc": "سجق بلدي + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
+          },
+          "price": 195,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-55og4y.jpg"
+        },
+        {
+          "id": "im4ajk8",
+          "en": {
+            "name": "Super Supreme R",
+            "desc": "Minced Meat + Hot Dogs + Sausage + Mozzarella + Bell Peppers + Olives + Pizza Sauce"
+          },
+          "ar": {
+            "name": "سوبر سوبرم R ",
+            "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
+          },
+          "price": 210,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-8gcqb4.jpg"
+        },
+        {
+          "id": "itkzr7d",
+          "en": {
+            "name": "Mexican Pizza R",
+            "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "مكسيكان هوت دوج R",
+            "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
+          },
+          "price": 180,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-aq2agb.jpg"
+        },
+        {
+          "id": "i20yavl",
+          "en": {
+            "name": "Pepperoni R",
+            "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "بيبروني R ",
+            "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
+          },
+          "price": 180,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-gv1cz5.jpg"
+        },
+        {
+          "id": "i3r4if0",
+          "en": {
+            "name": "Margherita R",
+            "desc": " Mozzarella Cheese + Pizza Sauce"
+          },
+          "ar": {
+            "name": "مارجريتا R",
+            "desc": " جبنة موزاريلا + صوص بيتزا"
+          },
+          "price": 145,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-3r2m8k.jpg"
+        },
+        {
+          "id": "ir0vxpc",
+          "en": {
+            "name": "Tuna R",
+            "desc": " Tuna + Bell Peppers + Olives + Onions + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "تونة R",
+            "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
+          },
+          "price": 190,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-vr52o6.jpg"
+        },
+        {
+          "id": "i5281oq",
+          "en": {
+            "name": "Seafood R",
+            "desc": " Seafood + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
+          },
+          "ar": {
+            "name": "سي فود R",
+            "desc": " سي فود + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
+          },
+          "price": 265,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-tq31ob.jpg"
+        },
+        {
+          "id": "i7osq9x",
+          "en": {
+            "name": "Chicken Ranch S",
+            "desc": ""
+          },
+          "ar": {
+            "name": " تشكن رانش S",
+            "desc": "ستربس + فلفل ألوان + موزاريلا + صوص رانش + صوص بيتزا"
+          },
+          "price": 140,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-vcm027.jpg"
+        },
+        {
+          "id": "ieuve38",
+          "en": {
+            "name": "Four Cheese S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "فورتشيز S",
+            "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
+          },
+          "price": 135,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-sdsup5.jpg"
+        },
+        {
+          "id": "ik4ucgc",
+          "en": {
+            "name": "Turkey Pizza S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تركي بيتزا S",
+            "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
+          },
+          "price": 155,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-873fj0.jpg"
+        },
+        {
+          "id": "ii3rwas",
+          "en": {
+            "name": "Mushroom S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مشروم S",
+            "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
+          },
+          "price": 120,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-8jiugp.jpg"
+        },
+        {
+          "id": "ia9hf0q",
+          "en": {
+            "name": "Chicken BBQ S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشكن باربكيو S",
+            "desc": " فراخ جريل + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
+          },
+          "price": 135,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-nipyh2.jpg"
+        },
+        {
+          "id": "ibf4zva",
+          "en": {
+            "name": "Sausage S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سجق S",
+            "desc": "سجق بلدي + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
+          },
+          "price": 140,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-68s5mm.jpg"
+        },
+        {
+          "id": "iqfzac7",
+          "en": {
+            "name": "Super Supreme S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سوبر سوبرم S",
+            "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
+          },
+          "price": 145,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-54d85s.jpg"
+        },
+        {
+          "id": "iwl8y4k",
+          "en": {
+            "name": "Mexican Pizza S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مكسيكان هوت دوج S",
+            "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
+          },
+          "price": 125,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-0gl0yx.jpg"
+        },
+        {
+          "id": "i892ulp",
+          "en": {
+            "name": "Pepperoni S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "بيبروني S",
+            "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
+          },
+          "price": 130,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-xwvl6s.jpg"
+        },
+        {
+          "id": "ih9y5kw",
+          "en": {
+            "name": "Tuna S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تونة S",
+            "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
+          },
+          "price": 135,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-e4c3yb.jpg"
+        }
+      ]
+    },
+    {
       "key": "pasta",
       "name": {
         "en": "Pasta",
@@ -2235,346 +2575,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-3joh5j.jpg"
-        }
-      ]
-    },
-    {
-      "key": "coe62d6",
-      "name": {
-        "en": "Pizza",
-        "ar": "البيتزا"
-      },
-      "img": "images/uploads/photo-r54vpy.jpg",
-      "items": [
-        {
-          "id": "i5wxb89",
-          "en": {
-            "name": "Chicken Ranch R",
-            "desc": "Chicken Strips + Bell Peppers + Mozzarella + Ranch Sauce + Pizza Sauce"
-          },
-          "ar": {
-            "name": "تشيكن رانش R",
-            "desc": "ستربس + فلفل ألوان + موزاريلا + صوص رانش + صوص بيتزا"
-          },
-          "price": 190,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-3o7dzi.jpg"
-        },
-        {
-          "id": "ibo5mu5",
-          "en": {
-            "name": "Four Cheese R",
-            "desc": "Mozzarella + Cheddar + Roquefort + Roumy Cheese + Pizza Sauce"
-          },
-          "ar": {
-            "name": "فور تشيز R",
-            "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
-          },
-          "price": 185,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ylj4r6.jpg"
-        },
-        {
-          "id": "i433g62",
-          "en": {
-            "name": "Turkey Pizza R",
-            "desc": "Smoked Roumy Cheese + Smoked Beef + Olives + Bell Peppers + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "تركي بيتزا R",
-            "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
-          },
-          "price": 190,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-l4ayw4.jpg"
-        },
-        {
-          "id": "i4ziee4",
-          "en": {
-            "name": "Mushroom R",
-            "desc": "Bell Peppers + Mushrooms + Olives + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "مشروم R",
-            "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
-          },
-          "price": 170,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-wubhc7.jpg"
-        },
-        {
-          "id": "iq4ief6",
-          "en": {
-            "name": "Chicken BBQ R",
-            "desc": "Chicken + Bell Peppers + Mozzarella + BBQ Sauce + Olives + Pizza Sauce"
-          },
-          "ar": {
-            "name": "تشكن باربكيو R",
-            "desc": " فراخ جريل + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
-          },
-          "price": 195,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-obvng8.jpg"
-        },
-        {
-          "id": "ilcwlto",
-          "en": {
-            "name": "Sausage R",
-            "desc": "Sausage + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "سجق R",
-            "desc": "سجق بلدي + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
-          },
-          "price": 195,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-55og4y.jpg"
-        },
-        {
-          "id": "im4ajk8",
-          "en": {
-            "name": "Super Supreme R",
-            "desc": "Minced Meat + Hot Dogs + Sausage + Mozzarella + Bell Peppers + Olives + Pizza Sauce"
-          },
-          "ar": {
-            "name": "سوبر سوبرم R ",
-            "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
-          },
-          "price": 210,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-8gcqb4.jpg"
-        },
-        {
-          "id": "itkzr7d",
-          "en": {
-            "name": "Mexican Pizza R",
-            "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "مكسيكان هوت دوج R",
-            "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
-          },
-          "price": 180,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-aq2agb.jpg"
-        },
-        {
-          "id": "i20yavl",
-          "en": {
-            "name": "Pepperoni R",
-            "desc": " Pepperoni + Cheddar Cheese + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "بيبروني R ",
-            "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
-          },
-          "price": 180,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-gv1cz5.jpg"
-        },
-        {
-          "id": "i3r4if0",
-          "en": {
-            "name": "Margherita R",
-            "desc": " Mozzarella Cheese + Pizza Sauce"
-          },
-          "ar": {
-            "name": "مارجريتا R",
-            "desc": " جبنة موزاريلا + صوص بيتزا"
-          },
-          "price": 145,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-3r2m8k.jpg"
-        },
-        {
-          "id": "ir0vxpc",
-          "en": {
-            "name": "Tuna R",
-            "desc": " Tuna + Bell Peppers + Olives + Onions + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "تونة R",
-            "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
-          },
-          "price": 190,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-vr52o6.jpg"
-        },
-        {
-          "id": "i5281oq",
-          "en": {
-            "name": "Seafood R",
-            "desc": " Seafood + Bell Peppers + Olives + Mozzarella + Pizza Sauce"
-          },
-          "ar": {
-            "name": "سي فود R",
-            "desc": " سي فود + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
-          },
-          "price": 265,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-tq31ob.jpg"
-        },
-        {
-          "id": "i7osq9x",
-          "en": {
-            "name": "Chicken Ranch S",
-            "desc": ""
-          },
-          "ar": {
-            "name": " تشكن رانش S",
-            "desc": "ستربس + فلفل ألوان + موزاريلا + صوص رانش + صوص بيتزا"
-          },
-          "price": 140,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-vcm027.jpg"
-        },
-        {
-          "id": "ieuve38",
-          "en": {
-            "name": "Four Cheese S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "فورتشيز S",
-            "desc": "موزاريلا + شيدر + ريكفورد + رومي + صوص بيتزا"
-          },
-          "price": 135,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-sdsup5.jpg"
-        },
-        {
-          "id": "ik4ucgc",
-          "en": {
-            "name": "Turkey Pizza S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تركي بيتزا S",
-            "desc": "رومي مدخن + لحم مدخن + زيتون + فلفل ألوان + موزاريلا + صوص بيتزا"
-          },
-          "price": 155,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-873fj0.jpg"
-        },
-        {
-          "id": "ii3rwas",
-          "en": {
-            "name": "Mushroom S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "مشروم S",
-            "desc": "فلفل ألوان + مشروم + زيتون + موزاريلا + صوص بيتزا"
-          },
-          "price": 120,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-8jiugp.jpg"
-        },
-        {
-          "id": "ia9hf0q",
-          "en": {
-            "name": "Chicken BBQ S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشكن باربكيو S",
-            "desc": " فراخ جريل + فلفل ألوان + موزاريلا + باربكيو + زيتون + صوص بيتزا"
-          },
-          "price": 135,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-nipyh2.jpg"
-        },
-        {
-          "id": "ibf4zva",
-          "en": {
-            "name": "Sausage S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سجق S",
-            "desc": "سجق بلدي + فلفل ألوان + زيتون + موزاريلا + صوص بيتزا"
-          },
-          "price": 140,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-68s5mm.jpg"
-        },
-        {
-          "id": "iqfzac7",
-          "en": {
-            "name": "Super Supreme S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سوبر سوبرم S",
-            "desc": " لحم مفروم + هوت دوج + سجق + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
-          },
-          "price": 145,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-54d85s.jpg"
-        },
-        {
-          "id": "iwl8y4k",
-          "en": {
-            "name": "Mexican Pizza S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "مكسيكان هوت دوج S",
-            "desc": " هوت دوج + موزاريلا + فلفل ألوان + زيتون + صوص بيتزا"
-          },
-          "price": 125,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-0gl0yx.jpg"
-        },
-        {
-          "id": "i892ulp",
-          "en": {
-            "name": "Pepperoni S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "بيبروني S",
-            "desc": "بيبروني + شيدر + جبنة موزاريلا + صوص بيتزا"
-          },
-          "price": 130,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-xwvl6s.jpg"
-        },
-        {
-          "id": "ih9y5kw",
-          "en": {
-            "name": "Tuna S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تونة S",
-            "desc": " تونة + فلفل ألوان + زيتون + بصل + موزاريلا + صوص بيتزا"
-          },
-          "price": 135,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-e4c3yb.jpg"
         }
       ]
     },
