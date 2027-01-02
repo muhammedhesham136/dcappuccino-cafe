@@ -1220,6 +1220,226 @@
       ]
     },
     {
+      "key": "desserts",
+      "name": {
+        "en": "Desserts",
+        "ar": "حلويات"
+      },
+      "img": "images/brownie.jpg",
+      "items": [
+        {
+          "id": "iycoucw",
+          "en": {
+            "name": "Cheese Madness Caramel",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز مادنيس كراميل",
+            "desc": ""
+          },
+          "price": 175,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/59f9eb69-e12d-4a7f-a94a-e2284c-8fu67h.jpg"
+        },
+        {
+          "id": "ith8lsm",
+          "en": {
+            "name": "Cheese Madness Chocolate",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز مادنيس شوكليت",
+            "desc": ""
+          },
+          "price": 175,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/whatsapp-image-2026-12-29-at-2-kx8nhg.jpg"
+        },
+        {
+          "id": "i6opsi1",
+          "en": {
+            "name": "Cheese Madness Raspberry",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز مادنيس توت",
+            "desc": ""
+          },
+          "price": 175,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ufm35z.jpg"
+        },
+        {
+          "id": "i3o3qmj",
+          "en": {
+            "name": "Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك",
+            "desc": ""
+          },
+          "price": 75,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-8gn6xy.jpg"
+        },
+        {
+          "id": "iyyc346",
+          "en": {
+            "name": "Caramel Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك كراميل",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ib0pg8.jpg"
+        },
+        {
+          "id": "i8u84j8",
+          "en": {
+            "name": "Chocolate Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك شوكليت",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-513vxc.jpg"
+        },
+        {
+          "id": "iws7agx",
+          "en": {
+            "name": "Raspberry Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك توت",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-f3ga7g.jpg"
+        },
+        {
+          "id": "i1iclxx",
+          "en": {
+            "name": "Pistachio Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك بستاشيو",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ai0xu6.jpg"
+        },
+        {
+          "id": "il1cj1l",
+          "en": {
+            "name": "Lotus Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك لوتس",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/7e4a7940-22f5-4110-83d1-69e569-q4a8o5.jpg"
+        },
+        {
+          "id": "i12qou4",
+          "en": {
+            "name": "Strawberry Cheesecake",
+            "desc": ""
+          },
+          "ar": {
+            "name": "تشيز كيك فراولة",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/cb619bb1-af40-43f2-8f1d-0aae01-eedbh2.jpg"
+        },
+        {
+          "id": "icx05t0",
+          "en": {
+            "name": "Chocolate Vando",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مولتن كيك دارك",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/bd7b7b94-d3bd-43ac-b652-fe2fb8-uc5jks.jpg"
+        },
+        {
+          "id": "ijzmpg3",
+          "en": {
+            "name": "Vando Nutella",
+            "desc": ""
+          },
+          "ar": {
+            "name": "مولتن كيك نوتيلا",
+            "desc": ""
+          },
+          "price": 105,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-sjmxl6.jpg"
+        },
+        {
+          "id": "ipuivp6",
+          "en": {
+            "name": "Fudge",
+            "desc": ""
+          },
+          "ar": {
+            "name": " فادج",
+            "desc": ""
+          },
+          "price": 110,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/9048acd6-e13f-4555-9de4-0eee41-6j2t3a.jpg"
+        },
+        {
+          "id": "ivy2y74",
+          "en": {
+            "name": "Waffle",
+            "desc": ""
+          },
+          "ar": {
+            "name": "وافل",
+            "desc": "موز + ايس كريم فانليا + صوص كارميل وشوكلت ونوتيلا"
+          },
+          "price": 120,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-lrq2n2.jpg"
+        }
+      ]
+    },
+    {
       "key": "breakfast",
       "name": {
         "en": "Breakfast",
@@ -1781,226 +2001,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-3joh5j.jpg"
-        }
-      ]
-    },
-    {
-      "key": "desserts",
-      "name": {
-        "en": "Desserts",
-        "ar": "حلويات"
-      },
-      "img": "images/brownie.jpg",
-      "items": [
-        {
-          "id": "iycoucw",
-          "en": {
-            "name": "Cheese Madness Caramel",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز مادنيس كراميل",
-            "desc": ""
-          },
-          "price": 175,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/59f9eb69-e12d-4a7f-a94a-e2284c-8fu67h.jpg"
-        },
-        {
-          "id": "ith8lsm",
-          "en": {
-            "name": "Cheese Madness Chocolate",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز مادنيس شوكليت",
-            "desc": ""
-          },
-          "price": 175,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/whatsapp-image-2026-12-29-at-2-kx8nhg.jpg"
-        },
-        {
-          "id": "i6opsi1",
-          "en": {
-            "name": "Cheese Madness Raspberry",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز مادنيس توت",
-            "desc": ""
-          },
-          "price": 175,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ufm35z.jpg"
-        },
-        {
-          "id": "i3o3qmj",
-          "en": {
-            "name": "Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك",
-            "desc": ""
-          },
-          "price": 75,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-8gn6xy.jpg"
-        },
-        {
-          "id": "iyyc346",
-          "en": {
-            "name": "Caramel Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك كراميل",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ib0pg8.jpg"
-        },
-        {
-          "id": "i8u84j8",
-          "en": {
-            "name": "Chocolate Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك شوكليت",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-513vxc.jpg"
-        },
-        {
-          "id": "iws7agx",
-          "en": {
-            "name": "Raspberry Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك توت",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-f3ga7g.jpg"
-        },
-        {
-          "id": "i1iclxx",
-          "en": {
-            "name": "Pistachio Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك بستاشيو",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ai0xu6.jpg"
-        },
-        {
-          "id": "il1cj1l",
-          "en": {
-            "name": "Lotus Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك لوتس",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/7e4a7940-22f5-4110-83d1-69e569-q4a8o5.jpg"
-        },
-        {
-          "id": "i12qou4",
-          "en": {
-            "name": "Strawberry Cheesecake",
-            "desc": ""
-          },
-          "ar": {
-            "name": "تشيز كيك فراولة",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/cb619bb1-af40-43f2-8f1d-0aae01-eedbh2.jpg"
-        },
-        {
-          "id": "icx05t0",
-          "en": {
-            "name": "Chocolate Vando",
-            "desc": ""
-          },
-          "ar": {
-            "name": "مولتن كيك دارك",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/bd7b7b94-d3bd-43ac-b652-fe2fb8-uc5jks.jpg"
-        },
-        {
-          "id": "ijzmpg3",
-          "en": {
-            "name": "Vando Nutella",
-            "desc": ""
-          },
-          "ar": {
-            "name": "مولتن كيك نوتيلا",
-            "desc": ""
-          },
-          "price": 105,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-sjmxl6.jpg"
-        },
-        {
-          "id": "ipuivp6",
-          "en": {
-            "name": "Fudge",
-            "desc": ""
-          },
-          "ar": {
-            "name": " فادج",
-            "desc": ""
-          },
-          "price": 110,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/9048acd6-e13f-4555-9de4-0eee41-6j2t3a.jpg"
-        },
-        {
-          "id": "ivy2y74",
-          "en": {
-            "name": "Waffle",
-            "desc": ""
-          },
-          "ar": {
-            "name": "وافل",
-            "desc": "موز + ايس كريم فانليا + صوص كارميل وشوكلت ونوتيلا"
-          },
-          "price": 120,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-lrq2n2.jpg"
         }
       ]
     },
