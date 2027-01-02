@@ -723,6 +723,91 @@
       ]
     },
     {
+      "key": "cr5bv4c",
+      "name": {
+        "en": "Smoothies",
+        "ar": "سموزي"
+      },
+      "img": "images/uploads/photo-s5us00.jpg",
+      "items": [
+        {
+          "id": "it5zjd8",
+          "en": {
+            "name": " Watermelon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي بطيخ",
+            "desc": ""
+          },
+          "price": 95,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-jyt0zx.jpg"
+        },
+        {
+          "id": "i6v6ew6",
+          "en": {
+            "name": " Mango Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي مانجو",
+            "desc": ""
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-i9c4qx.jpg"
+        },
+        {
+          "id": "iivfssi",
+          "en": {
+            "name": "Lemon Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ليمون",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-h4epm3.jpg"
+        },
+        {
+          "id": "iebzolf",
+          "en": {
+            "name": "Mix Berry Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي ميكس بيري",
+            "desc": ""
+          },
+          "price": 105,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/24baafc7-03bc-4441-9850-1a38a0-mjcrrs.jpg"
+        },
+        {
+          "id": "ixs2ugt",
+          "en": {
+            "name": "Strawberry Smoothie",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سموزي فراولة",
+            "desc": ""
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-gvisb9.jpg"
+        }
+      ]
+    },
+    {
       "key": "breakfast",
       "name": {
         "en": "Breakfast",
@@ -2630,91 +2715,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-6dpmaw.jpg"
-        }
-      ]
-    },
-    {
-      "key": "cr5bv4c",
-      "name": {
-        "en": "Smoothies",
-        "ar": "سموزي"
-      },
-      "img": "images/uploads/photo-s5us00.jpg",
-      "items": [
-        {
-          "id": "it5zjd8",
-          "en": {
-            "name": " Watermelon Smoothie",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سموزي بطيخ",
-            "desc": ""
-          },
-          "price": 95,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-jyt0zx.jpg"
-        },
-        {
-          "id": "i6v6ew6",
-          "en": {
-            "name": " Mango Smoothie",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سموزي مانجو",
-            "desc": ""
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-i9c4qx.jpg"
-        },
-        {
-          "id": "iivfssi",
-          "en": {
-            "name": "Lemon Smoothie",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سموزي ليمون",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-h4epm3.jpg"
-        },
-        {
-          "id": "iebzolf",
-          "en": {
-            "name": "Mix Berry Smoothie",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سموزي ميكس بيري",
-            "desc": ""
-          },
-          "price": 105,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/24baafc7-03bc-4441-9850-1a38a0-mjcrrs.jpg"
-        },
-        {
-          "id": "ixs2ugt",
-          "en": {
-            "name": "Strawberry Smoothie",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سموزي فراولة",
-            "desc": ""
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-gvisb9.jpg"
         }
       ]
     },
