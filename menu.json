@@ -6,82 +6,12 @@
   },
   "categories": [
     {
-      "key": "breakfast",
-      "name": {
-        "en": "Breakfast",
-        "ar": "الفطار"
-      },
-      "img": "images/breakfast.jpg",
-      "items": [
-        {
-          "id": "i1",
-          "en": {
-            "name": "Oriental Breakfast",
-            "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
-          },
-          "ar": {
-            "name": "فطار شرقي ",
-            "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
-          },
-          "price": 110,
-          "fav": true,
-          "hidden": false,
-          "img": "images/uploads/eccce467-741b-4b7a-937e-e8440a-c0oxa0.jpg"
-        },
-        {
-          "id": "i2",
-          "en": {
-            "name": "Breakfast",
-            "desc": "Omelette, feta cheese, potatoes, toast and tea"
-          },
-          "ar": {
-            "name": "فطار بريك فاست",
-            "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ukad6b.jpg"
-        },
-        {
-          "id": "i3",
-          "en": {
-            "name": "Classic Omelette",
-            "desc": "Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"
-          },
-          "ar": {
-            "name": "أومليت كلاسيك",
-            "desc": "أومليت بيبروني، بطاطس حارة، توست، سلطة وكوكتيل صوص"
-          },
-          "price": 105,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-ik18qf.jpg"
-        },
-        {
-          "id": "i4",
-          "en": {
-            "name": "Club Sandwich",
-            "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
-          },
-          "ar": {
-            "name": "كلوب ساندوتش",
-            "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
-          },
-          "price": 110,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-gp6erw.jpg"
-        }
-      ]
-    },
-    {
       "key": "pasta",
       "name": {
         "en": "Pasta",
         "ar": "باستا"
       },
-      "img": "images/pasta.jpg",
+      "img": "images/uploads/8ac2f01074e27a63ec47a7008211bb-8id856.jpg",
       "items": [
         {
           "id": "i5",
@@ -247,6 +177,76 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-leso49.jpg"
+        }
+      ]
+    },
+    {
+      "key": "breakfast",
+      "name": {
+        "en": "Breakfast",
+        "ar": "الفطار"
+      },
+      "img": "images/breakfast.jpg",
+      "items": [
+        {
+          "id": "i1",
+          "en": {
+            "name": "Oriental Breakfast",
+            "desc": "Foul, falafel, omelette, mozzarella mashed-potato tagine, feta salad, baladi bread"
+          },
+          "ar": {
+            "name": "فطار شرقي ",
+            "desc": "فول، طعمية، أومليت، طاجن بيوريه بالموتزاريلا، جبنة فيتا بالخيار والطماطم، عيش بلدي"
+          },
+          "price": 110,
+          "fav": true,
+          "hidden": false,
+          "img": "images/uploads/eccce467-741b-4b7a-937e-e8440a-c0oxa0.jpg"
+        },
+        {
+          "id": "i2",
+          "en": {
+            "name": "Breakfast",
+            "desc": "Omelette, feta cheese, potatoes, toast and tea"
+          },
+          "ar": {
+            "name": "فطار بريك فاست",
+            "desc": "أومليت، جبنة فيتا، بطاطس، توست وشاي"
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ukad6b.jpg"
+        },
+        {
+          "id": "i3",
+          "en": {
+            "name": "Classic Omelette",
+            "desc": "Pepperoni omelette, spicy fries, toast, salad and cocktail sauce"
+          },
+          "ar": {
+            "name": "أومليت كلاسيك",
+            "desc": "أومليت بيبروني، بطاطس حارة، توست، سلطة وكوكتيل صوص"
+          },
+          "price": 105,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-ik18qf.jpg"
+        },
+        {
+          "id": "i4",
+          "en": {
+            "name": "Club Sandwich",
+            "desc": "Turkey, cheddar, pickles, mayo, fries and toast"
+          },
+          "ar": {
+            "name": "كلوب ساندوتش",
+            "desc": "تركي، شيدر، مخلل، مايونيز، بطاطس وتوست"
+          },
+          "price": 110,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-gp6erw.jpg"
         }
       ]
     },
