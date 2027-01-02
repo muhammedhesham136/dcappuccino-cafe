@@ -2259,6 +2259,106 @@
       ]
     },
     {
+      "key": "salads",
+      "name": {
+        "en": "Salads",
+        "ar": "سلطات"
+      },
+      "img": "images/salad.jpg",
+      "items": [
+        {
+          "id": "i15",
+          "en": {
+            "name": "Hawaii Salad",
+            "desc": "Apple, grilled chicken, sweet corn and coloured peppers"
+          },
+          "ar": {
+            "name": "سلطة هاواي",
+            "desc": "تفاح + فراخ جريل  + سويت كورن  + فلفل ألوان + كمبوت اناناس + صوص كوكتيل "
+          },
+          "price": 185,
+          "fav": true,
+          "hidden": false,
+          "img": "images/uploads/photo-ljlh62.jpg"
+        },
+        {
+          "id": "i16",
+          "en": {
+            "name": "Chicken Caesar Salad",
+            "desc": "Grilled chicken, turkey, caesar sauce and iceberg"
+          },
+          "ar": {
+            "name": "سلطة سيزر بالفراخ",
+            "desc": "فراخ جريل + رومي + كابوتشا  + زيتون + عيش كريتون + صوص سيزر "
+          },
+          "price": 145,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/8b97d2b8-27b2-41dd-b63c-8dce05-ptewag.jpg"
+        },
+        {
+          "id": "i17",
+          "en": {
+            "name": "D. Cappuccino Salad",
+            "desc": "Pasta, chicken, turkey, roast beef, corn and pesto"
+          },
+          "ar": {
+            "name": "سلطة دي كابتشينو",
+            "desc": "مكرونة فيوسيللي + فراخ جريل +  تركي مدخن + روزبيف + سويت كورن + شيدر + فلفل الوان + زيتون + صوص بيستو"
+          },
+          "price": 175,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/13e54fee-8e71-408e-a847-b8a4ed-vvwikl.jpg"
+        },
+        {
+          "id": "i18",
+          "en": {
+            "name": "Greek Salad",
+            "desc": "Cucumber, tomatoes, olives, peppers and olive oil"
+          },
+          "ar": {
+            "name": "سلطة يوناني",
+            "desc": "خيار +طماطم + زيتون + فلفل الوان + كابوتشا + جبنة فيتا + زيت زيتون"
+          },
+          "price": 125,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-bzdni3.jpg"
+        },
+        {
+          "id": "ia0pjvr",
+          "en": {
+            "name": "Buffalo Salad",
+            "desc": "Chicken Strips + Smoked Turkey + Roast Beef + Pepperoni + Buffalo Sauce + Lettuce + Nachos"
+          },
+          "ar": {
+            "name": "بافلو سالاد",
+            "desc": "فراخ استربس + تركي + روزبيف + بيبروني + صوص بافلو + كابوتشا + ناتشوس"
+          },
+          "price": 185,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-0f6wk4.jpg"
+        },
+        {
+          "id": "inwngnx",
+          "en": {
+            "name": "Rocca Salad",
+            "desc": "- Arugula + Mushrooms + Walnuts + Balsamic Sauce + Roquefort Cheese + Sweet Corn + Bell Peppers + Red Garlic Cloves + Cheddar Cheese"
+          },
+          "ar": {
+            "name": "روكا سالاد",
+            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فلفل ألوان + فصوص ثوم حمراء + شيدر"
+          },
+          "price": 155,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-3joh5j.jpg"
+        }
+      ]
+    },
+    {
       "key": "mains",
       "name": {
         "en": "Mains",
@@ -2475,106 +2575,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-br44n7.jpg"
-        }
-      ]
-    },
-    {
-      "key": "salads",
-      "name": {
-        "en": "Salads",
-        "ar": "سلطات"
-      },
-      "img": "images/salad.jpg",
-      "items": [
-        {
-          "id": "i15",
-          "en": {
-            "name": "Hawaii Salad",
-            "desc": "Apple, grilled chicken, sweet corn and coloured peppers"
-          },
-          "ar": {
-            "name": "سلطة هاواي",
-            "desc": "تفاح + فراخ جريل  + سويت كورن  + فلفل ألوان + كمبوت اناناس + صوص كوكتيل "
-          },
-          "price": 185,
-          "fav": true,
-          "hidden": false,
-          "img": "images/uploads/photo-ljlh62.jpg"
-        },
-        {
-          "id": "i16",
-          "en": {
-            "name": "Chicken Caesar Salad",
-            "desc": "Grilled chicken, turkey, caesar sauce and iceberg"
-          },
-          "ar": {
-            "name": "سلطة سيزر بالفراخ",
-            "desc": "فراخ جريل + رومي + كابوتشا  + زيتون + عيش كريتون + صوص سيزر "
-          },
-          "price": 145,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/8b97d2b8-27b2-41dd-b63c-8dce05-ptewag.jpg"
-        },
-        {
-          "id": "i17",
-          "en": {
-            "name": "D. Cappuccino Salad",
-            "desc": "Pasta, chicken, turkey, roast beef, corn and pesto"
-          },
-          "ar": {
-            "name": "سلطة دي كابتشينو",
-            "desc": "مكرونة فيوسيللي + فراخ جريل +  تركي مدخن + روزبيف + سويت كورن + شيدر + فلفل الوان + زيتون + صوص بيستو"
-          },
-          "price": 175,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/13e54fee-8e71-408e-a847-b8a4ed-vvwikl.jpg"
-        },
-        {
-          "id": "i18",
-          "en": {
-            "name": "Greek Salad",
-            "desc": "Cucumber, tomatoes, olives, peppers and olive oil"
-          },
-          "ar": {
-            "name": "سلطة يوناني",
-            "desc": "خيار +طماطم + زيتون + فلفل الوان + كابوتشا + جبنة فيتا + زيت زيتون"
-          },
-          "price": 125,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-bzdni3.jpg"
-        },
-        {
-          "id": "ia0pjvr",
-          "en": {
-            "name": "Buffalo Salad",
-            "desc": "Chicken Strips + Smoked Turkey + Roast Beef + Pepperoni + Buffalo Sauce + Lettuce + Nachos"
-          },
-          "ar": {
-            "name": "بافلو سالاد",
-            "desc": "فراخ استربس + تركي + روزبيف + بيبروني + صوص بافلو + كابوتشا + ناتشوس"
-          },
-          "price": 185,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-0f6wk4.jpg"
-        },
-        {
-          "id": "inwngnx",
-          "en": {
-            "name": "Rocca Salad",
-            "desc": "- Arugula + Mushrooms + Walnuts + Balsamic Sauce + Roquefort Cheese + Sweet Corn + Bell Peppers + Red Garlic Cloves + Cheddar Cheese"
-          },
-          "ar": {
-            "name": "روكا سالاد",
-            "desc": "جرجير + مشروم + عين جمل + صوص بلسميك + جبنة ريكفورد + سويت كورن + فلفل ألوان + فصوص ثوم حمراء + شيدر"
-          },
-          "price": 155,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-3joh5j.jpg"
         }
       ]
     },
