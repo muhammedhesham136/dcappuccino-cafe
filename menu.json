@@ -6,6 +6,431 @@
   },
   "categories": [
     {
+      "key": "coffee",
+      "name": {
+        "en": "Coffee",
+        "ar": "قهوة"
+      },
+      "img": "images/latte.jpg",
+      "items": [
+        {
+          "id": "i4c4yn9",
+          "en": {
+            "name": "Co ee with nutella ",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة نوتيلا ",
+            "desc": ""
+          },
+          "price": 90,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/324b7ada-a361-4790-8c60-1bb6f3-2mkwz8.jpg"
+        },
+        {
+          "id": "i25",
+          "en": {
+            "name": "Lotus Coffee",
+            "desc": "Espresso, milk and Lotus biscuit"
+          },
+          "ar": {
+            "name": "قهوة لوتس",
+            "desc": "إسبريسو، لبن وبسكوت لوتس"
+          },
+          "price": 95,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-8v0rhg.jpg"
+        },
+        {
+          "id": "ijxj40k",
+          "en": {
+            "name": "Avocado Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة الأفوجاتو",
+            "desc": ""
+          },
+          "price": 90,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-cuh78m.jpg"
+        },
+        {
+          "id": "ifle680",
+          "en": {
+            "name": "Espresso  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو L",
+            "desc": ""
+          },
+          "price": 60,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/44ea3922-1ef3-4480-8074-d60679-4kt6ig.jpg"
+        },
+        {
+          "id": "i0j1vau",
+          "en": {
+            "name": "Espresso  S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو S",
+            "desc": ""
+          },
+          "price": 50,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/9d876ce5-f326-4232-8023-05c9ff-id9vwp.jpg"
+        },
+        {
+          "id": "i24",
+          "en": {
+            "name": "Cappuccino  S",
+            "desc": "The one we're named after"
+          },
+          "ar": {
+            "name": "كابتشينو S",
+            "desc": "اللي اتسمينا على اسمه"
+          },
+          "price": 72,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-mjg0yp.jpg"
+        },
+        {
+          "id": "ib8cwe5",
+          "en": {
+            "name": "Cappuccino  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كابتشينو L",
+            "desc": ""
+          },
+          "price": 85,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-qlsraf.jpg"
+        },
+        {
+          "id": "innzfgv",
+          "en": {
+            "name": "Espresso Macchiato  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو ماكياتو L",
+            "desc": ""
+          },
+          "price": 63,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-tbgbv9.jpg"
+        },
+        {
+          "id": "iiyrbn8",
+          "en": {
+            "name": "Espresso Macchiato  S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو ماكياتو S",
+            "desc": ""
+          },
+          "price": 53,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-jqaxvs.jpg"
+        },
+        {
+          "id": "i26",
+          "en": {
+            "name": "Nutella Turkish Coffee",
+            "desc": "A sweet twist on a classic"
+          },
+          "ar": {
+            "name": "قهوة تركي بالنوتيلا",
+            "desc": "لمسة حلوة على الكلاسيك"
+          },
+          "price": 80,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ii40amm",
+          "en": {
+            "name": "Americano Coffee  L ",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي L",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 65,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-3t1gfn.jpg"
+        },
+        {
+          "id": "i5vdol4",
+          "en": {
+            "name": "Americano Coffee  S",
+            "desc": "Americano Coffee + Hot Water"
+          },
+          "ar": {
+            "name": "أمريكان كوفي S",
+            "desc": "قهوة أمريكانو + ماء ساخن"
+          },
+          "price": 55,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-4lvebj.jpg"
+        },
+        {
+          "id": "i27",
+          "en": {
+            "name": "Cortado",
+            "desc": "Espresso cut with warm milk"
+          },
+          "ar": {
+            "name": "كورتادو",
+            "desc": "إسبريسو مع لبن سخن"
+          },
+          "price": 78,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-at9upw.jpg"
+        },
+        {
+          "id": "i9ake40",
+          "en": {
+            "name": "Coffee Americano",
+            "desc": ""
+          },
+          "ar": {
+            "name": "اسبريسو كون بانا",
+            "desc": ""
+          },
+          "price": 82,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-wa63de.jpg"
+        },
+        {
+          "id": "ifjvdat",
+          "en": {
+            "name": "French Coffee",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة فرنساوي",
+            "desc": ""
+          },
+          "price": 70,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-dvopi1.jpg"
+        },
+        {
+          "id": "ib9y303",
+          "en": {
+            "name": "Turkish Coffee Hazelnut",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة بندق",
+            "desc": ""
+          },
+          "price": 78,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/cd11bb56-60c5-4c8d-bc54-4b8192-kmt1hi.jpg"
+        },
+        {
+          "id": "iehflim",
+          "en": {
+            "name": "Caffè Latte  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كافيه لاتيه  L",
+            "desc": ""
+          },
+          "price": 80,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ibq8i6e",
+          "en": {
+            "name": "Turkish Coffee  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة تركي L",
+            "desc": ""
+          },
+          "price": 55,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/1d909820-ce0a-49f5-ada2-0d4c41-gx4yym.jpg"
+        },
+        {
+          "id": "in7qain",
+          "en": {
+            "name": "Turkish Coffee  S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "قهوة تركي S",
+            "desc": ""
+          },
+          "price": 45,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/7369405e-b537-4e3c-bf4b-0dfcda-j66w90.jpg"
+        },
+        {
+          "id": "i6luxl3",
+          "en": {
+            "name": "Nescafé (Egyptian Alternative)",
+            "desc": ""
+          },
+          "ar": {
+            "name": "نسكافيه (بديل مصري)",
+            "desc": ""
+          },
+          "price": null,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "iq9pt9f",
+          "en": {
+            "name": "Mocha  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "موكا L",
+            "desc": ""
+          },
+          "price": 90,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ipi9pub",
+          "en": {
+            "name": "New item  S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "موكا S",
+            "desc": ""
+          },
+          "price": 80,
+          "fav": false,
+          "hidden": false
+        },
+        {
+          "id": "ixp5r9o",
+          "en": {
+            "name": "Caramel Macchiato  L",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كراميل ماكياتو L",
+            "desc": ""
+          },
+          "price": 90,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-gxwr2u.jpg"
+        },
+        {
+          "id": "imp8oeu",
+          "en": {
+            "name": "New item   S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كارميل ماكياتو S",
+            "desc": ""
+          },
+          "price": 80,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-4gidwl.jpg"
+        },
+        {
+          "id": "ilys8x8",
+          "en": {
+            "name": "Spanish Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "سبانش لاتيه",
+            "desc": ""
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/photo-dpzqia.jpg"
+        },
+        {
+          "id": "iz3gvrv",
+          "en": {
+            "name": "Pistachio Latte",
+            "desc": ""
+          },
+          "ar": {
+            "name": "لاتيه بستاشيو",
+            "desc": ""
+          },
+          "price": 99,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/6e06b8ca-ef26-438d-91bf-be3bff-4iw0zs.jpg"
+        },
+        {
+          "id": "i28",
+          "en": {
+            "name": "Sahleb with Fruits",
+            "desc": "Warm, creamy, winter in a cup"
+          },
+          "ar": {
+            "name": "سحلب بالفواكه",
+            "desc": "سخن وكريمي، الشتا في كوباية"
+          },
+          "price": 95,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/fc733284-f32a-49fe-aea8-5833b1-jpf974.jpg"
+        },
+        {
+          "id": "ib2g85g",
+          "en": {
+            "name": "Caffè Latte   S",
+            "desc": ""
+          },
+          "ar": {
+            "name": "كافيه لاتيه  S",
+            "desc": ""
+          },
+          "price": 70,
+          "fav": false,
+          "hidden": false,
+          "img": "images/uploads/71e2a739-9ada-4d6a-9448-bb60ff-vtolux.jpg"
+        }
+      ]
+    },
+    {
       "key": "breakfast",
       "name": {
         "en": "Breakfast",
@@ -787,431 +1212,6 @@
           "fav": false,
           "hidden": false,
           "img": "images/uploads/photo-lrq2n2.jpg"
-        }
-      ]
-    },
-    {
-      "key": "coffee",
-      "name": {
-        "en": "Coffee",
-        "ar": "قهوة"
-      },
-      "img": "images/latte.jpg",
-      "items": [
-        {
-          "id": "i4c4yn9",
-          "en": {
-            "name": "Co ee with nutella ",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة نوتيلا ",
-            "desc": ""
-          },
-          "price": 90,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/324b7ada-a361-4790-8c60-1bb6f3-2mkwz8.jpg"
-        },
-        {
-          "id": "i25",
-          "en": {
-            "name": "Lotus Coffee",
-            "desc": "Espresso, milk and Lotus biscuit"
-          },
-          "ar": {
-            "name": "قهوة لوتس",
-            "desc": "إسبريسو، لبن وبسكوت لوتس"
-          },
-          "price": 95,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-8v0rhg.jpg"
-        },
-        {
-          "id": "ijxj40k",
-          "en": {
-            "name": "Avocado Coffee",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة الأفوجاتو",
-            "desc": ""
-          },
-          "price": 90,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-cuh78m.jpg"
-        },
-        {
-          "id": "ifle680",
-          "en": {
-            "name": "Espresso  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو L",
-            "desc": ""
-          },
-          "price": 60,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/44ea3922-1ef3-4480-8074-d60679-4kt6ig.jpg"
-        },
-        {
-          "id": "i0j1vau",
-          "en": {
-            "name": "Espresso  S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو S",
-            "desc": ""
-          },
-          "price": 50,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/9d876ce5-f326-4232-8023-05c9ff-id9vwp.jpg"
-        },
-        {
-          "id": "i24",
-          "en": {
-            "name": "Cappuccino  S",
-            "desc": "The one we're named after"
-          },
-          "ar": {
-            "name": "كابتشينو S",
-            "desc": "اللي اتسمينا على اسمه"
-          },
-          "price": 72,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-mjg0yp.jpg"
-        },
-        {
-          "id": "ib8cwe5",
-          "en": {
-            "name": "Cappuccino  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كابتشينو L",
-            "desc": ""
-          },
-          "price": 85,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-qlsraf.jpg"
-        },
-        {
-          "id": "innzfgv",
-          "en": {
-            "name": "Espresso Macchiato  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو ماكياتو L",
-            "desc": ""
-          },
-          "price": 63,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-tbgbv9.jpg"
-        },
-        {
-          "id": "iiyrbn8",
-          "en": {
-            "name": "Espresso Macchiato  S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو ماكياتو S",
-            "desc": ""
-          },
-          "price": 53,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/4428bb32-c539-475f-978a-cb6439-jqaxvs.jpg"
-        },
-        {
-          "id": "i26",
-          "en": {
-            "name": "Nutella Turkish Coffee",
-            "desc": "A sweet twist on a classic"
-          },
-          "ar": {
-            "name": "قهوة تركي بالنوتيلا",
-            "desc": "لمسة حلوة على الكلاسيك"
-          },
-          "price": 80,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ii40amm",
-          "en": {
-            "name": "Americano Coffee  L ",
-            "desc": "Americano Coffee + Hot Water"
-          },
-          "ar": {
-            "name": "أمريكان كوفي L",
-            "desc": "قهوة أمريكانو + ماء ساخن"
-          },
-          "price": 65,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-3t1gfn.jpg"
-        },
-        {
-          "id": "i5vdol4",
-          "en": {
-            "name": "Americano Coffee  S",
-            "desc": "Americano Coffee + Hot Water"
-          },
-          "ar": {
-            "name": "أمريكان كوفي S",
-            "desc": "قهوة أمريكانو + ماء ساخن"
-          },
-          "price": 55,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-4lvebj.jpg"
-        },
-        {
-          "id": "i27",
-          "en": {
-            "name": "Cortado",
-            "desc": "Espresso cut with warm milk"
-          },
-          "ar": {
-            "name": "كورتادو",
-            "desc": "إسبريسو مع لبن سخن"
-          },
-          "price": 78,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-at9upw.jpg"
-        },
-        {
-          "id": "i9ake40",
-          "en": {
-            "name": "Coffee Americano",
-            "desc": ""
-          },
-          "ar": {
-            "name": "اسبريسو كون بانا",
-            "desc": ""
-          },
-          "price": 82,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-wa63de.jpg"
-        },
-        {
-          "id": "ifjvdat",
-          "en": {
-            "name": "French Coffee",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة فرنساوي",
-            "desc": ""
-          },
-          "price": 70,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-dvopi1.jpg"
-        },
-        {
-          "id": "ib9y303",
-          "en": {
-            "name": "Turkish Coffee Hazelnut",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة بندق",
-            "desc": ""
-          },
-          "price": 78,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/cd11bb56-60c5-4c8d-bc54-4b8192-kmt1hi.jpg"
-        },
-        {
-          "id": "iehflim",
-          "en": {
-            "name": "Caffè Latte  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كافيه لاتيه  L",
-            "desc": ""
-          },
-          "price": 80,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ibq8i6e",
-          "en": {
-            "name": "Turkish Coffee  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة تركي L",
-            "desc": ""
-          },
-          "price": 55,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/1d909820-ce0a-49f5-ada2-0d4c41-gx4yym.jpg"
-        },
-        {
-          "id": "in7qain",
-          "en": {
-            "name": "Turkish Coffee  S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "قهوة تركي S",
-            "desc": ""
-          },
-          "price": 45,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/7369405e-b537-4e3c-bf4b-0dfcda-j66w90.jpg"
-        },
-        {
-          "id": "i6luxl3",
-          "en": {
-            "name": "Nescafé (Egyptian Alternative)",
-            "desc": ""
-          },
-          "ar": {
-            "name": "نسكافيه (بديل مصري)",
-            "desc": ""
-          },
-          "price": null,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "iq9pt9f",
-          "en": {
-            "name": "Mocha  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "موكا L",
-            "desc": ""
-          },
-          "price": 90,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ipi9pub",
-          "en": {
-            "name": "New item  S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "موكا S",
-            "desc": ""
-          },
-          "price": 80,
-          "fav": false,
-          "hidden": false
-        },
-        {
-          "id": "ixp5r9o",
-          "en": {
-            "name": "Caramel Macchiato  L",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كراميل ماكياتو L",
-            "desc": ""
-          },
-          "price": 90,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-gxwr2u.jpg"
-        },
-        {
-          "id": "imp8oeu",
-          "en": {
-            "name": "New item   S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كارميل ماكياتو S",
-            "desc": ""
-          },
-          "price": 80,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-4gidwl.jpg"
-        },
-        {
-          "id": "ilys8x8",
-          "en": {
-            "name": "Spanish Latte",
-            "desc": ""
-          },
-          "ar": {
-            "name": "سبانش لاتيه",
-            "desc": ""
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/photo-dpzqia.jpg"
-        },
-        {
-          "id": "iz3gvrv",
-          "en": {
-            "name": "Pistachio Latte",
-            "desc": ""
-          },
-          "ar": {
-            "name": "لاتيه بستاشيو",
-            "desc": ""
-          },
-          "price": 99,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/6e06b8ca-ef26-438d-91bf-be3bff-4iw0zs.jpg"
-        },
-        {
-          "id": "i28",
-          "en": {
-            "name": "Sahleb with Fruits",
-            "desc": "Warm, creamy, winter in a cup"
-          },
-          "ar": {
-            "name": "سحلب بالفواكه",
-            "desc": "سخن وكريمي، الشتا في كوباية"
-          },
-          "price": 95,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/fc733284-f32a-49fe-aea8-5833b1-jpf974.jpg"
-        },
-        {
-          "id": "ib2g85g",
-          "en": {
-            "name": "Caffè Latte   S",
-            "desc": ""
-          },
-          "ar": {
-            "name": "كافيه لاتيه  S",
-            "desc": ""
-          },
-          "price": 70,
-          "fav": false,
-          "hidden": false,
-          "img": "images/uploads/71e2a739-9ada-4d6a-9448-bb60ff-vtolux.jpg"
         }
       ]
     },
